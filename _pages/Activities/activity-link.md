@@ -51,7 +51,7 @@ info:
       questions: 
         - "How often does this CRC execute while a packet transits from a source to a destination across multiple hops?"
         - "In addition to the CRC, a final check is made by the receiver at a higher layer of the network stack.  Why might this extra check occur?"
-        - "CRC can be used to <a href=\"https://www.drdobbs.com/an-algorithm-for-error-correcting-cyclic/184401662\">correct</a> single bit errors.  What types of bit errors can the CRC detect, even if it cannot correct them?"
+        - "CRC can be used to <a href=\"https://web.archive.org/web/20250609190055/https://www.drdobbs.com/an-algorithm-for-error-correcting-cyclic/184401662\">correct</a> single bit errors.  What types of bit errors can the CRC detect, even if it cannot correct them?"
         - "The resulting encoding can be thought of as a remainder.  In your own words, what is the relationship between the remainder, the input, and the polynomial coefficient bits?"
     - model: |
         <div>
