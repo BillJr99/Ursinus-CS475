@@ -124,3 +124,11 @@ The Registrar wishes to do this as efficiently as possible, and so students woul
 1. What questions and answers might you ask of the Registrar to learn about course availability and to register for classes?
 2. What errors might you anticipate (as an example, a class might be full), and what messages should be sent back and forth to note the different types of errors?
 3. Diagram a **flow chart** that allows a student to register for a course, learn whether their registration was successful, and continue registering for courses, one-by-one, until the registration process is complete.  Each arrow connecting the states in your flow chart should represent a message sent or received.  Each message should have an opcode (a unique number), followed by more information in whatever format you choose (more numeric codes, text, or a combination of the two).  Write down the format you chose for your messages!
+
+## What to Turn In
+
+1. Your written answers about RFCs, labeled to match the questions, as a Canvas written submission or a single pdf or docx file.
+2. Your answers to the three Registrar protocol questions, with your flow chart as an image or pdf that is easy to read.
+3. A description of the message format you chose, written so that someone else could use it.
+4. Name your files and the folder or zip `<assignment>-<lastname>` (for example `rfc-mongan.pdf`), since this page does not give its own naming rule, and use the style guide for names inside your code.
+5. Submit in Canvas on the course submission page for this assignment. Do not paste long passages from the RFCs; short quotes with the RFC number are fine.

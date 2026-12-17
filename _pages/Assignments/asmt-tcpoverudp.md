@@ -169,3 +169,11 @@ class ServerSocket {
         void close ();
 }
 ```
+
+## What to Turn In
+
+1. All source files for your TCP over UDP library, including the `Socket` and `ServerSocket` classes, your echo client and server, and any tests.
+2. A `README` that says how to build and run your code, describes your packet format and your RTO method, and tells another team how to run your program.
+3. The results of the black-box test with the other team (which team, what you ran, what worked), as a short text or pdf file.
+4. One submission per team. Name all team members (up to 3) in the README and in the Canvas submission comment.
+5. Name the zip `tcpoverudp-<lastnames>` (for example `tcpoverudp-mongan-smith.zip`), since this page gives no naming rule. Submit it in Canvas on the course submission page for this assignment. Do not include `.o` files or executables. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.

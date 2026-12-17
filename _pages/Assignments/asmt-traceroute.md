@@ -205,3 +205,10 @@ type, code, checksum, id, seq = struct.unpack(format, message) # see message and
 ### Other Hints
 
 Don't forget to re-initialize your variables each time through the loop (for example, your `checksum` should start out as `0`, and your initial `icmptype` is `8`)!  You should set the TTL each time through the loop (incrementing by `1` each time).
+
+## What to Turn In
+
+1. Your Python source: the ping program from Part 1 and the traceroute program from Part 2 (one clearly organized script, or two files).
+2. A `README` that says how to run the program (it needs administrator rights to open a raw socket), gives your answers to the bolded questions on this page, and includes a sample traceroute run.
+3. Name your files and the folder or zip `<assignment>-<lastname>` (for example `traceroute-mongan.zip`), since this page does not give its own naming rule, and use the style guide for names inside your code.
+4. Submit one zip file in Canvas on the course submission page for this assignment. Do not include `__pycache__`, virtual environments, or captured packet files such as `.pcap`. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.

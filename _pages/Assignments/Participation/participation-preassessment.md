@@ -88,4 +88,10 @@ At the pre-assessment stage, you should consider and discuss the ways in which y
 
 Please refer to the [Self-Assessment](./SelfAssessment) that you will complete later to get a better idea of the reflections you'll be doing.
 
+## What to Turn In
+
+1. One written pre-assessment of about one page (there is no length limit), as a Canvas written submission or a single pdf or docx file.
+2. Name at least two areas you plan to emphasize and one area you want to develop, as the page asks.
+3. Submit in Canvas on the course submission page for this assignment. There is no code and no extra files.
+
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin

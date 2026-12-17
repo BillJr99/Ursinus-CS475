@@ -144,3 +144,12 @@ Implement this program with a loop and a conditional that checks the input chara
 Then, draw a diagram representing these states, and from each state, draw an arrow labeled `A` and one labeled `B` to the appropriate next state that you wrote in your program.
 
 When finished, implement a socket program that sends these characters one at a time to a server, who responds with the current state number reached by reading this character.
+
+## What to Turn In
+
+1. Your state machine program, written in the language you choose (say which in your README), with the loop and conditional that track the four states.
+2. Your socket client and your socket server, in separate source files.
+3. Your state diagram, as an image or pdf (a clear scan or photo of a hand drawing is fine if it shows only the diagram).
+4. A `README` that says how to run the program, the client and the server, and where the diagram is.
+5. Name your files and the folder or zip `<assignment>-<lastname>` (for example `fsm-mongan.zip`), since this page does not give its own naming rule, and use the style guide for names inside your code.
+6. Submit one zip file in Canvas on the course submission page for this assignment. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.

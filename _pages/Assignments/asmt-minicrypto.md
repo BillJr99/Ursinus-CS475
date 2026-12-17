@@ -273,6 +273,14 @@ As a summary, here is what to do.  You might want to write separate programs (pr
   - After your receiver reads your partner's keys, it can start the general receive loop of messages to be decrypted.  Similarly, your sender can start its loop to read your user's messages from the console, encrypt them, and send over the network.  To ensure that you don't try to encrypt any messages from the sender prior to setting your partner's encryption keys, it's a good idea to have a line like this prior to your sender thread loop: `while(this.partnerE == -1 || this.partnerC == -1);` to wait until those keys are set by the receiver.  You can set `partnerE` and `partnerC` to `-1` in the constructor of the sender thread class.
 - Encrypt messages prior to sending them over the socket, and decrypt them upon receiving them over the socket.  Note that you will now receive long integers instead of characters.
 
+## What to Turn In
+
+1. Your Java source for the threaded chat server and client, and your key generation, encrypt and decrypt code. You may submit one project or one per program, as the Summary allows.
+2. A `README` that says how to build and run the chat, which end-of-message method you chose (for example a 0 or a count), and your answer to what you noticed about the encrypt and decrypt functions.
+3. Do not include `rsamath.jar` unless the instructor asks for it; say in the README where you put it so the grader can add it to the classpath.
+4. Name your files and the folder or zip `<assignment>-<lastname>` (for example `minicrypto-mongan.zip`), since this page does not give its own naming rule, and use the style guide for names inside your code.
+5. Submit one zip file in Canvas on the course submission page for this assignment. Do not include `.class` files, `dist` or `build` folders, or NetBeans files other than the source. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.
+
 ## A Note About Export Controls
 
 Some governments, including the United States, have [export controls on cryptographic technologies](https://en.wikipedia.org/wiki/Export_of_cryptography_from_the_United_States). 

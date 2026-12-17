@@ -195,4 +195,12 @@ byte[] intToNetworkOrder(int data) {
 ### Notes
 The tftp service is using port 69 which requires superuser (administrator) access rights. Since you want to be able to run your server on machines where you may not have superuser privileges, you should include the option to run the server from another (non-privileged) port.
 
+## What to Turn In
+
+1. Your TFTP server source (Part 1) and your TFTP client source (Part 2), in the same language for both (this page uses Java).
+2. Your state machine sketch from "The Protocol State Machine", as an image or pdf.
+3. A `README` that says how to start the server and the client, how to choose a port other than 69, and how you tested that they work with other TFTP programs.
+4. Name your files and the folder or zip `<assignment>-<lastname>` (for example `tftp-mongan.zip`), since this page does not give its own naming rule, and use the style guide for names inside your code.
+5. Submit one zip file in Canvas on the course submission page for this assignment. Do not include `.class` files, `dist` or `build` folders, or the files you used to test transfers. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.
+
 [^1]: Image created by [staskobzar](https://github.com/staskobzar) under the [GPLv3 license](http://www.gnu.org/licenses/gpl-3.0.en.html).

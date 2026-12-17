@@ -246,3 +246,11 @@ conn.sendall("\r\n")
 Test your server by running a web browser and accessing `http://localhost:<your port number>`.  In addition, test your client against your server (run the server first, then run the client!).
 
 Note: please terminate the server as soon as you are finished with it.  We did not take action to secure this server and so it should not run on a computer that is connected to the Internet without a firewall blocking incoming connections!  For example, it will happily read any file path on your computer given as the HTTP request URL.  What might we do to prevent this?
+
+## What to Turn In
+
+1. Your Python HTTP client source file (and any helper file it imports).
+2. A `README` that says how to run the client with its arguments and gives your answers to the bolded questions on this page.
+3. If you do the extra credit server, include its source file and say so in the README.
+4. Name your files and the folder or zip `<assignment>-<lastname>` (for example `httpclient-mongan.zip`), since this page does not give its own naming rule, and use the style guide for names inside your code.
+5. Submit one zip file in Canvas on the course submission page for this assignment. Do not include `__pycache__`, virtual environments, or saved web pages. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.

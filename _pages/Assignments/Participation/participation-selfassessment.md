@@ -108,4 +108,10 @@ During each self-assessment, you should evaluate and provide a grade on your per
 
 The grade you assign should be based on your ability to speak to the considerations above and in your pre-assessment.  The grade you assign will be the grade recorded for these activities unless there is a significant disparity between the assessment and your observed classroom performance.  To do this honestly, and not overly harshly, consider your evaluation from a third-person perspective: how might you evaluate yourself if you observed your activities and behaviors from another's perspective?  Have you contributed to the class in ways that has enhanced someone else's learning experience?  Have you engaged with others in ways that has enhanced your own learning experience?
 
+## What to Turn In
+
+1. One written self-assessment of about one page (there is no length limit), as a Canvas written submission or a single pdf or docx file.
+2. Address each area from your pre-assessment, and state the grade you give yourself out of the points listed for this page.
+3. Submit in Canvas on the course submission page for this assignment. There is no code and no extra files.
+
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin

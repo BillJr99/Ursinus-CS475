@@ -238,6 +238,7 @@ schedule:
   - dtitle: "Programming Assignment: Warmup Due"
     dlink: "./Assignments/Warmup"
     points: 10  
+    rubricpath: "_pages/Assignments/asmt-warmup.md"
   readings:
   - rtitle: "Kurose and Ross: Protocol Layers"
     rlink: "https://youtu.be/IZ_PnVXtMeY"  
@@ -259,6 +260,7 @@ schedule:
     dlink: "./Assignments/Participation/PreAssessment"
     points: 10 
     submission_types: "written"   
+    rubricpath: "_pages/Assignments/Participation/participation-preassessment.md"
 - week: "2"
   date: "0" 
   title: "Socket Programming"  
@@ -509,6 +511,7 @@ schedule:
       dlink: "./Assignments/Participation/SelfAssessment"
       points: 10   
       submission_types: "written"        
+      rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
   readings:
   - rtitle: "Dordal Ch. 11"
     rlink: false   
@@ -751,6 +754,7 @@ schedule:
       dlink: "./Assignments/Participation/SelfAssessment"
       points: 10   
       submission_types: "written"        
+      rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
     - dtitle: "Programming Assignment: TFTP Due"  
       dlink: "Assignments/TFTP"
       points: 100   

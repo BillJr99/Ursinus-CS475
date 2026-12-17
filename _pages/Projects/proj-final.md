@@ -157,3 +157,12 @@ To form a group, students should draft a text document including the names of al
 Students who do not submit the proposal document described above (even if they are named in another group's proposal) within 3 days of the project hand-out date will be assigned to a group and notified via e-mail.
 
 Should a member of the team fail to participate to the standards set in the proposal document described above, one or more members of the group shall notify that student via e-mail of specific tasks from the proposal document that have been agreed to, along with a deadline to communicate with the group (copy me on the e-mail message).  If the student does not respond within 2 days of that message, the group should notify me via e-mail, and I will investigate and, if appropriate, I may re-organize the team by moving one or more members to other groups (whom I will notify via e-mail), or by removing the student from the group (whom I will notify via e-mail).  
+
+## What to Turn In
+
+1. Your project source code for every peer (for example the client and the server), with each team member's contribution visible in the version control history or in initials in the code comments.
+2. A `README` that gives your protocol description (message units and workflow), how to build and run the project, and who did what.
+3. Your presentation slides, as a pdf or pptx file. Every team member presents live in class.
+4. Your approved group proposal (the names, summary and responsibilities document), included with the first draft.
+5. One submission per team: a zip file in Canvas, or the repository link if the instructor names one. Name all team members (2 to 3) in the submission.
+6. Name the zip `finalproject-<lastnames>` (for example `finalproject-mongan-smith.zip`), since this page gives no naming rule. For the first draft, submit your current state of the same items by its due date; the final submission is the finished version. Do not include `__pycache__`, `node_modules`, or other build output. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.
