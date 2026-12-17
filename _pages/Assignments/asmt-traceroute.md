@@ -76,11 +76,11 @@ You can catch an exception if the socket times out on receive, so that you don't
 
 In Python, you can use the [`struct` package](https://docs.python.org/3/library/struct.html#format-characters) to bit-pack your messages for transmission according to a given protocol format.  For example, an ICMP packet consists of the following fields, where the multi-byte fields are in network (big-endian) byte order:
 
-* 1 byte for the ICMP message type
-* 1 byte for the ICMP code
-* 1 unsigned short (2 bytes) for the checksum
-* 1 unsigned short (2 bytes) for the packet ID
-* 1 signed short (2 bytes) for the sequence number
+- 1 byte for the ICMP message type
+- 1 byte for the ICMP code
+- 1 unsigned short (2 bytes) for the checksum
+- 1 unsigned short (2 bytes) for the packet ID
+- 1 signed short (2 bytes) for the sequence number
 
 We can represent this in Python easily using the `struct` package as follows:
 

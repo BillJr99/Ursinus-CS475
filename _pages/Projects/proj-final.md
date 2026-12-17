@@ -53,8 +53,8 @@ You may use git or another version control system to coordinate between your tea
 
 You may design, document, implement a protocol of your choosing, including the message units and the protocol workflow.  Your implementation will have at least two peers (for example, a client and a server) that interact with one another.  Your project should support multiple simultaneous connections via threaded socket programming.  Some possible projects might include:
 
-* A secure chat program that allows users to chat with the entire group, or to a specific destination
-* A game played by multiple people, such as a card or board game
+- A secure chat program that allows users to chat with the entire group, or to a specific destination
+- A game played by multiple people, such as a card or board game
 
 Finally, prepare as a team a project presentation that you will present live to the class for final presentations.  **Each student must have a speaking role** at the presentation.
 
