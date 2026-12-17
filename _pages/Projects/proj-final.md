@@ -25,37 +25,109 @@ info:
         one: "No work to show yet."
         two: "Some work to show, but little of it supports the plan."
         three: "Work you can show that supports the plan, with what you learned so far."
+      - description: "Submitted on time"
+        one: "Submitted more than 5 days late or not before it closed."
+        two: "Submitted 2 to 5 days late (10% off per day)."
+        three: "Submitted on or before the due date and time."
+      - description: "Documentation"
+        one: "No notes on the protocol or how to run the work so far."
+        two: "Notes exist, but they do not say how to run the work or who did what."
+        three: "A short README or notes say what works, how to run it, and who did what."
+      - description: "Files, organization and naming"
+        one: "Files are missing, unnamed, or mixed with build output and old copies."
+        two: "The needed files are there, but with extra junk or unclear names."
+        three: "The needed files only, in a clear layout, with names that follow the style guide and the assignment."
   rubric:
-    - weight: 36
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but includes only a single class, or would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm with at least two peers is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 18
-      description: Protocol Description
-      preemerging: Neither the workflow nor the message units are described at an adequate level of detail to comprehend the protocol
-      beginning: Either the workflow or the message units are described adequately
-      progressing: The protocol was described to include the message units and workflow at an adequate level of detail to comprehend the protocol
-      proficient: The protocol was described to include the message units and workflow at a level of detail that another person could implement
-    - weight: 18
-      description: Code Quality and Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice, and/or the code departs significantly from the style guide
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program, and/or there are minor departures from the style guide
-      progressing: Code documentation is present that re-states the explicit code definitions, and/or code is written that mostly adheres to the style guide
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program, and code is written according to the style guide
-    - weight: 9
-      description: Presentation and Participation
-      preemerging: No presentation was provided, the presentation could not be viewed, or the presentation was not on the subject of the final project; one or more students did not participate in the project and the matter was not addressed by the team to the instructor
-      beginning: A presentation was provided that summarizes the project, but does not provide a demo or discuss broader impacts; each student participated in a meangful way
-      progressing: A presentation was provided that summarizes the project, provides a demo, and discusses broader impacts; all students participated in either the project or the presentation
-      proficient: A presentation was provided that that summarizes the project, provides a demo, discusses broader impacts, and highlights challenges overcome and methodologies for developing the system as a group; all students participated in both the project and the presentation
-    - weight: 9
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution
+    - weight: 4
+      description: "Approved proposal: group names, project summary and each member's responsibilities, sent by each student"
+      preemerging: "No proposal was sent, or it was sent after the 3-day deadline and the project was assigned"
+      beginning: "A proposal was sent, but without one of: names, summary or responsibilities"
+      progressing: "A proposal with all three was sent, but not by every member or after approval was needed"
+      proficient: "Every student sent the identical proposal (names, summary, responsibilities) within 3 days, and it was approved by the instructor before work began"
+    - weight: 12
+      description: "Protocol implemented with at least two peers that interact (for example client and server)"
+      preemerging: "The program fails to compile or run, or there is only one peer"
+      beginning: "Two peers exist, but they cannot complete an exchange"
+      progressing: "Two peers interact for the main workflow, with a defect in one case"
+      proficient: "At least two peers interact correctly through the protocol you designed, and the program runs from the README steps"
+    - weight: 10
+      description: "Multiple simultaneous connections using threaded socket programming"
+      preemerging: "Only one connection works"
+      beginning: "Threads exist, but a second client blocks"
+      progressing: "Multiple connections work, but with a race or shared-state defect"
+      proficient: "Several connections are served at the same time using threads, shown in a test"
+    - weight: 10
+      description: "Correctness on test inputs and in the general case"
+      preemerging: "Fails on the test inputs due to major issues"
+      beginning: "Fails on test inputs due to minor issues"
+      progressing: "Correct on test inputs, but would fail in a general case"
+      proficient: "Correct on test inputs and reasonably expected to work in the general case"
+    - weight: 8
+      description: "Protocol description: message units"
+      preemerging: "Message units are not described"
+      beginning: "Some messages are named with no fields"
+      progressing: "Messages are described with fields, but not all"
+      proficient: "Every message unit (its fields, sizes, formats and meaning) is described so another person could implement it"
+    - weight: 8
+      description: "Protocol description: workflow"
+      preemerging: "The workflow is not described"
+      beginning: "The workflow is described in general terms"
+      progressing: "The workflow is described, but errors or ending are missing"
+      proficient: "The full workflow (setup, exchange, errors and ending) is described, with a diagram or ordered steps, at a level another person could implement"
+    - weight: 8
+      description: "Live presentation: summary, demo, broader impacts, challenges and methods; every student speaks"
+      preemerging: "No presentation, or it was not about the project"
+      beginning: "A summary only, or not every student spoke"
+      progressing: "A summary, demo and broader impacts, with every student speaking"
+      proficient: "A summary, a working demo, broader impacts, challenges overcome and how the team developed the system, with every student speaking"
+    - weight: 6
+      description: "Version control: each student's meaningful contributions (or initials in comments)"
+      preemerging: "No evidence of who contributed"
+      beginning: "Contributions from only one student"
+      progressing: "Several students contributed, but some commits are not meaningful"
+      proficient: "Every student has meaningful commits (or initialed code sections if version control is not used)"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days after the due date, in final exams week (nothing is accepted then), or not before the deliverable closed 10 days after the due date"
+      beginning: "Submitted 2 to 5 days after the due date, so 20% to 50% was taken off under the late policy (10% per day)"
+      progressing: "Submitted within 1 day after the due date, so 10% was taken off under the late policy"
+      proficient: "Submitted on or before the due date and time, with no late penalty"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source files attached)"
+      beginning: "Submitted, but two or more things are wrong: the course submission page in Canvas or the repository link the instructor names (one per team) not used as the directions say, wrong file type, more than one conflicting submission, or links that do not open"
+      progressing: "Submitted in the right place and form with one small problem: a file is missing or the README link does not open, or the team members are not all listed"
+      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas or the repository link the instructor names (one per team)), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it; all team members (2 to 3) are named"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README or comments, so a grader cannot tell how to build or run the program"
+      beginning: "A README or comments exist but leave out how to build and run it, or restate the code line by line (the README also gives the protocol description, how to run it, and who did what)"
+      progressing: "A README with build and run steps and comments or docstrings on most functions, with one gap (the README also gives the protocol description, how to run it, and who did what)"
+      proficient: "A README that says how to build and run the program and what to expect (the README also gives the protocol description, how to run it, and who did what), plus comments or docstrings that explain the non-obvious parts of every function and class"
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Most required items are missing (all source files, the README, the protocol description, the presentation slides and the group proposal)"
+      beginning: "Two or more required items are missing or will not open (source, README, protocol description, presentation)"
+      progressing: "Every required item is present, but one will not open, is empty, or is the wrong version"
+      proficient: "Every required item is present, opens, and is the final version: all source files, the README, the protocol description, the presentation slides and the group proposal"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission is buried in unrelated material: build output and compiled files (such as .class files, __pycache__, node_modules), IDE and operating system files, copies of old versions, or secrets such as passwords or keys"
+      beginning: "Several unneeded items are included (for example build output and compiled files (such as .class files, __pycache__, node_modules), IDE or operating system files, or duplicate and old copies)"
+      progressing: "One unneeded item is included (for example a stray backup, an IDE folder, or a hidden system file)"
+      proficient: "Only the required items are included: no build output and compiled files (such as .class files, __pycache__, node_modules), no IDE or operating system files, no duplicate or old copies, no large data files, and no passwords or keys"
+    - weight: 3
+      description: "Organization"
+      preemerging: "Files are in one unsorted pile, code is not grouped in a way a reader can follow, and formatting is inconsistent"
+      beginning: "Some structure is visible, but the client, server and shared code in clear folders, with the presentation and documents kept apart is unclear or formatting changes from file to file"
+      progressing: "The client, server and shared code in clear folders, with the presentation and documents kept apart is clear with minor lapses in ordering, indentation or consistent formatting"
+      proficient: "The client, server and shared code in clear folders, with the presentation and documents kept apart is clear and logical, code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
+      beginning: "Many names do not follow the style guide or hide what a file, class or function does"
+      progressing: "Names follow the style guide with a few exceptions"
+      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the submission is named the way the assignment asks (course, assignment and your name or pseudonym)"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."

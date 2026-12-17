@@ -18,34 +18,115 @@ info:
         one: "No plan yet."
         two: "A plan with gaps: some steps, but not how you will test them."
         three: "A clear plan: the steps, the data you need, and how you will check it works."
-      - description: "Working start"
-        one: "Little or no code runs yet."
-        two: "Part of the program runs, or it runs only on the simplest case."
-        three: "The core of the program runs on a simple case, and you can show it."
+      - description: "Chat with threads"
+        one: "No threads or sockets yet."
+        two: "A socket connects, but there are no separate send and receive threads yet."
+        three: "A threaded server and client send and receive messages at the same time."
+      - description: "Key generation and encrypt/decrypt"
+        one: "No key code yet."
+        two: "Keys are generated, or encrypt and decrypt exist, but not both working."
+        three: "Keys are generated and a value encrypted with the public key decrypts with the private key."
       - description: "Questions for feedback"
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted more than 5 days late or not before it closed."
+        two: "Submitted 2 to 5 days late (10% off per day)."
+        three: "Submitted on or before the due date and time."
+      - description: "Documentation"
+        one: "No notes on what runs or how to run it."
+        two: "Notes say what you did, but not how to run it."
+        three: "A short README or comments say what runs, how to run it, and what does not work yet."
+      - description: "Files, organization and naming"
+        one: "Files are missing, unnamed, or mixed with build output and old copies."
+        two: "The needed files are there, but with extra junk or unclear names."
+        three: "The needed files only, in a clear layout, with names that follow the style guide and the assignment."
   rubric:
-    - weight: 54
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 27
-      description: Code Quality and Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice, and/or the code departs significantly from the style guide
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program, and/or there are minor departures from the style guide
-      progressing: Code documentation is present that re-states the explicit code definitions, and/or code is written that mostly adheres to the style guide
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program, and code is written according to the style guide
-    - weight: 9
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution        
-      
+    - weight: 12
+      description: "Multi-threaded chat server: a thread is spawned for every accepted connection"
+      preemerging: "The server does not run, or it handles no connection"
+      beginning: "The server accepts one client but does not spawn a thread for each connection, so a second client blocks"
+      progressing: "A thread is spawned per connection, but a client can still block another one in some case (for example while one waits for input)"
+      proficient: "The server accepts several clients, spawns a thread for each connection, and every connection stays responsive while the others run"
+    - weight: 8
+      description: "Sending and receiving run asynchronously in separate threads"
+      preemerging: "Sending and receiving happen in one loop, so one side must wait for the other"
+      beginning: "Separate threads exist, but one side still has to wait for the other to finish before it can send"
+      progressing: "Send and receive threads both work, but messages are delayed or lost in some case"
+      proficient: "A sending thread and a receiving thread run at the same time on every connection, so either user can send or receive at any moment, and messages arrive in order"
+    - weight: 6
+      description: "A chosen quit message ends both sides gracefully"
+      preemerging: "There is no quit message, so the program is stopped by killing it"
+      beginning: "Typing the quit message ends your own side only, and your partner is left hanging or throws an error"
+      progressing: "The quit message is sent and both sides exit, but sockets or threads are left open or an error prints"
+      proficient: "The quit message is sent to your partner, both sides close their sockets and threads, and both exit with no error"
+    - weight: 12
+      description: "Generate a public/private key pair: two primes of 2 to 3 digits, then C, M, E and D"
+      preemerging: "No key generator is written, or it does not run"
+      beginning: "Keys are produced, but the primes are not prime or outside 2 to 3 digits, or C, M, E or D is computed wrongly"
+      progressing: "Keys are computed correctly (C = AB, M = (A-1)(B-1), E coprime to M, D the modular inverse of E mod M) for the test case, but a key pair fails in some case or the keys are not printed"
+      proficient: "A function generates a valid pair every time from two primes of 2 to 3 digits, computes C, M, E and D as the steps say, prints the public key (E, C) and the private key (D, C), and a main() tests it"
+    - weight: 8
+      description: "Encrypt and decrypt functions that use RSAMath.endecrypt and the keys as parameters"
+      preemerging: "No encrypt or decrypt function exists"
+      beginning: "One of the two functions exists, or both exist but decrypting does not return the original value"
+      progressing: "Both functions return correct values for the test input, but the values are not printed, keys are hard-coded, or there is no test in main()"
+      proficient: "Separate encrypt (public key E, C) and decrypt (private key D, C) functions take the key as parameters, return the value, print it, and decrypting an encrypted value returns the original"
+    - weight: 10
+      description: "Encrypt each character of a String with the partner's public key, and decrypt with your own private key"
+      preemerging: "Messages are sent as plain text, or encryption fails on every message"
+      beginning: "Some characters are encrypted and decrypted, but the message does not come back intact (for example the wrong key or C is used)"
+      progressing: "A message round-trips correctly, but the receiver cannot tell when the message ends, or it fails for a case such as an empty or long message"
+      proficient: "Each character is cast to its ASCII value, encrypted with the partner's E and C, sent as a long, and decrypted with your own D and C into the original message, using the end-of-message method you chose"
+    - weight: 10
+      description: "Public keys exchanged over the socket before messages; long integers sent; ending method written down"
+      preemerging: "No keys are exchanged, so each side uses keys it was handed by hand"
+      beginning: "Keys are exchanged, but messages may be sent before the partner's key is known, or the key values are mixed up"
+      progressing: "Keys are exchanged first and encrypted longs are sent, but the end-of-message method (a 0 or a count) is not described"
+      proficient: "Each side sends its E and C first, waits for its partner's before encrypting, sends longs instead of characters, and the way the receiver knows a message is finished is written down"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days after the due date, in final exams week (nothing is accepted then), or not before the deliverable closed 10 days after the due date"
+      beginning: "Submitted 2 to 5 days after the due date, so 20% to 50% was taken off under the late policy (10% per day)"
+      progressing: "Submitted within 1 day after the due date, so 10% was taken off under the late policy"
+      proficient: "Submitted on or before the due date and time, with no late penalty"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source files attached)"
+      beginning: "Submitted, but two or more things are wrong: the course submission page in Canvas (one submission, or one per program if you split it as the Summary allows) not used as the directions say, wrong file type, more than one conflicting submission, or links that do not open"
+      progressing: "Submitted in the right place and form with one small problem: a file is missing or the README link does not open"
+      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas (one submission, or one per program if you split it as the Summary allows)), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README or comments, so a grader cannot tell how to build or run the program"
+      beginning: "A README or comments exist but leave out how to build and run it, or restate the code line by line (the README also gives the end-of-message method you chose and the answer to what you noticed about encrypt and decrypt)"
+      progressing: "A README with build and run steps and comments or docstrings on most functions, with one gap (the README also gives the end-of-message method you chose and the answer to what you noticed about encrypt and decrypt)"
+      proficient: "A README that says how to build and run the program and what to expect (the README also gives the end-of-message method you chose and the answer to what you noticed about encrypt and decrypt), plus comments or docstrings that explain the non-obvious parts of every function and class"
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Most required items are missing (the source files for the chat server and client, the RSAMath key and encrypt/decrypt code, and a README)"
+      beginning: "Two or more required items are missing or will not open (source for the server, source for the client, the key code, the README)"
+      progressing: "Every required item is present, but one will not open, is empty, or is the wrong version"
+      proficient: "Every required item is present, opens, and is the final version: the source files for the chat server and client, the RSAMath key and encrypt/decrypt code, and a README"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission is buried in unrelated material: build output and compiled files (such as .class files, dist or build folders), IDE and operating system files, copies of old versions, or secrets such as passwords or keys"
+      beginning: "Several unneeded items are included (for example build output and compiled files (such as .class files, dist or build folders), IDE or operating system files, or duplicate and old copies)"
+      progressing: "One unneeded item is included (for example a stray backup, an IDE folder, or a hidden system file)"
+      proficient: "Only the required items are included: no build output and compiled files (such as .class files, dist or build folders), no IDE or operating system files, no duplicate or old copies, no large data files, and no passwords or keys"
+    - weight: 3
+      description: "Organization"
+      preemerging: "Files are in one unsorted pile, code is not grouped in a way a reader can follow, and formatting is inconsistent"
+      beginning: "Some structure is visible, but folders for the chat code and the key and math code is unclear or formatting changes from file to file"
+      progressing: "Folders for the chat code and the key and math code is clear with minor lapses in ordering, indentation or consistent formatting"
+      proficient: "Folders for the chat code and the key and math code is clear and logical, code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
+      beginning: "Many names do not follow the style guide or hide what a file, class or function does"
+      progressing: "Names follow the style guide with a few exceptions"
+      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the submission is named the way the assignment asks (course, assignment and your name or pseudonym)"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."

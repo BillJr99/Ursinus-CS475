@@ -10,24 +10,102 @@ info:
   goals:
     - To enumerate and implement the major components of the TCP protocol
   rubric:
-    - weight: 60
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 30
-      description: Code Quality and Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice, and/or the code departs significantly from the style guide
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program, and/or there are minor departures from the style guide
-      progressing: Code documentation is present that re-states the explicit code definitions, and/or code is written that mostly adheres to the style guide
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program, and code is written according to the style guide
     - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, and with at least superficial responses to the bolded questions throughout
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution, and thoughtful answers to the bolded questions throughout
+      description: "Three-way handshake for connection setup"
+      preemerging: "No handshake exists"
+      beginning: "A SYN is sent, but the exchange is not completed"
+      progressing: "The handshake completes in the normal case, but fails or hangs if a packet is lost"
+      proficient: "SYN, SYN-ACK and ACK complete connection setup, with sequence numbers carried in them"
+    - weight: 8
+      description: "Byte-based sequence numbers with a random initial value"
+      preemerging: "Sequence numbers are not used"
+      beginning: "Sequence numbers count packets, not bytes"
+      progressing: "Byte numbers are used, but the initial value is fixed"
+      proficient: "Sequence numbers count bytes like TCP and start at a random initial value on each connection"
+    - weight: 8
+      description: "Checksum over header, options and data"
+      preemerging: "No checksum"
+      beginning: "A checksum is sent, but it is never checked"
+      progressing: "It is checked, but it does not cover the options or padding"
+      proficient: "A TCP-like checksum covers the header, the options, the padding and the data, and a packet that fails is dropped"
+    - weight: 10
+      description: "Cumulative ACK of the last in-order byte for every packet received"
+      preemerging: "No acknowledgments are sent"
+      beginning: "ACKs are sent, but they are per packet and not cumulative"
+      progressing: "ACKs are cumulative, but out-of-order packets are handled wrongly"
+      proficient: "The receiver acknowledges every packet with the last in-order byte received, and delivers data in order"
+    - weight: 10
+      description: "Timestamp option, RTT and RTO updated for every ACK, 32-bit padding"
+      preemerging: "No timeout is calculated"
+      beginning: "A fixed timeout is used"
+      progressing: "RTT is measured, but RTO is not updated for every ACK or padding is missing"
+      proficient: "A timestamp in the options field gives RTT for every ACK, RTO is updated each time, and the header is padded to 32 bits"
+    - weight: 8
+      description: "On ACK timeout: window set to 2 packets and the data retransmitted"
+      preemerging: "Lost packets are never resent"
+      beginning: "Packets are resent, but the window is not changed"
+      progressing: "The window is reduced, but to the wrong size, or retransmission is incomplete"
+      proficient: "When an ACK times out the window is set to 2 packets and the missing data is retransmitted until acknowledged"
+    - weight: 10
+      description: "Congestion control: slow start, fast retransmit and additive increase / multiplicative decrease"
+      preemerging: "None of the procedures are present"
+      beginning: "One is present"
+      progressing: "Two are present, or all three with a defect"
+      proficient: "Slow start, fast retransmit and additive increase / multiplicative decrease all work and are shown (for example in a log or plot)"
+    - weight: 8
+      description: "Socket and ServerSocket API: constructor, read, write (split at MSS), close, accept"
+      preemerging: "The API is not provided"
+      beginning: "Some methods exist but do not match the given signatures"
+      progressing: "All methods exist, but write does not split at the MSS or accept does not wait"
+      proficient: "Socket and ServerSocket have the given methods, write splits data at the MSS, and accept waits for and returns a connected socket"
+    - weight: 4
+      description: "Black-box test with another team's program (echo client or similar)"
+      preemerging: "No cross-team test"
+      beginning: "A test was tried but did not work"
+      progressing: "It works in one direction"
+      proficient: "Your client works with the other team's server and the reverse, shown in output"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days after the due date, in final exams week (nothing is accepted then), or not before the deliverable closed 10 days after the due date"
+      beginning: "Submitted 2 to 5 days after the due date, so 20% to 50% was taken off under the late policy (10% per day)"
+      progressing: "Submitted within 1 day after the due date, so 10% was taken off under the late policy"
+      proficient: "Submitted on or before the due date and time, with no late penalty"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source attached)"
+      beginning: "Submitted, but two or more things are wrong: the course submission page in Canvas (one per team) not used as the directions say, wrong file type, more than one conflicting submission, or links that do not open"
+      progressing: "Submitted in the right place and form with one small problem: a team member or file is missing, or the team members are not all listed"
+      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas (one per team)), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it; all team members (up to 3) are named in the submission"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README or comments, so a grader cannot tell how to build or run the program"
+      beginning: "A README or comments exist but leave out how to build and run it, or restate the code line by line (the README also describes the packet format, your RTO method and how another team can run it)"
+      progressing: "A README with build and run steps and comments or docstrings on most functions, with one gap (the README also describes the packet format, your RTO method and how another team can run it)"
+      proficient: "A README that says how to build and run the program and what to expect (the README also describes the packet format, your RTO method and how another team can run it), plus comments or docstrings that explain the non-obvious parts of every function and class"
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Most required items are missing (all source files, the README and the cross-team test results)"
+      beginning: "Two or more required items are missing or will not open (source, README, test results)"
+      progressing: "Every required item is present, but one will not open, is empty, or is the wrong version"
+      proficient: "Every required item is present, opens, and is the final version: all source files, the README and the cross-team test results"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission is buried in unrelated material: build output and compiled files (such as .o files or executables), IDE and operating system files, copies of old versions, or secrets such as passwords or keys"
+      beginning: "Several unneeded items are included (for example build output and compiled files (such as .o files or executables), IDE or operating system files, or duplicate and old copies)"
+      progressing: "One unneeded item is included (for example a stray backup, an IDE folder, or a hidden system file)"
+      proficient: "Only the required items are included: no build output and compiled files (such as .o files or executables), no IDE or operating system files, no duplicate or old copies, no large data files, and no passwords or keys"
+    - weight: 3
+      description: "Organization"
+      preemerging: "Files are in one unsorted pile, code is not grouped in a way a reader can follow, and formatting is inconsistent"
+      beginning: "Some structure is visible, but the library code, the echo client and the tests is unclear or formatting changes from file to file"
+      progressing: "The library code, the echo client and the tests is clear with minor lapses in ordering, indentation or consistent formatting"
+      proficient: "The library code, the echo client and the tests is clear and logical, code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
+      beginning: "Many names do not follow the style guide or hide what a file, class or function does (Socket, ServerSocket, read, write, close, accept as the page gives them)"
+      progressing: "Names follow the style guide with a few exceptions (Socket, ServerSocket, read, write, close, accept as the page gives them)"
+      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the submission is named the way the assignment asks (course, assignment and your name or pseudonym) (Socket, ServerSocket, read, write, close, accept as the page gives them)"
       
 tags:
   - tcp
