@@ -105,7 +105,7 @@ info:
       preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
       beginning: "Many names do not follow the style guide or hide what a file, class or function does (Socket, ServerSocket, read, write, close, accept as the page gives them)"
       progressing: "Names follow the style guide with a few exceptions (Socket, ServerSocket, read, write, close, accept as the page gives them)"
-      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the submission is named the way the assignment asks (course, assignment and your name or pseudonym) (Socket, ServerSocket, read, write, close, accept as the page gives them)"
+      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the files use the names the assignment specifies, or else a reasonable, consistent convention of your choosing (Socket, ServerSocket, read, write, close, accept as the page gives them)"
       
 tags:
   - tcp
@@ -176,4 +176,4 @@ class ServerSocket {
 2. A `README` that says how to build and run your code, describes your packet format and your RTO method, and tells another team how to run your program.
 3. The results of the black-box test with the other team (which team, what you ran, what worked), as a short text or pdf file.
 4. One submission per team. Name all team members (up to 3) in the README and in the Canvas submission comment.
-5. Name the zip `tcpoverudp-<lastnames>` (for example `tcpoverudp-mongan-smith.zip`), since this page gives no naming rule. Submit it in Canvas on the course submission page for this assignment. Do not include `.o` files or executables. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.
+5. Name your files clearly and use the same naming convention throughout; this page does not prescribe names. Submit it in Canvas on the course submission page for this assignment. Do not include `.o` files or executables. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.

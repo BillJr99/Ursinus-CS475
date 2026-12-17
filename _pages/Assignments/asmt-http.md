@@ -39,7 +39,7 @@ info:
       - description: "Files, organization and naming"
         one: "Files are missing, unnamed, or mixed with build output and old copies."
         two: "The needed files are there, but with extra junk or unclear names."
-        three: "The needed files only, in a clear layout, with names that follow the style guide and the assignment."
+        three: "The needed files only, in a clear layout, with the names the assignment specifies, or else a reasonable, consistent convention of your choosing."
   rubric:
     - weight: 8
       description: "Accept the web server (and optional port) as command-line arguments"
@@ -124,7 +124,7 @@ info:
       preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
       beginning: "Many names do not follow the style guide or hide what a file, class or function does (for Python: snake_case functions and variables)"
       progressing: "Names follow the style guide with a few exceptions (for Python: snake_case functions and variables)"
-      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the submission is named the way the assignment asks (course, assignment and your name or pseudonym) (for Python: snake_case functions and variables)"
+      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the files use the names the assignment specifies, or else a reasonable, consistent convention of your choosing (for Python: snake_case functions and variables)"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
@@ -252,5 +252,5 @@ Note: please terminate the server as soon as you are finished with it.  We did n
 1. Your Python HTTP client source file (and any helper file it imports).
 2. A `README` that says how to run the client with its arguments and gives your answers to the bolded questions on this page.
 3. If you do the extra credit server, include its source file and say so in the README.
-4. Name your files and the folder or zip `<assignment>-<lastname>` (for example `httpclient-mongan.zip`), since this page does not give its own naming rule, and use the style guide for names inside your code.
+4. Name your files clearly and use the same naming convention throughout; this page does not prescribe names.
 5. Submit one zip file in Canvas on the course submission page for this assignment. Do not include `__pycache__`, virtual environments, or saved web pages. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.

@@ -36,7 +36,7 @@ info:
       - description: "Files, organization and naming"
         one: "Files are missing, unnamed, or mixed with build output and old copies."
         two: "The needed files are there, but with extra junk or unclear names."
-        three: "The needed files only, in a clear layout, with names that follow the style guide and the assignment."
+        three: "The needed files only, in a clear layout, with the names the assignment specifies, or else a reasonable, consistent convention of your choosing."
   rubric:
     - weight: 4
       description: "Approved proposal: group names, project summary and each member's responsibilities, sent by each student"
@@ -127,7 +127,7 @@ info:
       preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
       beginning: "Many names do not follow the style guide or hide what a file, class or function does"
       progressing: "Names follow the style guide with a few exceptions"
-      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the submission is named the way the assignment asks (course, assignment and your name or pseudonym)"
+      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the files use the names the assignment specifies, or else a reasonable, consistent convention of your choosing"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
@@ -165,4 +165,4 @@ Should a member of the team fail to participate to the standards set in the prop
 3. Your presentation slides, as a pdf or pptx file. Every team member presents live in class.
 4. Your approved group proposal (the names, summary and responsibilities document), included with the first draft.
 5. One submission per team: a zip file in Canvas, or the repository link if the instructor names one. Name all team members (2 to 3) in the submission.
-6. Name the zip `finalproject-<lastnames>` (for example `finalproject-mongan-smith.zip`), since this page gives no naming rule. For the first draft, submit your current state of the same items by its due date; the final submission is the finished version. Do not include `__pycache__`, `node_modules`, or other build output. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.
+6. Name your files clearly and use the same naming convention throughout; this page does not prescribe names. For the first draft, submit your current state of the same items by its due date; the final submission is the finished version. Do not include `__pycache__`, `node_modules`, or other build output. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.

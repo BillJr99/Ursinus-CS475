@@ -40,7 +40,7 @@ info:
       - description: "Files, organization and naming"
         one: "Files are missing, unnamed, or mixed with build output and old copies."
         two: "The needed files are there, but with extra junk or unclear names."
-        three: "The needed files only, in a clear layout, with names that follow the style guide and the assignment."
+        three: "The needed files only, in a clear layout, with the names the assignment specifies, or else a reasonable, consistent convention of your choosing."
   rubric:
     - weight: 10
       description: "Loop that reads the letter A or B and stops on any other letter"
@@ -119,7 +119,7 @@ info:
       preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
       beginning: "Many names do not follow the style guide or hide what a file, class or function does (the variable is named state)"
       progressing: "Names follow the style guide with a few exceptions (the variable is named state)"
-      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the submission is named the way the assignment asks (course, assignment and your name or pseudonym) (the variable is named state)"
+      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the files use the names the assignment specifies, or else a reasonable, consistent convention of your choosing (the variable is named state)"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
@@ -151,5 +151,5 @@ When finished, implement a socket program that sends these characters one at a t
 2. Your socket client and your socket server, in separate source files.
 3. Your state diagram, as an image or pdf (a clear scan or photo of a hand drawing is fine if it shows only the diagram).
 4. A `README` that says how to run the program, the client and the server, and where the diagram is.
-5. Name your files and the folder or zip `<assignment>-<lastname>` (for example `fsm-mongan.zip`), since this page does not give its own naming rule, and use the style guide for names inside your code.
+5. Name your files clearly and use the same naming convention throughout; this page does not prescribe names.
 6. Submit one zip file in Canvas on the course submission page for this assignment. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.

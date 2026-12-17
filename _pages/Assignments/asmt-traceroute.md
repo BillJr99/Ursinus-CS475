@@ -40,7 +40,7 @@ info:
       - description: "Files, organization and naming"
         one: "Files are missing, unnamed, or mixed with build output and old copies."
         two: "The needed files are there, but with extra junk or unclear names."
-        three: "The needed files only, in a clear layout, with names that follow the style guide and the assignment."
+        three: "The needed files only, in a clear layout, with the names the assignment specifies, or else a reasonable, consistent convention of your choosing."
   rubric:
     - weight: 10
       description: "Build a ping (ICMP echo) packet with struct: type 8, code, checksum, id, sequence number"
@@ -125,7 +125,7 @@ info:
       preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
       beginning: "Many names do not follow the style guide or hide what a file, class or function does (for Python: snake_case functions and variables)"
       progressing: "Names follow the style guide with a few exceptions (for Python: snake_case functions and variables)"
-      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the submission is named the way the assignment asks (course, assignment and your name or pseudonym) (for Python: snake_case functions and variables)"
+      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the files use the names the assignment specifies, or else a reasonable, consistent convention of your choosing (for Python: snake_case functions and variables)"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
@@ -210,5 +210,5 @@ Don't forget to re-initialize your variables each time through the loop (for exa
 
 1. Your Python source: the ping program from Part 1 and the traceroute program from Part 2 (one clearly organized script, or two files).
 2. A `README` that says how to run the program (it needs administrator rights to open a raw socket), gives your answers to the bolded questions on this page, and includes a sample traceroute run.
-3. Name your files and the folder or zip `<assignment>-<lastname>` (for example `traceroute-mongan.zip`), since this page does not give its own naming rule, and use the style guide for names inside your code.
+3. Name your files clearly and use the same naming convention throughout; this page does not prescribe names.
 4. Submit one zip file in Canvas on the course submission page for this assignment. Do not include `__pycache__`, virtual environments, or captured packet files such as `.pcap`. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.

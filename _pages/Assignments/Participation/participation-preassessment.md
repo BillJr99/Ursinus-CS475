@@ -70,10 +70,10 @@ info:
       proficient: "Points are in a logical order and consistent formatting"
     - weight: 3
       description: "Naming"
-      preemerging: "The file has a default or unclear name, with no name or pseudonym"
-      beginning: "The file does not say which assessment it is, or who wrote it"
-      progressing: "The file or its heading names the assessment and you, with a small inconsistency"
-      proficient: "The file or its heading names the course, the assessment (Pre-Assessment) and your name or pseudonym"
+      preemerging: "The file has a default or unclear name"
+      beginning: "The file name does not say which assessment it is, or who wrote it"
+      progressing: "The file name or heading says what it is, with a small inconsistency"
+      proficient: "The file has a clear name in a reasonable, consistent convention of your choosing, and it or its heading says it is the Pre-Assessment and who wrote it"
   
 tags:
   - participation

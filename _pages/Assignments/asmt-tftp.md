@@ -39,7 +39,7 @@ info:
       - description: "Files, organization and naming"
         one: "Files are missing, unnamed, or mixed with build output and old copies."
         two: "The needed files are there, but with extra junk or unclear names."
-        three: "The needed files only, in a clear layout, with names that follow the style guide and the assignment."
+        three: "The needed files only, in a clear layout, with the names the assignment specifies, or else a reasonable, consistent convention of your choosing."
   rubric:
     - weight: 10
       description: "State machine sketch: action, response and next expected message for each message type"
@@ -130,7 +130,7 @@ info:
       preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
       beginning: "Many names do not follow the style guide or hide what a file, class or function does (for Java: UpperCamelCase classes, lowerCamelCase methods)"
       progressing: "Names follow the style guide with a few exceptions (for Java: UpperCamelCase classes, lowerCamelCase methods)"
-      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the submission is named the way the assignment asks (course, assignment and your name or pseudonym) (for Java: UpperCamelCase classes, lowerCamelCase methods)"
+      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the files use the names the assignment specifies, or else a reasonable, consistent convention of your choosing (for Java: UpperCamelCase classes, lowerCamelCase methods)"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
@@ -200,7 +200,7 @@ The tftp service is using port 69 which requires superuser (administrator) acces
 1. Your TFTP server source (Part 1) and your TFTP client source (Part 2), in the same language for both (this page uses Java).
 2. Your state machine sketch from "The Protocol State Machine", as an image or pdf.
 3. A `README` that says how to start the server and the client, how to choose a port other than 69, and how you tested that they work with other TFTP programs.
-4. Name your files and the folder or zip `<assignment>-<lastname>` (for example `tftp-mongan.zip`), since this page does not give its own naming rule, and use the style guide for names inside your code.
+4. Name your files clearly and use the same naming convention throughout; this page does not prescribe names.
 5. Submit one zip file in Canvas on the course submission page for this assignment. Do not include `.class` files, `dist` or `build` folders, or the files you used to test transfers. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.
 
 [^1]: Image created by [staskobzar](https://github.com/staskobzar) under the [GPLv3 license](http://www.gnu.org/licenses/gpl-3.0.en.html).

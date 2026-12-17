@@ -90,10 +90,10 @@ info:
       proficient: "Sections follow the order of the assignment (RFC questions, then protocol design), the flow chart is legible, and formatting is consistent"
     - weight: 3
       description: "Naming"
-      preemerging: "The file has a default or unclear name (such as Document1), with no name or pseudonym"
+      preemerging: "The file has a default or unclear name (such as Document1)"
       beginning: "The name does not say what the file is, or items inside are unlabeled"
-      progressing: "The file name or headings give the course and assignment, with a small inconsistency"
-      proficient: "The file is named for the course, the assignment and your name or pseudonym, headings match the questions, and the diagram and message formats are labeled"
+      progressing: "The file name and headings are clear, with a small inconsistency"
+      proficient: "The file has a clear name in a reasonable, consistent convention of your choosing, headings match the questions, and the diagram and message formats are labeled"
       
 tags:
   - rfc
@@ -130,5 +130,5 @@ The Registrar wishes to do this as efficiently as possible, and so students woul
 1. Your written answers about RFCs, labeled to match the questions, as a Canvas written submission or a single pdf or docx file.
 2. Your answers to the three Registrar protocol questions, with your flow chart as an image or pdf that is easy to read.
 3. A description of the message format you chose, written so that someone else could use it.
-4. Name your files and the folder or zip `<assignment>-<lastname>` (for example `rfc-mongan.pdf`), since this page does not give its own naming rule, and use the style guide for names inside your code.
+4. Name your files clearly and use the same naming convention throughout; this page does not prescribe names.
 5. Submit in Canvas on the course submission page for this assignment. Do not paste long passages from the RFCs; short quotes with the RFC number are fine.

@@ -41,7 +41,7 @@ info:
       - description: "Files, organization and naming"
         one: "Files are missing, unnamed, or mixed with build output and old copies."
         two: "The needed files are there, but with extra junk or unclear names."
-        three: "The needed files only, in a clear layout, with names that follow the style guide and the assignment."
+        three: "The needed files only, in a clear layout, with the names the assignment specifies, or else a reasonable, consistent convention of your choosing."
   rubric:
     - weight: 12
       description: "Multi-threaded chat server: a thread is spawned for every accepted connection"
@@ -126,7 +126,7 @@ info:
       preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
       beginning: "Many names do not follow the style guide or hide what a file, class or function does"
       progressing: "Names follow the style guide with a few exceptions"
-      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the submission is named the way the assignment asks (course, assignment and your name or pseudonym)"
+      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the files use the names the assignment specifies, or else a reasonable, consistent convention of your choosing"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
@@ -278,7 +278,7 @@ As a summary, here is what to do.  You might want to write separate programs (pr
 1. Your Java source for the threaded chat server and client, and your key generation, encrypt and decrypt code. You may submit one project or one per program, as the Summary allows.
 2. A `README` that says how to build and run the chat, which end-of-message method you chose (for example a 0 or a count), and your answer to what you noticed about the encrypt and decrypt functions.
 3. Do not include `rsamath.jar` unless the instructor asks for it; say in the README where you put it so the grader can add it to the classpath.
-4. Name your files and the folder or zip `<assignment>-<lastname>` (for example `minicrypto-mongan.zip`), since this page does not give its own naming rule, and use the style guide for names inside your code.
+4. Name your files clearly and use the same naming convention throughout; this page does not prescribe names.
 5. Submit one zip file in Canvas on the course submission page for this assignment. Do not include `.class` files, `dist` or `build` folders, or NetBeans files other than the source. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.
 
 ## A Note About Export Controls

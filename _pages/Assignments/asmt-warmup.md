@@ -87,10 +87,10 @@ info:
       proficient: "Answers follow the order of the page, with the survey first and the syllabus second, and one consistent format"
     - weight: 3
       description: "Naming"
-      preemerging: "The submission has a default or unclear name, and nothing identifies you or your pseudonym"
-      beginning: "Your name or pseudonym is on some but not all of the work"
-      progressing: "Your name or pseudonym is on the work, with one inconsistency (for example the headshot file name is IMG_001)"
-      proficient: "Your name or pseudonym is used consistently, files have recognizable names (such as headshot.jpg), and the posts have your name"
+      preemerging: "Files have default or unclear names, and nothing identifies you or your pseudonym"
+      beginning: "Your name or pseudonym is on some but not all of the work, or names are inconsistent"
+      progressing: "Your name or pseudonym is on the work, with one inconsistent file name"
+      proficient: "Files have clear names that follow one consistent convention of your choosing, and your name or pseudonym is on the work and the posts"
   
 tags:
   - introduction
