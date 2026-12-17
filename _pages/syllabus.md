@@ -192,7 +192,6 @@ schedule:
   - dtitle: "Programming Assignment: Warmup Handed Out"
     dlink: "./Assignments/Warmup"
     points: 10 
-    submission_types: "noupload"    
 - week: "0"
   date: "2"
   title: "Sending Packets"  
@@ -236,7 +235,6 @@ schedule:
   - dtitle: "Programming Assignment: Warmup Due"
     dlink: "./Assignments/Warmup"
     points: 10  
-    submission_types: "noupload"    
   readings:
   - rtitle: "Kurose and Ross: Protocol Layers"
     rlink: "https://youtu.be/IZ_PnVXtMeY"  
