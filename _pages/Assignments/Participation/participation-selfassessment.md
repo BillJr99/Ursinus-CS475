@@ -53,7 +53,7 @@ info:
     - weight: 3
       description: "Submission logistics"
       preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no document attached)"
-      beginning: "Submitted, but two or more things are wrong: the course submission page in Canvas, as a written submission not used as the directions say, wrong file type, more than one conflicting submission, or links that do not open"
+      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
       progressing: "Submitted in the right place and form with one small problem: the document does not open"
       proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas, as a written submission), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
     - weight: 5
@@ -112,6 +112,6 @@ The grade you assign should be based on your ability to speak to the considerati
 
 1. One written self-assessment of about one page (there is no length limit), as a Canvas written submission or a single pdf or docx file.
 2. Address each area from your pre-assessment, and state the grade you give yourself out of the points listed for this page.
-3. Submit in Canvas on the course submission page for this assignment. There is no code and no extra files.
+3. Submit on the course submission page for this assignment in Canvas. There is no code and there are no extra files.
 
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin

@@ -58,9 +58,9 @@ info:
     - weight: 3
       description: "Submission logistics"
       preemerging: "Nothing reached the submission place, or it is the wrong item entirely (nothing was submitted in Canvas)"
-      beginning: "Submitted, but two or more things are wrong: the course submission page in Canvas (one submission with answers and the headshot) not used as the directions say, wrong file type, more than one conflicting submission, or links that do not open"
+      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
       progressing: "Submitted in the right place and form with one small problem: the headshot or answers are missing"
-      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas (one submission with answers and the headshot)), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
+      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas, one submission with answers and the headshot), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
     - weight: 5
       description: "Documentation"
       preemerging: "The answers are unnumbered and unlabeled, so the grader cannot tell which question each answers"
@@ -185,7 +185,7 @@ Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so r
 ## What to Turn In
 
 1. One Canvas submission that holds your survey answers (questions 1 to 13, including any pseudonym request) and your answers to the syllabus questions.
-2. Attach your headshot picture to that submission as an image file (jpg or png).
-3. Post your introduction and your reply on the Canvas Introductions discussion forum; these are posts, not files.
+2. Attach your headshot to that submission as an image file (jpg or png).
+3. Post your introduction and your reply on the Canvas Introductions discussion forum. These are posts, not files.
 4. Take the Syllabus Quiz in Canvas.
-5. Submit in Canvas only. There is no documentation to write and no code, and the office hours poll is not graded.
+5. Submit in Canvas only. There is no code and no documentation to write, and the office hours poll is not graded.

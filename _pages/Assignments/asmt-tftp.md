@@ -98,7 +98,7 @@ info:
     - weight: 3
       description: "Submission logistics"
       preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source files attached)"
-      beginning: "Submitted, but two or more things are wrong: the course submission page in Canvas not used as the directions say, wrong file type, more than one conflicting submission, or links that do not open"
+      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
       progressing: "Submitted in the right place and form with one small problem: a file is missing or the README link does not open"
       proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
     - weight: 5
@@ -122,9 +122,9 @@ info:
     - weight: 3
       description: "Organization"
       preemerging: "Files are in one unsorted pile, code is not grouped in a way a reader can follow, and formatting is inconsistent"
-      beginning: "Some structure is visible, but the server code, the client code and the shared message code kept in clear packages or folders is unclear or formatting changes from file to file"
-      progressing: "The server code, the client code and the shared message code kept in clear packages or folders is clear with minor lapses in ordering, indentation or consistent formatting"
-      proficient: "The server code, the client code and the shared message code kept in clear packages or folders is clear and logical, code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
+      beginning: "Some structure is visible, but the layout (the server code, the client code and the shared message code kept in clear packages or folders) is unclear or formatting changes from file to file"
+      progressing: "The layout is clear (the server code, the client code and the shared message code kept in clear packages or folders), with minor lapses in ordering, indentation or consistent formatting"
+      proficient: "The layout is clear and logical (the server code, the client code and the shared message code kept in clear packages or folders), code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
     - weight: 3
       description: "Naming"
       preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
@@ -200,7 +200,7 @@ The tftp service is using port 69 which requires superuser (administrator) acces
 1. Your TFTP server source (Part 1) and your TFTP client source (Part 2), in the same language for both (this page uses Java).
 2. Your state machine sketch from "The Protocol State Machine", as an image or pdf.
 3. A `README` that says how to start the server and the client, how to choose a port other than 69, and how you tested that they work with other TFTP programs.
-4. Name your files clearly and use the same naming convention throughout; this page does not prescribe names.
-5. Submit one zip file in Canvas on the course submission page for this assignment. Do not include `.class` files, `dist` or `build` folders, or the files you used to test transfers. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.
+4. Name your files clearly, and use the same naming convention throughout. This page does not prescribe names.
+5. Submit one zip file on the course submission page for this assignment in Canvas. Do not include the files you used to test transfers. Leave out build output, compiled files, IDE and operating system files, old copies, and large data files. If you use a repository, add a `.gitignore` so these stay out.
 
 [^1]: Image created by [staskobzar](https://github.com/staskobzar) under the [GPLv3 license](http://www.gnu.org/licenses/gpl-3.0.en.html).

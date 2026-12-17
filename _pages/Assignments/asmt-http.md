@@ -92,7 +92,7 @@ info:
     - weight: 3
       description: "Submission logistics"
       preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source files attached)"
-      beginning: "Submitted, but two or more things are wrong: the course submission page in Canvas not used as the directions say, wrong file type, more than one conflicting submission, or links that do not open"
+      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
       progressing: "Submitted in the right place and form with one small problem: a file is missing or the README link does not open"
       proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
     - weight: 5
@@ -116,9 +116,9 @@ info:
     - weight: 3
       description: "Organization"
       preemerging: "Files are in one unsorted pile, code is not grouped in a way a reader can follow, and formatting is inconsistent"
-      beginning: "Some structure is visible, but a client script with its helper functions (connect, read_response) in one clear order is unclear or formatting changes from file to file"
-      progressing: "A client script with its helper functions (connect, read_response) in one clear order is clear with minor lapses in ordering, indentation or consistent formatting"
-      proficient: "A client script with its helper functions (connect, read_response) in one clear order is clear and logical, code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
+      beginning: "Some structure is visible, but the layout (a client script with its helper functions (connect, read_response) in one clear order) is unclear or formatting changes from file to file"
+      progressing: "The layout is clear (a client script with its helper functions (connect, read_response) in one clear order), with minor lapses in ordering, indentation or consistent formatting"
+      proficient: "The layout is clear and logical (a client script with its helper functions (connect, read_response) in one clear order), code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
     - weight: 3
       description: "Naming"
       preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
@@ -249,8 +249,8 @@ Note: please terminate the server as soon as you are finished with it.  We did n
 
 ## What to Turn In
 
-1. Your Python HTTP client source file (and any helper file it imports).
+1. Your Python HTTP client source file, and any helper file it imports.
 2. A `README` that says how to run the client with its arguments and gives your answers to the bolded questions on this page.
 3. If you do the extra credit server, include its source file and say so in the README.
-4. Name your files clearly and use the same naming convention throughout; this page does not prescribe names.
-5. Submit one zip file in Canvas on the course submission page for this assignment. Do not include `__pycache__`, virtual environments, or saved web pages. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.
+4. Name your files clearly, and use the same naming convention throughout. This page does not prescribe names.
+5. Submit one zip file on the course submission page for this assignment in Canvas. Do not include saved web pages or virtual environments. Leave out build output, compiled files, IDE and operating system files, old copies, and large data files. If you use a repository, add a `.gitignore` so these stay out.

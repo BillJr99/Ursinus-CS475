@@ -53,7 +53,7 @@ info:
       preemerging: "The program counts the A and B characters (or uses more than the one variable)"
       beginning: "A state variable exists, but a counter is also kept, or it takes values outside 0 to 3"
       progressing: "The program uses only state, but the meaning of a value does not match the page (0 = both even, 1 = A odd, 2 = B odd, 3 = both odd)"
-      proficient: "Only the variable state (0 to 3) is used, with the meaning given on the page, and starts at 0, and no character counts are kept"
+      proficient: "The program uses only the variable state (0 to 3), with the meaning given on the page, starts it at 0, and keeps no character counts"
     - weight: 14
       description: "Conditional sets the correct next state for every state and input (all 8 cases)"
       preemerging: "Transitions are missing or the program does not run"
@@ -87,7 +87,7 @@ info:
     - weight: 3
       description: "Submission logistics"
       preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source files attached)"
-      beginning: "Submitted, but two or more things are wrong: the course submission page in Canvas not used as the directions say, wrong file type, more than one conflicting submission, or links that do not open"
+      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
       progressing: "Submitted in the right place and form with one small problem: a file is missing or the README link does not open"
       proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
     - weight: 5
@@ -111,9 +111,9 @@ info:
     - weight: 3
       description: "Organization"
       preemerging: "Files are in one unsorted pile, code is not grouped in a way a reader can follow, and formatting is inconsistent"
-      beginning: "Some structure is visible, but the local program, the client and the server kept apart, with the diagram beside them is unclear or formatting changes from file to file"
-      progressing: "The local program, the client and the server kept apart, with the diagram beside them is clear with minor lapses in ordering, indentation or consistent formatting"
-      proficient: "The local program, the client and the server kept apart, with the diagram beside them is clear and logical, code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
+      beginning: "Some structure is visible, but the layout (the local program, the client and the server kept apart, with the diagram beside them) is unclear or formatting changes from file to file"
+      progressing: "The layout is clear (the local program, the client and the server kept apart, with the diagram beside them), with minor lapses in ordering, indentation or consistent formatting"
+      proficient: "The layout is clear and logical (the local program, the client and the server kept apart, with the diagram beside them), code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
     - weight: 3
       description: "Naming"
       preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
@@ -147,9 +147,9 @@ When finished, implement a socket program that sends these characters one at a t
 
 ## What to Turn In
 
-1. Your state machine program, written in the language you choose (say which in your README), with the loop and conditional that track the four states.
+1. Your state machine program, in the language you choose (say which in the README). It uses a loop and a conditional to track the four states.
 2. Your socket client and your socket server, in separate source files.
-3. Your state diagram, as an image or pdf (a clear scan or photo of a hand drawing is fine if it shows only the diagram).
+3. Your state diagram as an image or pdf. A clear scan or photo of a hand drawing is fine if it shows only the diagram.
 4. A `README` that says how to run the program, the client and the server, and where the diagram is.
-5. Name your files clearly and use the same naming convention throughout; this page does not prescribe names.
-6. Submit one zip file in Canvas on the course submission page for this assignment. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.
+5. Name your files clearly, and use the same naming convention throughout. This page does not prescribe names.
+6. Submit one zip file on the course submission page for this assignment in Canvas. Leave out build output, compiled files, IDE and operating system files, old copies, and large data files. If you use a repository, add a `.gitignore` so these stay out.

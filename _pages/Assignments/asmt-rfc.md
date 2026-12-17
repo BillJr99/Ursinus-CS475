@@ -61,7 +61,7 @@ info:
     - weight: 3
       description: "Submission logistics"
       preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no document attached)"
-      beginning: "Submitted, but two or more things are wrong: the course submission page in Canvas, as a written submission not used as the directions say, wrong file type, more than one conflicting submission, or links that do not open"
+      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
       progressing: "Submitted in the right place and form with one small problem: the flow chart is missing or does not open"
       proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas, as a written submission), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
     - weight: 5
@@ -130,5 +130,5 @@ The Registrar wishes to do this as efficiently as possible, and so students woul
 1. Your written answers about RFCs, labeled to match the questions, as a Canvas written submission or a single pdf or docx file.
 2. Your answers to the three Registrar protocol questions, with your flow chart as an image or pdf that is easy to read.
 3. A description of the message format you chose, written so that someone else could use it.
-4. Name your files clearly and use the same naming convention throughout; this page does not prescribe names.
-5. Submit in Canvas on the course submission page for this assignment. Do not paste long passages from the RFCs; short quotes with the RFC number are fine.
+4. Name your files clearly, and use the same naming convention throughout. This page does not prescribe names.
+5. Submit on the course submission page for this assignment in Canvas. Do not paste long passages from the RFCs; short quotes with the RFC number are fine.

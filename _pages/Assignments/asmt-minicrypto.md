@@ -94,9 +94,9 @@ info:
     - weight: 3
       description: "Submission logistics"
       preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source files attached)"
-      beginning: "Submitted, but two or more things are wrong: the course submission page in Canvas (one submission, or one per program if you split it as the Summary allows) not used as the directions say, wrong file type, more than one conflicting submission, or links that do not open"
+      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
       progressing: "Submitted in the right place and form with one small problem: a file is missing or the README link does not open"
-      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas (one submission, or one per program if you split it as the Summary allows)), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
+      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas, one submission, or one per program if you split it as the Summary allows), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
     - weight: 5
       description: "Documentation"
       preemerging: "No README or comments, so a grader cannot tell how to build or run the program"
@@ -118,9 +118,9 @@ info:
     - weight: 3
       description: "Organization"
       preemerging: "Files are in one unsorted pile, code is not grouped in a way a reader can follow, and formatting is inconsistent"
-      beginning: "Some structure is visible, but folders for the chat code and the key and math code is unclear or formatting changes from file to file"
-      progressing: "Folders for the chat code and the key and math code is clear with minor lapses in ordering, indentation or consistent formatting"
-      proficient: "Folders for the chat code and the key and math code is clear and logical, code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
+      beginning: "Some structure is visible, but the layout (folders for the chat code and the key and math code) is unclear or formatting changes from file to file"
+      progressing: "The layout is clear (folders for the chat code and the key and math code), with minor lapses in ordering, indentation or consistent formatting"
+      proficient: "The layout is clear and logical (folders for the chat code and the key and math code), code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
     - weight: 3
       description: "Naming"
       preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
@@ -277,9 +277,9 @@ As a summary, here is what to do.  You might want to write separate programs (pr
 
 1. Your Java source for the threaded chat server and client, and your key generation, encrypt and decrypt code. You may submit one project or one per program, as the Summary allows.
 2. A `README` that says how to build and run the chat, which end-of-message method you chose (for example a 0 or a count), and your answer to what you noticed about the encrypt and decrypt functions.
-3. Do not include `rsamath.jar` unless the instructor asks for it; say in the README where you put it so the grader can add it to the classpath.
-4. Name your files clearly and use the same naming convention throughout; this page does not prescribe names.
-5. Submit one zip file in Canvas on the course submission page for this assignment. Do not include `.class` files, `dist` or `build` folders, or NetBeans files other than the source. Do not include build output, compiled files, IDE or operating system files, old copies, or large data files. If you submit a repository, add a `.gitignore` so these stay out.
+3. Do not include `rsamath.jar` unless the instructor asks for it. Say in the README where you put it, so the grader can add it to the classpath.
+4. Name your files clearly, and use the same naming convention throughout. This page does not prescribe names.
+5. Submit one zip file on the course submission page for this assignment in Canvas. Do not include `.class` files, `dist` or `build` folders, or NetBeans files other than the source. Leave out build output, compiled files, IDE and operating system files, old copies, and large data files. If you use a repository, add a `.gitignore` so these stay out.
 
 ## A Note About Export Controls
 
