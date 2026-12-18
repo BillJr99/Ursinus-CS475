@@ -7,6 +7,7 @@ title: "CS475: Computer Networks - Participation Self Assessment"
 info:
   coursenum: CS475
   points: 10
+  purpose: "Looking honestly at your own work is a skill you will use after college. You judge your participation against the plan you made in the pre-assessment, and explain your grade the way you would explain it to someone who watched you all term."
   rubric:
     - weight: 14
       description: "State a self-assigned grade out of the points given, with a reason"
@@ -45,73 +46,81 @@ info:
       progressing: "Mostly balanced, with some evidence"
       proficient: "Balanced and fair: written as if observing yourself, with evidence, neither overly harsh nor inflated"
     - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted more than 5 days after the due date, in final exams week (nothing is accepted then), or not before the deliverable closed 10 days after the due date"
-      beginning: "Submitted 2 to 5 days after the due date, so 20% to 50% was taken off under the late policy (10% per day)"
-      progressing: "Submitted within 1 day after the due date, so 10% was taken off under the late policy"
-      proficient: "Submitted on or before the due date and time, with no late penalty"
-    - weight: 3
-      description: "Submission logistics"
-      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no document attached)"
-      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
-      progressing: "Submitted in the right place and form with one small problem: the document does not open"
-      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas, as a written submission), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
+      description: "On time"
+      preemerging: "Not submitted before the assignment locks (10 days after the due date)."
+      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
+      progressing: "Submitted up to one day late (10% off)."
+      proficient: "Submitted on Canvas by the due date and time."
     - weight: 5
-      description: "Documentation"
-      preemerging: "The document has no structure and cannot be followed"
-      beginning: "Ideas are present, but paragraphs run together with no headings or order"
-      progressing: "Ideas are in clear paragraphs, with a point that is vague or runs long"
-      proficient: "The reflection is clear, in plain sentences, with a paragraph per idea and about one page (there is no limit)"
-    - weight: 3
+      description: "Documented"
+      preemerging: "No name, and nothing shows which assessment this is."
+      beginning: "Your name is there, but nothing says which assessment it is or what AI tools you used, if any."
+      progressing: "Your name and the assessment are there, but the note on AI use is missing."
+      proficient: "Your name and the assessment are at the top, and a last line says what AI tools you used and how, or that you used none."
+    - weight: 6
       description: "All required files included"
-      preemerging: "Most required items are missing (your written self-assessment)"
-      beginning: "Two or more required items are missing or will not open (the written self-assessment)"
-      progressing: "Every required item is present, but one will not open, is empty, or is the wrong version"
-      proficient: "Every required item is present, opens, and is the final version: your written self-assessment"
+      preemerging: "Nothing is submitted, or the submission is not the assessment."
+      beginning: "The submission is there, but it is empty or will not open."
+      progressing: "The assessment is there and opens, but it is the wrong version."
+      proficient: "One written submission, or one pdf or docx file, holds the whole assessment, opens, and is the final version."
     - weight: 3
       description: "Nothing extraneous"
-      preemerging: "The submission is buried in unrelated material: drafts, unrelated attachments and copied text, IDE and operating system files, copies of old versions, or secrets such as passwords or keys"
-      beginning: "Several unneeded items are included (for example drafts, unrelated attachments and copied text, IDE or operating system files, or duplicate and old copies)"
-      progressing: "One unneeded item is included (for example a stray backup, an IDE folder, or a hidden system file)"
-      proficient: "Only the required items are included: no drafts, unrelated attachments and copied text, no IDE or operating system files, no duplicate or old copies, no large data files, and no passwords or keys"
+      preemerging: "The submission is mostly unrelated material."
+      beginning: "Several unneeded items are included, such as drafts or copies of the prompt."
+      progressing: "One unneeded item is included, such as the prompt pasted in."
+      proficient: "Only your assessment is submitted, with no drafts, pasted prompt or extra files."
     - weight: 3
-      description: "Organization"
-      preemerging: "The reflection has no order"
-      beginning: "Some order, but the points are mixed"
-      progressing: "Points are in a clear order with a minor lapse"
-      proficient: "Points are in a logical order and consistent formatting"
+      description: "Well organized"
+      preemerging: "Ideas appear in no clear order."
+      beginning: "The areas are mixed together, so it is hard to tell which point answers which part."
+      progressing: "The areas are in order, with one point out of place."
+      proficient: "Each area gets its own short paragraph or list item, in the order the page asks."
     - weight: 3
-      description: "Naming"
-      preemerging: "The file has a default or unclear name"
-      beginning: "The file name does not say which assessment it is, or who wrote it"
-      progressing: "The file name or heading says what it is, with a small inconsistency"
-      proficient: "The file has a clear name in a reasonable, consistent convention of your choosing, and it or its heading says it is the Self-Assessment and who wrote it"
-  
+      description: "Properly named"
+      preemerging: "The file name gives no clue what it holds, such as Document1.docx."
+      beginning: "The file name gives your name or the assessment, but not both."
+      progressing: "The file name gives your name and the assessment, but it does not match how you name your other course files."
+      proficient: "The file name says whose assessment it is and which one (for example, Lastname-SelfAssessment.pdf), and it follows the same convention as your other files for this course. This does not apply to a Canvas written submission."
+
 tags:
   - participation
-  
+
 ---
 
-At various times during the course, you will be asked to write a brief self-assessment \[[^1]\] (one page is fine, though there is no limit) that includes a grade on your performance to date (out of the number of points given here).
+## What to Do
 
-## Self-Assessment
+Write a brief self-assessment \[[^1]\] of about one page, though there is no limit, with a grade for your performance to date, out of the points on this page.
 
-During each self-assessment, you should evaluate and provide a grade on your performance in light of the areas you highlighted in the [Pre-Assessment](./PreAssessment) stage.  Areas to consider in your self-evaluation might include some or all of the following items (and beyond) \[[^1]\]:
+1. Look back at the areas in your [Pre-Assessment](./PreAssessment). For each area, say what you did and how it went.
+2. Think about these items, and include the ones that apply to you:
 
-- Completing your work on-time
-- Showing up regularly
-- Participation, including the quality of your contributions in Zoom, on Canvas, in both small group and big group discussions, listening and note-taking as well as speaking; the quality of your written work, including reflections and activity question prompts
-- How happy you are with your performance and the effort you put in
-- The extent to which you engaged deeply with the readings and class discussions
-- Your role in contributing to your classmates’ learning, including asking questions and active listening
-- What this class has led you to question, realize, and/or understand
+   - Completing your work on time, and showing up regularly.
+   - The quality of your contributions, in class and on Canvas, in small and large group discussions. Listening and note-taking count as well as speaking, and so does the quality of your written work, including reflections and activity question prompts.
+   - How happy you are with your performance and the effort you put in.
+   - How deeply you engaged with the readings and class discussions.
+   - Your role in your classmates' learning, including asking questions and active listening.
+   - What this class has led you to question, realize or understand.
 
-The grade you assign should be based on your ability to speak to the considerations above and in your pre-assessment.  The grade you assign will be the grade recorded for these activities unless there is a significant disparity between the assessment and your observed classroom performance.  To do this honestly, and not overly harshly, consider your evaluation from a third-person perspective: how might you evaluate yourself if you observed your activities and behaviors from another's perspective?  Have you contributed to the class in ways that has enhanced someone else's learning experience?  Have you engaged with others in ways that has enhanced your own learning experience?
+3. State the grade you give yourself, out of the points on this page, and give your reasons.
+4. Check your grade from the outside. Imagine watching your own activities and behavior as someone else. Have you contributed in ways that improved someone else's learning? Have you engaged with others in ways that improved yours? Be honest, and not overly harsh.
+
+I record the grade you assign unless it differs greatly from what I have seen in class.
 
 ## What to Turn In
 
-1. One written self-assessment of about one page (there is no length limit), as a Canvas written submission or a single pdf or docx file.
-2. Address each area from your pre-assessment, and state the grade you give yourself out of the points listed for this page.
-3. Submit on the course submission page for this assignment in Canvas. There is no code and there are no extra files.
+Submit one written self-assessment of about one page on the course submission page for this assignment in Canvas. Use a Canvas written submission, or one pdf or docx file. Address each area from your pre-assessment, and state your grade out of the points listed for this page. There is no code, and there are no extra files.
+
+## How It Is Graded
+
+The rubric below has one row for each of the points above, plus rows for turning the work in on time, documenting it, including everything, leaving out anything extra, organizing it and naming it. The Proficient column is a checklist: if your work matches every entry, you have full credit.
+
+## Self-Check
+
+Before you submit, check that:
+
+- Your grade is a number out of the points on this page, and a reason comes with it.
+- Each area from your pre-assessment is mentioned, with what you did.
+- You include something you did well and something you want to improve.
+- Your name and a line about AI tools are at the top and bottom.
 
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin
