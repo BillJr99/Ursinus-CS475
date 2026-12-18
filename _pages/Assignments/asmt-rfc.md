@@ -7,6 +7,7 @@ title: "CS475: Computer Networks - Introduction to the RFC"
 info:
   coursenum: CS475
   points: 100
+  purpose: "Every protocol on the Internet is defined in a document called an RFC. Learning to read one, and then to write the beginnings of your own, prepares you to implement real protocols in the rest of the course."
   goals:
     - To explain the basic components of an RFC
   rubric:
@@ -53,82 +54,98 @@ info:
       progressing: "Opcodes exist, but they are not unique or the rest of the format is missing"
       proficient: "Every message has a unique opcode and a stated format for the rest of its content, and the format is written down"
     - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted more than 5 days after the due date, in final exams week (nothing is accepted then), or not before the deliverable closed 10 days after the due date"
-      beginning: "Submitted 2 to 5 days after the due date, so 20% to 50% was taken off under the late policy (10% per day)"
-      progressing: "Submitted within 1 day after the due date, so 10% was taken off under the late policy"
-      proficient: "Submitted on or before the due date and time, with no late penalty"
-    - weight: 3
-      description: "Submission logistics"
-      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no document attached)"
-      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
-      progressing: "Submitted in the right place and form with one small problem: the flow chart is missing or does not open"
-      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas, as a written submission), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
+      description: "On time"
+      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
+      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
+      progressing: "Submitted up to one day late (10% off)."
+      proficient: "Submitted on Canvas by the due date and time."
     - weight: 5
-      description: "Documentation"
-      preemerging: "The written work has no structure and cannot be followed"
-      beginning: "The written work is hard to follow: answers are not tied to the questions, or the message format is not stated"
-      progressing: "The written work is clear with one gap (for example one answer is not labeled, or the message format is described only in part)"
-      proficient: "Answers are labeled to match the questions, each in complete sentences, and the message format you chose is written down so someone else could use it"
-    - weight: 3
+      description: "Documented"
+      preemerging: "The written work has no structure and cannot be followed."
+      beginning: "The written work is hard to follow: answers are not tied to the questions, or the message format is not stated."
+      progressing: "The written work is clear with one gap, such as one unlabeled answer, or nothing says what AI tools you used."
+      proficient: "Answers are labeled to match the questions, each in complete sentences, the message format you chose is written down so someone else could use it, and a last line says what AI tools you used and how, or that you used none."
+    - weight: 6
       description: "All required files included"
-      preemerging: "Most required items are missing (the written answers, the flow chart and the message format description)"
-      beginning: "Two or more required items are missing or will not open (answers, flow chart, message format)"
-      progressing: "Every required item is present, but one will not open, is empty, or is the wrong version"
-      proficient: "Every required item is present, opens, and is the final version: the written answers, the flow chart and the message format description"
+      preemerging: "Most required items are missing."
+      beginning: "Two or more of these are missing or will not open: the written answers, the flow chart and the message format description."
+      progressing: "Every item is present, but one will not open, is empty, or is the wrong version."
+      proficient: "The written answers, the flow chart and the message format description are all present, open, and are the final version."
     - weight: 3
       description: "Nothing extraneous"
-      preemerging: "The submission is buried in unrelated material: drafts, photos of unrelated notes, and copied RFC text beyond short quotes, IDE and operating system files, copies of old versions, or secrets such as passwords or keys"
-      beginning: "Several unneeded items are included (for example drafts, photos of unrelated notes, and copied RFC text beyond short quotes, IDE or operating system files, or duplicate and old copies)"
-      progressing: "One unneeded item is included (for example a stray backup, an IDE folder, or a hidden system file)"
-      proficient: "Only the required items are included: no drafts, photos of unrelated notes, and copied RFC text beyond short quotes, no IDE or operating system files, no duplicate or old copies, no large data files, and no passwords or keys"
+      preemerging: "The submission is buried in drafts, unrelated notes and copied RFC text."
+      beginning: "Several unneeded items are included, such as drafts, photos of unrelated notes or long passages copied from an RFC."
+      progressing: "One unneeded item is included, such as a stray draft or a long quote."
+      proficient: "Only the required items are included: no drafts, unrelated notes, copied RFC text beyond short quotes with the RFC number, or old copies."
     - weight: 3
-      description: "Organization"
-      preemerging: "Sections are in no order, and the flow chart is on a separate unlabeled page or unreadable"
-      beginning: "Some sections can be found, but the order or layout hides which part answers which question"
-      progressing: "Sections are in the order of the assignment, with minor layout problems (small or crowded diagram)"
-      proficient: "Sections follow the order of the assignment (RFC questions, then protocol design), the flow chart is legible, and formatting is consistent"
+      description: "Well organized"
+      preemerging: "Sections are in no order, and the flow chart is on a separate unlabeled page or unreadable."
+      beginning: "Some sections can be found, but the order hides which part answers which question."
+      progressing: "Sections follow the order of the assignment, with minor layout problems such as a small or crowded diagram."
+      proficient: "Sections follow the order of the assignment (RFC questions, then protocol design), the flow chart is legible, and formatting is consistent."
     - weight: 3
-      description: "Naming"
-      preemerging: "The file has a default or unclear name (such as Document1)"
-      beginning: "The name does not say what the file is, or items inside are unlabeled"
-      progressing: "The file name and headings are clear, with a small inconsistency"
-      proficient: "The file has a clear name in a reasonable, consistent convention of your choosing, headings match the questions, and the diagram and message formats are labeled"
-      
+      description: "Properly named"
+      preemerging: "The file has a default or unclear name (such as Document1)."
+      beginning: "The name does not say what the file is, or items inside are unlabeled."
+      progressing: "The file name and headings are clear, with a small inconsistency."
+      proficient: "File names follow the ones this page gives, or else one reasonable convention of your own, used for all your course files. Headings match the questions, and the diagram and message formats are labeled."
+
 tags:
   - rfc
-  
+
 ---
 
-## The RFC
+## What to Do
 
-Review the following standard Request for Comments (RFC) documents, which describe the message formats and workflow of protocols.
+You will read about real protocols, and then design a small one.
 
-- FTP: [RFC 959](https://tools.ietf.org/html/rfc959) 
-- DNS [RFC 1034](https://tools.ietf.org/html/rfc1034) 
-- HTTP 1.1: [RFC 2616](https://tools.ietf.org/html/rfc2616) 
-- SMTP: [RFC 2821](https://tools.ietf.org/html/rfc2821) 
-- XMPP: [RFC 3920](https://tools.ietf.org/html/rfc3920) 
-- SSH: [RFC 4250](https://tools.ietf.org/html/rfc4250)
+### Part 1: Read Some RFCs
 
-Describe, in your own words, what an RFC is.  What are the major components common to each RFC, and what do you notice about their structure?  How do RFC documents differentiate between what an implementing program *must* do, and what a program can optionally do? If an implementing program handles a protocol concept in an optional but non-standard way, what are the risks?
+1. Read the first few sections of at least three of these Request for Comments (RFC) documents. Each one describes the message formats and workflow of a protocol.
 
-This spoof [RFC 2324](https://tools.ietf.org/html/rfc2324) describes an HTTP-like protocol for controlling a cofee pot, and is a great place to start when reading about the types of standards proposed by an RFC.
+   - FTP: [RFC 959](https://tools.ietf.org/html/rfc959)
+   - DNS: [RFC 1034](https://tools.ietf.org/html/rfc1034)
+   - HTTP 1.1: [RFC 2616](https://tools.ietf.org/html/rfc2616)
+   - SMTP: [RFC 2821](https://tools.ietf.org/html/rfc2821)
+   - XMPP: [RFC 3920](https://tools.ietf.org/html/rfc3920)
+   - SSH: [RFC 4250](https://tools.ietf.org/html/rfc4250)
 
-## Designing a Protocol
+   The spoof [RFC 2324](https://tools.ietf.org/html/rfc2324) describes an HTTP-like protocol for controlling a coffee pot. It is a good place to start, because it has the same parts as a real one.
+2. Answer these questions in your own words, with evidence from the RFCs you read, such as a short quote or a section number:
 
-Imagine that the course registration process did not involve using a computer to sign up for classes using a web-page.  Instead, you called the Registrar on the telephone, and let them know which classes you wished to take.  In turn, the Registrar would inform you if you are able to take those classes, and, if so, would register you for those classes and confirm your schedule.
+   - What is an RFC? What major components do they share, and what do you notice about their structure?
+   - How does an RFC tell an implementation what it *must* do from what it *may* do?
+   - If a program handles an optional part of a protocol in a non-standard way, what are the risks?
 
-The Registrar wishes to do this as efficiently as possible, and so students would ask standardized questions (in other words, every student conversation should be exactly the same).  
+### Part 2: Design a Protocol
 
-1. What questions and answers might you ask of the Registrar to learn about course availability and to register for classes?
-2. What errors might you anticipate (as an example, a class might be full), and what messages should be sent back and forth to note the different types of errors?
-3. Diagram a **flow chart** that allows a student to register for a course, learn whether their registration was successful, and continue registering for courses, one-by-one, until the registration process is complete.  Each arrow connecting the states in your flow chart should represent a message sent or received.  Each message should have an opcode (a unique number), followed by more information in whatever format you choose (more numeric codes, text, or a combination of the two).  Write down the format you chose for your messages!
+Imagine that registering for classes did not use a web page. You would call the Registrar on the telephone and say which classes you want. The Registrar would tell you whether you can take them and, if so, register you and confirm your schedule. To work efficiently, the Registrar wants every conversation to be exactly the same, with the same questions and the same kind of answers.
+
+1. Write the questions and answers you would exchange to learn which courses are available and to register for one.
+2. List the errors you expect (for example, a class might be full), and the messages that report each one.
+3. Draw a flow chart. A student registers for a course, learns whether it worked, and continues one course at a time until finished. Each arrow between states is a message sent or received.
+4. Give each message an opcode (a unique number), followed by more information in a format you choose: more numeric codes, text, or both. Write down the format you chose.
 
 ## What to Turn In
 
-1. Your written answers about RFCs, labeled to match the questions, as a Canvas written submission or a single pdf or docx file.
-2. Your answers to the three Registrar protocol questions, with your flow chart as an image or pdf that is easy to read.
-3. A description of the message format you chose, written so that someone else could use it.
-4. Name your files clearly, and use the same naming convention throughout. This page does not prescribe names.
-5. Submit on the course submission page for this assignment in Canvas. Do not paste long passages from the RFCs; short quotes with the RFC number are fine.
+Submit on the course submission page for this assignment in Canvas:
+
+- Your written answers about RFCs, labeled to match the questions, as a written submission or as one pdf or docx file.
+- Your answers to the Registrar questions, with your flow chart as an image or pdf that is easy to read.
+- A description of the message format you chose, written so that someone else could use it.
+
+This page does not prescribe file names. Name your files clearly and use the same convention for all of them. Do not paste long passages from the RFCs. Short quotes with the RFC number are fine.
+
+## How It Is Graded
+
+The rubric below has one row for each question and each design item above, plus rows for turning the work in on time, documenting it, including every item, leaving out anything extra, organizing it, and naming it. The Proficient column is a checklist: if your work matches every entry, you have full credit.
+
+## Self-Check
+
+Before you submit, check that:
+
+- You can explain what an RFC is without looking at your notes.
+- You give an example of a MUST, a SHOULD and a MAY from an RFC you read.
+- Every conversation in your protocol would go the same way, with each error having its own message.
+- Every arrow in your flow chart is a message with an opcode, and the chart ends when registration is finished.
+- Another student could use your message format to write a program, without asking you what you meant.
