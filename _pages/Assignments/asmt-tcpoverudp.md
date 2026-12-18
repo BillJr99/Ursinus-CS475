@@ -7,6 +7,7 @@ title: "CS475: Computer Networks - TCP over UDP"
 info:
   coursenum: CS475
   points: 100
+  purpose: "TCP turns an unreliable network into a reliable byte stream. Building a small version of it on top of UDP shows you how each piece (the handshake, sequence numbers, acknowledgments, timers and congestion control) earns its place, and why the pieces work together."
   goals:
     - To enumerate and implement the major components of the TCP protocol
   rubric:
@@ -65,65 +66,62 @@ info:
       progressing: "It works in one direction"
       proficient: "Your client works with the other team's server and the reverse, shown in output"
     - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted more than 5 days after the due date, in final exams week (nothing is accepted then), or not before the deliverable closed 10 days after the due date"
-      beginning: "Submitted 2 to 5 days after the due date, so 20% to 50% was taken off under the late policy (10% per day)"
-      progressing: "Submitted within 1 day after the due date, so 10% was taken off under the late policy"
-      proficient: "Submitted on or before the due date and time, with no late penalty"
-    - weight: 3
-      description: "Submission logistics"
-      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source attached)"
-      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
-      progressing: "Submitted in the right place and form with one small problem: a team member or file is missing, or the team members are not all listed"
-      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas, one per team), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it; all team members (up to 3) are named in the submission"
+      description: "On time"
+      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
+      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
+      progressing: "Submitted up to one day late (10% off)."
+      proficient: "Submitted on Canvas by the due date and time."
     - weight: 5
-      description: "Documentation"
-      preemerging: "No README or comments, so a grader cannot tell how to build or run the program"
-      beginning: "A README or comments exist but leave out how to build and run it, or restate the code line by line (the README also describes the packet format, your RTO method and how another team can run it)"
-      progressing: "A README with build and run steps and comments or docstrings on most functions, with one gap (the README also describes the packet format, your RTO method and how another team can run it)"
-      proficient: "A README that says how to build and run the program and what to expect (the README also describes the packet format, your RTO method and how another team can run it), plus comments or docstrings that explain the non-obvious parts of every function and class"
-    - weight: 3
+      description: "Documented"
+      preemerging: "The README is missing, and the code has no comments."
+      beginning: "A README exists but does not say how to build and run, or it names no team members."
+      progressing: "The README says how to build and run and names the team, but it leaves out the packet format or the RTO method, or nothing says what AI tools you used."
+      proficient: "The README names every team member (up to 3), says how to build and run the code in a way another team can follow, describes your packet format and your RTO method, and ends with a line on what AI tools you used and how, or that you used none. Comments explain each TCP feature in the code."
+    - weight: 6
       description: "All required files included"
-      preemerging: "Most required items are missing (all source files, the README and the cross-team test results)"
-      beginning: "Two or more required items are missing or will not open (source, README, test results)"
-      progressing: "Every required item is present, but one will not open, is empty, or is the wrong version"
-      proficient: "Every required item is present, opens, and is the final version: all source files, the README and the cross-team test results"
+      preemerging: "Most of the required files are missing."
+      beginning: "The library is there, but the echo programs or the black-box results are missing."
+      progressing: "Every file is there, but one will not open, is empty, or is the wrong version."
+      proficient: "The zip holds all source files for the library (including `Socket` and `ServerSocket`), your echo client and server, any tests, the README, and the black-box test results as a short text or pdf file. Each opens and is the final version."
     - weight: 3
       description: "Nothing extraneous"
-      preemerging: "The submission is buried in unrelated material: build output and compiled files (such as .o files or executables), IDE and operating system files, copies of old versions, or secrets such as passwords or keys"
-      beginning: "Several unneeded items are included (for example build output and compiled files (such as .o files or executables), IDE or operating system files, or duplicate and old copies)"
-      progressing: "One unneeded item is included (for example a stray backup, an IDE folder, or a hidden system file)"
-      proficient: "Only the required items are included: no build output and compiled files (such as .o files or executables), no IDE or operating system files, no duplicate or old copies, no large data files, and no passwords or keys"
+      preemerging: "The zip is buried in object files, executables and old copies."
+      beginning: "Several unneeded items are included, such as `.o` files or executables."
+      progressing: "One unneeded item is included, such as a stray backup or a hidden system file."
+      proficient: "Only the source, tests and documents are in the zip: no `.o` files, executables, build output, IDE or system files, old copies or large data files."
     - weight: 3
-      description: "Organization"
-      preemerging: "Files are in one unsorted pile, code is not grouped in a way a reader can follow, and formatting is inconsistent"
-      beginning: "Some structure is visible, but the layout (the library code, the echo client and the tests) is unclear or formatting changes from file to file"
-      progressing: "The layout is clear (the library code, the echo client and the tests), with minor lapses in ordering, indentation or consistent formatting"
-      proficient: "The layout is clear and logical (the library code, the echo client and the tests), code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
+      description: "Well organized"
+      preemerging: "The code has no clear structure."
+      beginning: "The code works but the packet code, the timers and the API are mixed together."
+      progressing: "The code is split into files or classes, with one doing too much."
+      proficient: "The packet format and checksum, the sender and receiver logic, the timer code and the `Socket` and `ServerSocket` API are separate pieces that the README points to."
     - weight: 3
-      description: "Naming"
-      preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
-      beginning: "Many names do not follow the style guide or hide what a file, class or function does (Socket, ServerSocket, read, write, close, accept as the page gives them)"
-      progressing: "Names follow the style guide with a few exceptions (Socket, ServerSocket, read, write, close, accept as the page gives them)"
-      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the files use the names the assignment specifies, or else a reasonable, consistent convention of your choosing (Socket, ServerSocket, read, write, close, accept as the page gives them)"
-      
+      description: "Properly named"
+      preemerging: "Names are random or misleading (temp1, a, test2)."
+      beginning: "Many names hide what a file, class, method or variable does."
+      progressing: "Names say what they do, with a few exceptions."
+      proficient: "Files, classes, methods and variables say what they do and follow the style guide. File names follow the ones this page gives, or else one reasonable convention of your own, used for every file."
+
 tags:
   - tcp
   - udp
-  
+
 ---
 
-In this assignment, you will implement (a subset of) TCP on top of UDP, in your choice of language.
+## What to Do
 
-This project is to be done in groups of up to 3. However, each team must swap programs black-box with another team, and write a simple client that makes a TCP connection over UDP and replies. To save time, this can be as simple as an echo program, but something sufficient to demonstrate that your protocol is working.
+You will implement a subset of TCP on top of UDP, in your choice of language. Work in a team of up to 3. Each team also swaps programs, black box, with another team, and writes a simple client that makes a TCP-over-UDP connection with the other team's server and gets a reply. An echo program is enough, if it shows that your protocol works.
 
-As you know, TCP includes many features to support reliable transmission, flow control and congestion control. In congestion control, you can use TCP well known procedures like slow start, fast retransmission and additive increase/multiplicative decrease. The 3–way handshake for TCP connection setup is required but special cases need not be supported. To protect packets against bit level errors, use a checksum mechanism similar to TCP. You need to take a look at TCP RFC (RFC 793) for details.
+TCP is large, so build it in layers and test each layer before the next. Details are in the TCP RFC (RFC 793).
 
-The TCP like mechanism chosen for reliable transmission in this project is cumulative acknowledgment of the last in-order delivered byte for every packet received. Pay attention that the delayed acknowledgement method is not required so you will acknowledge every packet arrived at the receiver. The sequence numbers are measured in bytes like TCP with an initial random sequence number (Note that your protocol will totally work on bytes rather than messages).
-
-When a packet ACK times out, window size is set to 2 packets. For RTO calculation you will use the options field of TCP to send a timestamp. Note that you should also add padding to the header to align it to 32 bits and also cover the options in checksum. You should update your RTT calculation and RTO for every packet acked.
-
-You will implement an API for applications to be able to use it for sending and receiving data. The API your protocol supports should be as follows but another private fields and private methods can be added to it:
+1. **Handshake.** Make the three-way handshake for connection setup work. The special cases need not be supported.
+2. **Sequence numbers.** Measure them in bytes, like TCP, and start from a random initial value. Your protocol works on bytes, not messages.
+3. **Checksum.** Use a checksum similar to TCP's, over the header, the options and the data. Add padding to the header so it aligns to 32 bits.
+4. **Acknowledgments.** Acknowledge the last in-order byte received, cumulatively, for every packet that arrives. Delayed acknowledgments are not required.
+5. **Timing.** Send a timestamp in the options field. Use it to update your RTT estimate and your RTO for every packet that is acknowledged.
+6. **Timeouts.** When a packet's ACK times out, set the window size to 2 packets and retransmit the data.
+7. **Congestion control.** Use slow start, fast retransmit, and additive increase and multiplicative decrease.
+8. **The API.** Give applications the API below. You may add private fields and methods. It is shown in C++, so translate it to your language.
 
 ```cpp
 class Socket {
@@ -170,11 +168,28 @@ class ServerSocket {
 }
 ```
 
+9. **Black-box test.** Swap programs with another team, and write the client that talks to their server. Record which team, what you ran, and what worked.
+
 ## What to Turn In
 
-1. All source files for your TCP over UDP library, including the `Socket` and `ServerSocket` classes, your echo client and server, and any tests.
-2. A `README` that says how to build and run your code, describes your packet format and your RTO method, and tells another team how to run your program.
-3. The results of the black-box test with the other team (which team, what you ran, what worked), as a short text or pdf file.
-4. Submit once per team. Name all team members (up to 3) in the README and in the Canvas submission comment.
-5. Name your files clearly, and use the same naming convention throughout. This page does not prescribe names.
-6. Submit one zip file on the course submission page for this assignment in Canvas. Do not include `.o` files or executables. Leave out build output, compiled files, IDE and operating system files, old copies, and large data files. If you use a repository, add a `.gitignore` so these stay out.
+Submit once per team, as one zip on the course submission page for this assignment in Canvas. Name all team members (up to 3) in the README and in the Canvas submission comment. The zip holds:
+
+- All source files for your TCP over UDP library, including the `Socket` and `ServerSocket` classes, your echo client and server, and any tests.
+- A `README` that says how to build and run your code, describes your packet format and your RTO method, and tells another team how to run your program.
+- The results of the black-box test with the other team (which team, what you ran, what worked), as a short text or pdf file.
+
+This page does not prescribe file names. Name your files clearly and use the same convention for all of them. Leave out `.o` files, executables, build output, IDE and operating system files, old copies and large data files. If you use a repository, add a `.gitignore`.
+
+## How It Is Graded
+
+The rubric below has one row for each of the nine steps above, plus rows for turning the work in on time, documenting it, including every file, leaving out anything extra, organizing it, and naming it. The Proficient column is a checklist: if your work matches every entry, you have full credit.
+
+## Self-Check
+
+Test each layer with your echo programs before you swap with another team:
+
+- Print the handshake. You should see the setup packets in order, with different random starting sequence numbers on each side.
+- Flip one bit in a packet in a test. The receiver should reject it because of the checksum.
+- Send a message longer than one packet. The sequence numbers should grow by the number of bytes in each packet, and every packet should be acknowledged with the last in-order byte.
+- Drop a packet on purpose. The sender should time out, set the window to 2 packets and retransmit.
+- Print the RTT and RTO as acknowledgments arrive. They should change with each one.
