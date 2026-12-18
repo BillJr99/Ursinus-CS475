@@ -210,14 +210,11 @@ schedule:
     rlink: "https://youtu.be/74sEFYBBRAY"
   - rtitle: "Kurose and Ross: The Network Edge"
     rlink: "https://youtu.be/k8NmM-hImBU"  
-  - rtitle: "Kurose and Ross: The Network Core"
-    rlink: "https://youtu.be/f1nUcCdQJ8Y" 
-  - rtitle: "Kurose and Ross: Network Performance"
-    rlink: "https://youtu.be/hm1y4LsphQQ"     
 - week: "1"
   date: "0"
   title: "Motivating Examples: nslookup, HTTP, Traceroute"
-  link: "./Activities/MotivatingExamples"  
+  link: "Activities/liascript-motivatingexample.md"
+  liapage: true
   deliverables:
   - dtitle: "Lab: Wireshark Overview Handed Out"
     dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_Intro_v8.0.pdf"
@@ -228,12 +225,13 @@ schedule:
     rlink: "https://www.youtube.com/watch?v=PYoXowOCppc"
   - rtitle: "Jim Kurose: Traceroute Demo"
     rlink: "https://www.youtube.com/watch?v=wEWiYLb7pxg" 
-  - rtitle: "Visualizing Traceroute on a Map of the Earth"
+  - rtitle: "Traceroute on a Map of the Earth"
     rlink: "https://www.youtube.com/watch?v=75yKT3OuE44"  
 - week: "1"
   date: "1"
   title: "Networking: A Layered Approach"
-  link: "./Activities/Layers"
+  link: "Activities/liascript-layers.md"
+  liapage: true
   deliverables:
   - dtitle: "Programming Assignment: Warmup Due"
     dlink: "./Assignments/Warmup"
@@ -249,7 +247,8 @@ schedule:
 - week: "1"
   date: "2" 
   title: "Socket Programming"
-  link: "./Activities/SocketProgramming"
+  link: "Activities/liascript-socket.md"
+  liapage: true
   readings:
   - rtitle: "Redbook Ch. 11"
     rlink: false  
@@ -283,11 +282,12 @@ schedule:
 - week: "3"
   date: "0"
   title: "The Physical Layer: Considerations"
-  link: "./Activities/PhysicalLayer"           
+  link: "Activities/liascript-physical.md"
+  liapage: true
   readings:
   - rtitle: "Dordal Ch. 2"
     rlink: false 
-  - rtitle: "Sending Digital Information over a Wire by Ben Eater"
+  - rtitle: "Eater: Sending Digital Information over a Wire"
     rlink: "https://www.youtube.com/watch?v=XaGXPObx2Gs&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=1"  
 - week: "3"
   date: "1"
@@ -309,7 +309,7 @@ schedule:
     points: 10    
     submission_types: "written"  
   readings:
-  - rtitle: "Intro to Fiber Optics and Encoding by Ben Eater"
+  - rtitle: "Eater: Intro to Fiber Optics and Encoding"
     rlink: "https://www.youtube.com/watch?v=lUo45NqPyq8&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=2"   
 - week: "4"
   date: "0"
@@ -322,7 +322,7 @@ schedule:
     dlink: "./Assignments/MiniCrypto"
     points: 100   
     rubricpath: "_pages/Assignments/asmt-minicrypto.md"
-  - dtitle: "Programming Assignment: Introduction to the RFC Handed Out"  
+  - dtitle: "Programming Assignment: RFC Handed Out"  
     dlink: "Assignments/RFC"
     points: 100 
     submission_types: "written"        
@@ -333,7 +333,7 @@ schedule:
   readings:
   - rtitle: "Dordal Ch. 4"
     rlink: false  
-  - rtitle: "Clock Synchronization and Manchester Encoding by Ben Eater"
+  - rtitle: "Eater: Clock Synchronization and Manchester Encoding"
     rlink: "https://www.youtube.com/watch?v=8BhjXqw9MqI&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=3"      
   deliverables: 
   - dtitle: "Lab: HTTP with Wireshark Due"
@@ -345,13 +345,14 @@ schedule:
 - week: "4"
   date: "2"
   title: "The Link Layer" 
-  link: "./Activities/LinkLayer"  
+  link: "Activities/liascript-link.md"
+  liapage: true
   readings:
   - rtitle: "Dordal Ch. 5"
     rlink: false  
-  - rtitle: "Analyzing Actual Ethernet Encoding by Ben Eater"
+  - rtitle: "Eater: Analyzing Actual Ethernet Encoding"
     rlink: "https://www.youtube.com/watch?v=i8CmibhvZ0c&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=4" 
-  - rtitle: "The Importance of Framing by Ben Eater"
+  - rtitle: "Eater: The Importance of Framing"
     rlink: "https://www.youtube.com/watch?v=xrVN9jKjIKQ&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=5"      
 - week: "5"
   date: "0"
@@ -361,7 +362,7 @@ schedule:
     rlink: false  
   - rtitle: "Kurose and Ross: The Link Layer"
     rlink: "https://youtu.be/lMGWJZLTulY"
-  - rtitle: "Kurose and Ross: Error Detection and Correction"
+  - rtitle: "Kurose and Ross: Error Detection"
     rlink: "https://youtu.be/x-rQ3RiI7I0"      
 - week: "5"
   date: "1"
@@ -369,12 +370,10 @@ schedule:
   readings:
   - rtitle: "Dordal Ch. 7"
     rlink: false    
-  - rtitle: "Kurose and Ross: Multiple Access Links and Protocols"
+  - rtitle: "Kurose and Ross: Multiple Access"
     rlink: "https://youtu.be/X2cLpzFRMT4"
-  - rtitle: "Frame Formats by Ben Eater"
+  - rtitle: "Eater: Frame Formats"
     rlink: "https://www.youtube.com/watch?v=1XrRT0CmzYw&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=6"     
-  - rtitle: "Lower Layers of the OSI Model by Ben Eater"
-    rlink: "https://www.youtube.com/watch?v=MGAaTqFct_I&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=7"       
   deliverables:
   - dtitle: "Lab: Ethernet with Wireshark Due"
     dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_Ethernet_ARP_v8.0.pdf"   
@@ -391,17 +390,14 @@ schedule:
 - week: "5"
   date: "2"
   title: "The Network Layer and IPv4"  
-  link: "./Activities/NetworkLayer"
+  link: "Activities/liascript-network.md"
+  liapage: true
   readings:
   - rtitle: "Dordal Ch. 9"
     rlink: false  
-  - rtitle: "Kurose and Ross: The Network Layer Data Plane"
-    rlink: "https://youtu.be/olbr3WZwrdU"  
-  - rtitle: "Kurose and Ross: The Internet Protocol Part 1"
+  - rtitle: "Kurose and Ross: The Internet Protocol"
     rlink: "https://youtu.be/sdIpLuIR1ZY"   
-  - rtitle: "Kurose and Ross: The Internet Protocol Part 2"
-    rlink: "https://youtu.be/H9DivCEFuUg"
-  - rtitle: "The Internet Protocol by Ben Eater"
+  - rtitle: "Eater: The Internet Protocol"
     rlink: "https://www.youtube.com/watch?v=rPoalUa4m8E&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=8"       
 - week: "6"
   date: "0"
@@ -412,7 +408,7 @@ schedule:
   - rtitle: "Kurose and Ross: Middleboxes"
     rlink: "https://youtu.be/kKZlPeyef0k" 
   deliverables:
-  - dtitle: "Programming Assignment: Introduction to the RFC Due"  
+  - dtitle: "Programming Assignment: RFC Due"  
     dlink: "Assignments/RFC"
     points: 100   
     submission_types: "written"  
@@ -473,7 +469,7 @@ schedule:
     points: 10 
     submission_types: "written" 
   readings:
-  - rtitle: "ARP by Ben Eater"
+  - rtitle: "Eater: ARP"
     rlink: "https://www.youtube.com/watch?v=xNbdeyEI-nE&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=10"   
 - week: "8"
   date: "2"
@@ -491,9 +487,9 @@ schedule:
   date: "0"
   title: "ICMP and Ping" 
   readings:
-  - rtitle: "Kurose and Ross: The Internet Control Message Protocol (ICMP)"
+  - rtitle: "Kurose and Ross: ICMP"
     rlink: "https://youtu.be/EHV0Q0R--Ns"
-  - rtitle: "Looking at ARP and Ping Packets by Ben Eater"
+  - rtitle: "Eater: Looking at ARP and Ping Packets"
     rlink: "https://www.youtube.com/watch?v=aamG4-tH_m8&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=9"     
   deliverables:
   - dtitle: "Programming Assignment: FSM Due"  
@@ -535,7 +531,8 @@ schedule:
 - week: "10"
   date: "0"
   title: "Routing" 
-  link: "./Activities/Routing"
+  link: "Activities/liascript-routing.md"
+  liapage: true
   readings:
   - rtitle: "Dordal Ch. 13"
     rlink: false 
@@ -543,17 +540,13 @@ schedule:
     rlink: "https://youtu.be/Aeb80Q_mJp4"     
   - rtitle: "Kurose and Ross: Routing Algorithms"
     rlink: "https://youtu.be/bdh2kfgxVuw"        
-  - rtitle: "Kurose and Ross: What's Inside a Router? Part 1"
-    rlink: "https://youtu.be/NfHR94JAO-s"   
-  - rtitle: "Kurose and Ross: What's Inside a Router? Part 2"
-    rlink: "https://youtu.be/zfzzz9KQOog"     
 - week: "10"
   date: "1"
   title: "Distance Vector Algorithms"
   readings:
   - rtitle: "Kurose and Ross: Intra-AS Routing"
     rlink: "https://youtu.be/iUQmn3nNjaI" 
-  - rtitle: "Hop by Hop Routing by Ben Eater"
+  - rtitle: "Eater: Hop by Hop Routing"
     rlink: "https://www.youtube.com/watch?v=VWJ8GmYnjTs&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=11"      
 - week: "10"
   date: "2"
@@ -572,7 +565,7 @@ schedule:
   readings:
   - rtitle: "Dordal Ch. 15"
     rlink: false   
-  - rtitle: "Kurose and Ross: Routing Among the ISPs with BGP"
+  - rtitle: "Kurose and Ross: BGP"
     rlink: "https://youtu.be/2rV4tJkP-CQ"   
   deliverables:
   - dtitle: "Programming Assignment: Traceroute Due"
@@ -582,7 +575,8 @@ schedule:
 - week: "11"
   date: "1"
   title: "The Transport Layer: Considerations"
-  link: "./Activities/TransportLayer"
+  link: "Activities/liascript-transport.md"
+  liapage: true
   deliverables: 
   - dtitle: "Programming Assignment: HTTP Client Handed Out"
     dlink: "Assignments/HTTPClient"
@@ -591,7 +585,7 @@ schedule:
   readings:
   - rtitle: "Dordal Ch. 16"
     rlink: false   
-  - rtitle: "Kurose and Ross: Introduction to Transport-Layer Services"
+  - rtitle: "Kurose and Ross: Transport-Layer Services"
     rlink: "https://youtu.be/lAvhH0XJLNE"      
   - rtitle: "Kurose and Ross: Multiplexing"
     rlink: "https://youtu.be/CekW6ipRrGA"        
@@ -599,7 +593,7 @@ schedule:
   date: "2"
   title: "Basic Transport Services with UDP"
   readings:
-  - rtitle: "Kurose and Ross: Connectionless Transport with UDP"
+  - rtitle: "Kurose and Ross: UDP"
     rlink: "https://youtu.be/VjBDgcNno-Q"    
   deliverables:
   - dtitle: "Lab: UDP with Wireshark Handed Out"
@@ -617,17 +611,17 @@ schedule:
   readings:
   - rtitle: "Dordal Ch. 17"
     rlink: false  
-  - rtitle: "Kurose and Ross: Principles of Reliable Data Transfer Part 1"
+  - rtitle: "Kurose and Ross: Reliable Data Transfer 1"
     rlink: "https://youtu.be/nyUHUtmxWg0"      
-  - rtitle: "Kurose and Ross: Principles of Reliable Data Transfer Part 2"
+  - rtitle: "Kurose and Ross: Reliable Data Transfer 2"
     rlink: "https://youtu.be/vxgH6r-II2Q"          
 - week: "12"
   date: "1"
   title: "TCP" 
   readings:
-  - rtitle: "Kurose and Ross: Connection Oriented Transport with TCP Part 1"
+  - rtitle: "Kurose and Ross: TCP 1"
     rlink: "https://youtu.be/UYJP-6mhF6E"      
-  - rtitle: "Kurose and Ross: Connection Oriented Transport with TCP Part 2"
+  - rtitle: "Kurose and Ross: TCP 2"
     rlink: "https://youtu.be/E4I6t0mI_is"   
 - week: "12"
   date: "2"
@@ -635,9 +629,9 @@ schedule:
   readings:
   - rtitle: "Dordal Ch. 8"
     rlink: false 
-  - rtitle: "TCP by Ben Eater"
+  - rtitle: "Eater: TCP"
     rlink: "https://www.youtube.com/watch?v=4IMc3CaMhyY&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=12"
-  - rtitle: "TCP Connection Walkthrough by Ben Eater"
+  - rtitle: "Eater: TCP Connection Walkthrough"
     rlink: "https://www.youtube.com/watch?v=F27PLin3TV0&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=13"      
   deliverables:
   - dtitle: "Lab: UDP with Wireshark Due"
@@ -663,18 +657,15 @@ schedule:
   readings:
   - rtitle: "Dordal Ch. 18"
     rlink: false  
-  - rtitle: "Kurose and Ross: Principles of Congestion Control"
+  - rtitle: "Kurose and Ross: Congestion Control Principles"
     rlink: "https://youtu.be/Fm92xvIp6JY"       
   - rtitle: "Kurose and Ross: TCP Congestion Control"
     rlink: "https://youtu.be/cIHiSR4j3g4"    
-  - rtitle: "Kurose and Ross: Evolution of Transport Layer Functionality"
-    rlink: "https://youtu.be/oRUIEmpzk0Y" 
-  - rtitle: "Kurose and Ross: Transport Layer Summary"
-    rlink: "https://youtu.be/XPPsub35eNY"      
 - week: "13"
   date: "1"
   title: "Application Layer Protocols"  
-  link: "./Activities/ApplicationLayer"
+  link: "Activities/liascript-application.md"
+  liapage: true
   deliverables:
   - dtitle: "Programming Assignment: TFTP Handed Out"  
     dlink: "Assignments/TFTP"
@@ -683,12 +674,10 @@ schedule:
   readings:
   - rtitle: "Redbook Ch. 16"
     rlink: false
-  - rtitle: "Kurose and Ross: Principles of Network Applications"
+  - rtitle: "Kurose and Ross: Network Applications"
     rlink: "https://youtu.be/abeupgK5z48"  
-  - rtitle: "Kurose and Ross: The Web and HTTP Part 1"
+  - rtitle: "Kurose and Ross: The Web and HTTP"
     rlink: "https://youtu.be/S9GEPaQ1lFs"   
-  - rtitle: "Kurose and Ross: The Web and HTTP Part 2"
-    rlink: "https://youtu.be/4M39gEPWPYs"     
 - week: "13"
   date: "2"
   title: "HTTP and SMTP"  
@@ -712,20 +701,17 @@ schedule:
     rubricpath: "_pages/Assignments/asmt-tftp.md"
     rubricsection: first_draft
   readings:
-  - rtitle: "Kurose and Ross: Video Streaming and Content Distribution"
-    rlink: "https://youtu.be/ak5bbb-xHLI"
-  - rtitle: "Service Outages by Ben Eater"
+  - rtitle: "Eater: Service Outages"
     rlink: "https://www.youtube.com/watch?v=-wMU8vmfaYo&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=14"
   - rtitle: "Redbook Ch. 15"
     rlink: false  
   - rtitle: "Kurose and Ross: Email"
     rlink: "https://youtu.be/D3GMrOMR2dk"
-  - rtitle: "Why Files Become Bigger in Emails (Encoding) from Computerphile"
-    rlink: "https://www.youtube.com/watch?v=zV-fR7xA4Hc"       
 - week: "14"
   date: "0"
   title: "Security and Privacy"
-  link: "./Activities/SecurityPrivacy"    
+  link: "Activities/liascript-securityprivacy.md"
+  liapage: true
   readings:
   - rtitle: "Redbook Ch. 22"
     rlink: false  
@@ -843,34 +829,39 @@ university:
 ---
 
 ## Overview
-Computer Networks study interconnected computing systems at scale from many different perspectives.  Moving a bit from one computer to another over the Internet is a [complex process](https://www.youtube.com/watch?v=9BGWrLiT9qs).  The bit must travel to its destination from one computer to another, which must have some way of knowing where that bit is trying to go so that it can be moved along the right path.  Wireless communications (and even wired connections) are subject to noise and interference that may corrupt the bit as it transits between any two of those computers.  We need ways to manage these destination addresses, optimal pathways, and mechanisms to detect corrupted messages.  Sometimes, computers might become too overworked to forward your message, and they can be lost: worse yet, we cannot communicate this situation back to the sender (after all, if we had the resources to do so, we could have just forwarded the message properly!).  The sender, then, needs a way to ensure that their message was received, and received in-tact.  Ideally, we would do so efficiently: if new, faster paths to the destination appear (sort of like new expressways on the interstate highway system), we'd like to find out about them and utilize them, traffic permitting.  Even then, we need to define what those bits represent: an e-mail, a webpage, a function call, or data like a shopping cart.  And beyond all this, we need a mechanism to enable these communications to occur privately and securely: we want to ensure that the sender and receiver can validate one another's identity and privilege.  To facilitate all of this, we organize the study of computer networks into a "layered" model, in which we investigate each of these concepts independently of the others.  In fact, networks are implemented according to this layered model, which greatly simplifies the apparent complexity of the network as a whole: we implement an independent algorithm for each concept, and they interact only as much as is required (typically, only with one or two neighboring algorithms, which, in turn interact with their immediately adjacent layers).  
+
+Moving one bit from your computer to another across the Internet takes [more steps than you might expect](https://www.youtube.com/watch?v=9BGWrLiT9qs). The bit needs an address and a path. It can be corrupted by noise on the way, or lost when a router is too busy to forward it. The sender needs a way to find out whether it arrived intact, and to find faster paths when they appear. Then both sides must agree on what the bits mean (an e-mail, a webpage, a shopping cart) and must be able to confirm who they are talking to, privately and securely.
+
+We tame this complexity with a layered model. Each layer solves one of these problems and talks only to the layers next to it. We study the layers one at a time, from the wire up to security, and you will build protocols at several of them.
 
 ## Homework
 
 ### Labs
-Every week, we will have a lab session where students get a chance to practice concepts we just learned in a safe and [collaborative](#collaboration) environment. Tasks will be given that serve as warm-ups for the larger assignments, and final submissions will be graded on a scale from 0 to 2. Students will have a chance to refine their submissions until the Friday of every week, and there will be help from the Lab T.A.s listed above.
+
+Each week has a lab where you practice the new ideas with classmates, in a safe and [collaborative](#collaboration) setting. The tasks warm you up for the larger assignments. Labs are graded from 0 to 2, and you can refine a lab until the Friday of that week. The Lab T.A.s listed above can help.
 
 ### Assignments
-The bulk of the grade in the course will be earned by completing individual programming assignments. Be sure to start them early! Note that [collaboration and sharing rules](#collaboration) differ slightly for labs and assignments.
+
+Most of your grade comes from individual programming assignments, so start early. The [collaboration and sharing rules](#collaboration) differ a little for labs and assignments.
 
 ## Classroom Participation
 
 ### Group Work \[[^1]\]
-In addition to ordinary participation that follows the natural rhythm of a lecture, most days there will be at least one followup problem, which is a question that follows on the heels of newly presented material. Students will split into groups of 2 and try to write some code to address a particular problem. When a group of students believe they have figured out the answer, they raise their hand. The other students can continue to work while I verify that the answer is correct. If the answer is correct, the students present the answer to the class. If the group is not correct upon my checking, then the groups continue this process until one gets it correct.
 
-Other ways to help your fellow classmates in class are as follows:
+Most days have at least one follow-up problem on the material we just saw. Work in groups of two and write some code to answer it. When your group thinks it has the answer, raise your hand. Other groups keep working while I check yours. If you are right, your group presents the answer to the class. If not, you keep trying.
 
-- Helping to teach a student a topic during office hours.
-- Certain calls for participation in class
-- Particularly helpful or insightful messages on Microsoft Teams
-- Finding mistakes in the book or on the assigned homework and labs
+You can also earn participation by:
+
+- Helping another student learn a topic during office hours.
+- Answering a call for participation in class.
+- Posting a particularly helpful or insightful message on Microsoft Teams.
+- Finding a mistake in the book or in an assigned homework or lab.
 
 ### Class Participation and Classroom Etiquette \[[^1]\]
-For classroom attendance, the following rules apply:
 
-- Please be attentive during class. There will be class exercises that involve coding, but class time should be used for learning computer science. It is imperative that technology be used for this purpose during our class time together. **Alternatively, please try to think of this as a safe space away from social media.** We could all use a break, and we are fortunate to have a good excuse to make that space.
-- Please follow common courtesy. For instance, you can bring food and drink as long as it's not distracting, but please clean up after yourself if you do. Our janitorial staff deserves the utmost respect and help with their job.
-- In-class exercises and "low stakes" activities will take place individually and in groups to assess our progress together.  These exercises will be given both synchronously (for example, in-class activities, pair programming exercises) and asynchronously (for example, pre-lab exercises, peer code reviews, book surveys) and will be graded on a participation basis.  These are given equal weight and form the basis of the class participation score.
-- If a class session is remote, please feel free to make choices that make you most comfortable.  For example, I will record these sessions for students who cannot make the session or for those who would benefit from a review of the material.  I'd encourage you to enable your video feed if it is available, but if you need leave your video off, you feel free to do so; however, if you find that this becomes necessary on a prolonged basis, please see me to discuss.  Please keep your microphone on mute to avoid background noises while others are speaking; however, please do not feel "mic fright" about unmuting to speak up and participate anytime.  If, however, you would prefer to communicate via the chat interface (either exclusively or in combination with your audio/video), you should feel free to do that.  Whether in-person or remote, all I ask is that you engage as best you can; the material is challenging but fun, and we're all here to learn new things together.
+- Be attentive during class. Some exercises involve coding, but class time is for learning computer science, so please use technology for that. Think of this as a safe space away from social media.
+- Be courteous. You can bring food and drink if it is not distracting, but clean up after yourself. Our janitorial staff deserves our respect and help.
+- In-class exercises and low-stakes activities happen individually and in groups. Some are synchronous (in-class activities, pair programming) and some are asynchronous (pre-lab exercises, peer code reviews, book surveys). They are graded on participation, all with equal weight, and together form your participation score.
+- If a class session is remote, I will record it for students who cannot attend or want to review. Turn your video on if you can, and leave it off if you need to; if that becomes necessary for long, please see me. Keep your microphone muted to avoid background noise, and unmute whenever you want to speak. You can use the chat instead of, or along with, audio and video. In person or remote, all I ask is that you engage as best you can. The material is challenging but fun, and we are learning it together.
 
 [^1]: This introduction is adapted from Dr. Tralie's CS173 [Course Syllabus](http://www.ctralie.com/Teaching/CS173_S2020/index.html).
