@@ -7,6 +7,7 @@ title: "CS475: Computer Networks - Finite State Machine"
 info:
   coursenum: CS475
   points: 100
+  purpose: "A network protocol is a state machine: it remembers where a conversation stands and decides what to do next from that state and the next message. Here you build the smallest useful one, with one variable and a loop, draw it, and then run it across a socket the way a real server does."
   goals:
     - To implement a finite state machine as a loop with a conditional
     - To relate state machines to network protocols
@@ -17,30 +18,14 @@ info:
         one: "No plan yet."
         two: "A plan with gaps: some steps, but not how you will test them."
         three: "A clear plan: the steps, the data you need, and how you will check it works."
-      - description: "State loop and transitions"
-        one: "No state code yet."
-        two: "The loop reads letters, but not every transition sets the right state."
-        three: "The loop and the state variable work for every transition."
-      - description: "State diagram"
-        one: "No diagram yet."
-        two: "A diagram is started, but arrows or labels are missing."
-        three: "A diagram with four states and labeled A and B arrows matches the code."
+      - description: "State loop, transitions and diagram"
+        one: "No state code or diagram yet."
+        two: "The loop reads letters, or a diagram is started, but transitions or arrows are missing or wrong."
+        three: "The loop and the state variable work for every transition, and a diagram with four states and labeled A and B arrows matches the code."
       - description: "Questions for feedback"
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
-      - description: "Submitted on time"
-        one: "Submitted more than 5 days late or not before it closed."
-        two: "Submitted 2 to 5 days late (10% off per day)."
-        three: "Submitted on or before the due date and time."
-      - description: "Documentation"
-        one: "No notes on what runs or how to run it."
-        two: "Notes say what you did, but not how to run it."
-        three: "A short README or comments say what runs, how to run it, and what does not work yet."
-      - description: "Files, organization and naming"
-        one: "Files are missing, unnamed, or mixed with build output and old copies."
-        two: "The needed files are there, but with extra junk or unclear names."
-        three: "The needed files only, in a clear layout, with the names the assignment specifies, or else a reasonable, consistent convention of your choosing."
   rubric:
     - weight: 10
       description: "Loop that reads the letter A or B and stops on any other letter"
@@ -79,77 +64,103 @@ info:
       progressing: "The server replies with the state, but it is wrong for some inputs, or the client does not show it"
       proficient: "The server runs the same state machine and sends back the state number reached after every character, and the client prints it"
     - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted more than 5 days after the due date, in final exams week (nothing is accepted then), or not before the deliverable closed 10 days after the due date"
-      beginning: "Submitted 2 to 5 days after the due date, so 20% to 50% was taken off under the late policy (10% per day)"
-      progressing: "Submitted within 1 day after the due date, so 10% was taken off under the late policy"
-      proficient: "Submitted on or before the due date and time, with no late penalty"
-    - weight: 3
-      description: "Submission logistics"
-      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source files attached)"
-      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
-      progressing: "Submitted in the right place and form with one small problem: a file is missing or the README link does not open"
-      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
+      description: "On time"
+      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
+      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
+      progressing: "Submitted up to one day late (10% off)."
+      proficient: "Submitted on Canvas by the due date and time."
     - weight: 5
-      description: "Documentation"
-      preemerging: "No README or comments, so a grader cannot tell how to build or run the program"
-      beginning: "A README or comments exist but leave out how to build and run it, or restate the code line by line (the README also says how to run the client and server and where the diagram is)"
-      progressing: "A README with build and run steps and comments or docstrings on most functions, with one gap (the README also says how to run the client and server and where the diagram is)"
-      proficient: "A README that says how to build and run the program and what to expect (the README also says how to run the client and server and where the diagram is), plus comments or docstrings that explain the non-obvious parts of every function and class"
-    - weight: 3
+      description: "Documented"
+      preemerging: "The README is missing, and the code has no comments."
+      beginning: "A README exists but does not say how to run the state machine, the client and the server."
+      progressing: "The README says how to run all three and where the diagram is, but the code has no comments on the transitions, or nothing says what AI tools you used."
+      proficient: "The README says which language you used, how to run the state machine, the client and the server, and where the diagram is. Comments explain each transition, and a last line says what AI tools you used and how, or that you used none."
+    - weight: 6
       description: "All required files included"
-      preemerging: "Most required items are missing (the state machine program, the socket client and server, the state diagram and a README)"
-      beginning: "Two or more required items are missing or will not open (the program, the client, the server, the diagram, the README)"
-      progressing: "Every required item is present, but one will not open, is empty, or is the wrong version"
-      proficient: "Every required item is present, opens, and is the final version: the state machine program, the socket client and server, the state diagram and a README"
+      preemerging: "Most of the required files are missing."
+      beginning: "Two or more of these are missing or will not open: the state machine, the client, the server, the diagram and the README."
+      progressing: "Every file is there, but one will not open, is empty, or is the wrong version."
+      proficient: "One zip holds the state machine program, the socket client, the socket server (in separate source files), the state diagram and the README. Each opens and is the final version."
     - weight: 3
       description: "Nothing extraneous"
-      preemerging: "The submission is buried in unrelated material: build output and compiled files, and photos of the diagram taken in a way that includes other items, IDE and operating system files, copies of old versions, or secrets such as passwords or keys"
-      beginning: "Several unneeded items are included (for example build output and compiled files, and photos of the diagram taken in a way that includes other items, IDE or operating system files, or duplicate and old copies)"
-      progressing: "One unneeded item is included (for example a stray backup, an IDE folder, or a hidden system file)"
-      proficient: "Only the required items are included: no build output and compiled files, and photos of the diagram taken in a way that includes other items, no IDE or operating system files, no duplicate or old copies, no large data files, and no passwords or keys"
+      preemerging: "The zip is buried in build output, old copies and system files."
+      beginning: "Several unneeded items are included, such as compiled files, IDE folders or old copies."
+      progressing: "One unneeded item is included, such as a stray backup or a hidden system file."
+      proficient: "Only the required files are in the zip, with no build output, compiled files, IDE or system files, old copies, large data files or passwords."
     - weight: 3
-      description: "Organization"
-      preemerging: "Files are in one unsorted pile, code is not grouped in a way a reader can follow, and formatting is inconsistent"
-      beginning: "Some structure is visible, but the layout (the local program, the client and the server kept apart, with the diagram beside them) is unclear or formatting changes from file to file"
-      progressing: "The layout is clear (the local program, the client and the server kept apart, with the diagram beside them), with minor lapses in ordering, indentation or consistent formatting"
-      proficient: "The layout is clear and logical (the local program, the client and the server kept apart, with the diagram beside them), code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
+      description: "Well organized"
+      preemerging: "The files and code have no clear structure."
+      beginning: "The files are findable, but the code mixes the state logic, the input loop and the socket code together."
+      progressing: "The layout is clear, with one small lapse, such as the diagram in a folder the README does not mention."
+      proficient: "The state logic, input loop and socket code are easy to tell apart, and the files sit in a layout the README describes."
     - weight: 3
-      description: "Naming"
-      preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
-      beginning: "Many names do not follow the style guide or hide what a file, class or function does (the variable is named state)"
-      progressing: "Names follow the style guide with a few exceptions (the variable is named state)"
-      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the files use the names the assignment specifies, or else a reasonable, consistent convention of your choosing (the variable is named state)"
+      description: "Properly named"
+      preemerging: "Names are random or misleading (temp1, a, test2)."
+      beginning: "Many names hide what a file, function or variable does."
+      progressing: "Names say what they do, with a few exceptions. The variable is named state."
+      proficient: "Files, functions and variables say what they do and follow the style guide. The variable is named state. File names follow the ones this page gives, or else one reasonable convention of your own, used for every file."
     - weight: 10
-      description: "Use of first-draft feedback"
+      description: "Revision from the first draft"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
       beginning: "The feedback is mentioned, but the revision changes little."
       progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
       proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
+
 tags:
   - automata
   - programming
-  
+
 ---
 
-Write a program that asks the user to type either a letter `A` or a letter `B`, in a loop.  They may type any other letter when finished.   You are to determine whether the number of `A` and `B` characters entered are each odd (for example, 1 `A` and 3 `B` characters).  However, you may not count the characters directly.  Instead, you have a single variable called `state` which you may set to an integer from `0` through `3`.  Here are the rules for this variable:
+## What to Do
 
-- Let `0` represent that the number of `A` and `B` characters are each even.  
-- Let `1` represent that the number of `A` characters is odd while the number of `B` characters is even.  
-- Let `2` represent that the number of `A` characters is even while the number of `B` characters is odd.  
-- Let `3` represent that the number of `A` and `B` characters are each odd.  
+You will write a program that tracks the parity of `A` and `B` letters without counting them. Then you will draw the same machine and send it over a socket. Work in this order.
 
-Implement this program with a loop and a conditional that checks the input character and the current state value, setting the new state value appropriately each time through the loop.
+1. Write a loop that asks the user for a letter. It keeps going while the letter is `A` or `B` and stops on any other letter.
+2. Add one variable, `state`, set to `0` before the loop. It always holds an integer from `0` through `3`, and you may not keep any other count of the letters. Its meaning is:
 
-Then, draw a diagram representing these states, and from each state, draw an arrow labeled `A` and one labeled `B` to the appropriate next state that you wrote in your program.
+   | `state` | `A` letters so far | `B` letters so far |
+   |---|---|---|
+   | `0` | even | even |
+   | `1` | odd | even |
+   | `2` | even | odd |
+   | `3` | odd | odd |
 
-When finished, implement a socket program that sends these characters one at a time to a server, who responds with the current state number reached by reading this character.
+3. Inside the loop, add a conditional that looks at the letter and the current `state`, and sets the new `state`. There are eight cases (four states, two letters). Here is one to copy the pattern from: in state `0`, an `A` makes the `A` count odd and leaves the `B` count even, so the new state is `1`. Work out the other seven the same way, and print `state` after each letter.
+4. Draw a diagram with four circles (the states). From each circle draw one arrow labeled `A` and one labeled `B` to the state your program moves to. A clear photo of a hand drawing is fine.
+5. Write a socket client and a socket server in separate source files. The client sends the letters one at a time. The server runs the same state machine and sends back the state number after each letter, and the client prints it. The [Socket Programming activity]({{ site.lia_viewer_url }}{{ site.raw_pages_url }}Activities/liascript-socket.md) shows the pattern for a client and a server.
+6. Write the README.
 
 ## What to Turn In
 
-1. Your state machine program, in the language you choose (say which in the README). It uses a loop and a conditional to track the four states.
-2. Your socket client and your socket server, in separate source files.
-3. Your state diagram as an image or pdf. A clear scan or photo of a hand drawing is fine if it shows only the diagram.
-4. A `README` that says how to run the program, the client and the server, and where the diagram is.
-5. Name your files clearly, and use the same naming convention throughout. This page does not prescribe names.
-6. Submit one zip file on the course submission page for this assignment in Canvas. Leave out build output, compiled files, IDE and operating system files, old copies, and large data files. If you use a repository, add a `.gitignore` so these stay out.
+Submit one zip on the course submission page for this assignment in Canvas. It holds:
+
+- Your state machine program, in the language you choose. Say which in the README.
+- Your socket client and your socket server, in separate source files.
+- Your state diagram, as an image or pdf.
+- A `README` that says how to run the program, the client and the server, and where the diagram is.
+
+This page does not prescribe file names. Name your files clearly and use the same convention for all of them. Leave out build output, compiled files, IDE and operating system files, old copies and large data files. If you use a repository, add a `.gitignore`.
+
+## How It Is Graded
+
+The rubric below has one row for each requirement above, plus rows for turning the work in on time, documenting it, including every file, leaving out anything extra, organizing it, naming it, and using the feedback on your first draft. The Proficient column is a checklist: if your work matches every entry, you have full credit.
+
+## Self-Check
+
+Run these inputs through your state machine, typing one letter at a time and ending with any other letter. The state after the last `A` or `B` should match:
+
+| Letters typed | Final `state` |
+|---|---|
+| `A` | `1` |
+| `B` | `2` |
+| `A`, `B` | `3` |
+| `A`, `A` | `0` |
+| `A`, `A`, `B` | `2` |
+| `B`, `A`, `B`, `B` | `3` |
+
+Then check that:
+
+- Your program never keeps a count of the letters.
+- Every one of the eight cases is in your conditional, and your diagram has the same eight arrows.
+- The server prints the same states as your local program for the same input.
