@@ -12,6 +12,10 @@ info:
   chatname: "Microsoft Teams"
   submission: "Submit this assignment in Canvas: your survey answers, your answers to the syllabus questions, and the Syllabus Quiz. There is no need to write up any documentation. You may also message me on Microsoft Teams if you have a question or want to say hello, but that is optional."
   points: 10
+  purpose: "I want to know who you are, you should know how this course runs, and we all need our tools and accounts set up before the first real assignment. This warmup covers all three, and it is a good first test of Canvas."
+  goals:
+    - To introduce yourself to the class and get to know your classmates
+    - To learn how the course works, from its policies and where to find help
   rubric:
     - weight: 16
       description: "Personal survey: questions 1 to 9 answered (name and pronouns, reason for the course, major, plans, experience, excitement, worries, fun fact, anything else) plus any pseudonym request (13)"
@@ -50,58 +54,60 @@ info:
       progressing: "2 to 3 questions are correct"
       proficient: "All 4 questions are correct"
     - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted more than 5 days after the due date, in final exams week (nothing is accepted then), or not before the deliverable closed 10 days after the due date"
-      beginning: "Submitted 2 to 5 days after the due date, so 20% to 50% was taken off under the late policy (10% per day)"
-      progressing: "Submitted within 1 day after the due date, so 10% was taken off under the late policy"
-      proficient: "Submitted on or before the due date and time, with no late penalty"
+      description: "On time"
+      preemerging: "Not submitted before the assignment locks (10 days after the due date)."
+      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
+      progressing: "Submitted up to one day late (10% off)."
+      proficient: "Submitted on Canvas by the due date and time."
+    - weight: 5
+      description: "Documented"
+      preemerging: "The answers are unnumbered and unlabeled, so the grader cannot tell which question each answers."
+      beginning: "Answers are numbered, but several are missing the question number or are mixed together."
+      progressing: "Answers are numbered to match the questions with one slip, and the survey and the syllabus answers are separated."
+      proficient: "Answers are numbered to match the page, grouped under Survey and Syllabus, and readable in one pass. No separate documentation is needed."
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Most required items are missing (the survey and syllabus answers, the headshot, and the quiz)."
+      beginning: "Two or more required items are missing or will not open (answers, headshot, quiz)."
+      progressing: "Every required item is present, but one will not open, is empty, or is the wrong version."
+      proficient: "Every required item is present, opens, and is the final version: the survey and syllabus answers, the headshot, and the quiz."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission is buried in unrelated material: unrelated attachments, large files, duplicate copies, IDE and operating system files, or secrets such as passwords or keys."
+      beginning: "Several unneeded items are included, such as unrelated attachments, large files or duplicate copies."
+      progressing: "One unneeded item is included, such as a stray backup or a hidden system file."
+      proficient: "Only the required items are included: no unrelated attachments, large files, duplicate or old copies, IDE or operating system files, or passwords or keys."
+    - weight: 3
+      description: "Well organized"
+      preemerging: "Answers are in no order."
+      beginning: "Some order, but the survey and syllabus answers are mixed."
+      progressing: "The order of the page is followed with a minor lapse."
+      proficient: "Answers follow the order of the page, with the survey first and the syllabus second, in one consistent format."
+    - weight: 3
+      description: "Properly named"
+      preemerging: "Files have default or unclear names, and nothing identifies you or your pseudonym."
+      beginning: "Your name or pseudonym is on some but not all of the work, or names are inconsistent."
+      progressing: "Your name or pseudonym is on the work, with one inconsistent file name."
+      proficient: "Files have clear names that follow one consistent convention of your choosing, and your name or pseudonym is on the work and the posts."
     - weight: 3
       description: "Submission logistics"
       preemerging: "Nothing reached the submission place, or it is the wrong item entirely (nothing was submitted in Canvas)"
       beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
       progressing: "Submitted in the right place and form with one small problem: the headshot or answers are missing"
       proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas, one submission with answers and the headshot), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
-    - weight: 5
-      description: "Documentation"
-      preemerging: "The answers are unnumbered and unlabeled, so the grader cannot tell which question each answers"
-      beginning: "Answers are numbered, but several are missing the question number or are mixed together"
-      progressing: "Answers are numbered to match the questions with one slip, and the survey and the syllabus answers are separated"
-      proficient: "Answers are numbered to match the page, grouped under Survey and Syllabus, and readable in one pass (no separate documentation is needed)"
-    - weight: 3
-      description: "All required files included"
-      preemerging: "Most required items are missing (the survey and syllabus answers, the headshot, and the quiz)"
-      beginning: "Two or more required items are missing or will not open (answers, headshot, quiz)"
-      progressing: "Every required item is present, but one will not open, is empty, or is the wrong version"
-      proficient: "Every required item is present, opens, and is the final version: the survey and syllabus answers, the headshot, and the quiz"
-    - weight: 3
-      description: "Nothing extraneous"
-      preemerging: "The submission is buried in unrelated material: unrelated attachments, large files and duplicate copies, IDE and operating system files, copies of old versions, or secrets such as passwords or keys"
-      beginning: "Several unneeded items are included (for example unrelated attachments, large files and duplicate copies, IDE or operating system files, or duplicate and old copies)"
-      progressing: "One unneeded item is included (for example a stray backup, an IDE folder, or a hidden system file)"
-      proficient: "Only the required items are included: no unrelated attachments, large files and duplicate copies, no IDE or operating system files, no duplicate or old copies, no large data files, and no passwords or keys"
-    - weight: 3
-      description: "Organization"
-      preemerging: "Answers are in no order"
-      beginning: "Some order, but surveys and quiz answers are mixed"
-      progressing: "The order of the page is followed with a minor lapse"
-      proficient: "Answers follow the order of the page, with the survey first and the syllabus second, and one consistent format"
-    - weight: 3
-      description: "Naming"
-      preemerging: "Files have default or unclear names, and nothing identifies you or your pseudonym"
-      beginning: "Your name or pseudonym is on some but not all of the work, or names are inconsistent"
-      progressing: "Your name or pseudonym is on the work, with one inconsistent file name"
-      proficient: "Files have clear names that follow one consistent convention of your choosing, and your name or pseudonym is on the work and the posts"
-  
+
 tags:
   - introduction
-  
+
 ---
 
-The purpose of this assignment is to get us set up for the course, both by getting to know each other better, and by setting up the software environment.
+## What to Do
 
-## Personal Survey (5 Pts)
+This assignment has four parts. Submit your answers for the first two, and the quiz, in Canvas.
 
-I gave a couple of fun facts about myself in the class, but I want to get to know you all better. So please submit answers to the following questions in your Canvas submission for this assignment.  You may also send me a private message on {{ page.info.chatname }}, but that is optional.
+### Part 1: Personal Survey (5 Pts)
+
+I gave a couple of fun facts about myself in class, and I want to get to know you better. Please put your answers to these questions in your Canvas submission. You may also send me a private message on {{ page.info.chatname }}, but that is optional.
 
 1.  Your Name, Your Nickname (if applicable) / Preferred Pronouns
 2.  What is your reason for taking the course? (Blunt honesty is perfectly fine here, if applicable)
@@ -117,29 +123,9 @@ I gave a couple of fun facts about myself in the class, but I want to get to kno
 12. Please post a reply to at least one person's introduction that does not yet have a response.  If everyone has at least one reply, feel free to reply to anyone!
 13.  We will be sharing work with each other through electronic means.  To protect your privacy, you are welcome to use a pseudonym on your work in lieu of your name.  Let me know if you'd like to use a pseudonym on your assignments, and what name you'll use.
 
-## Web Poll for Office Hours
+### Part 2: Syllabus Questions (5 Pts)
 
-You will not be graded on this, but I want to setup my office hours so that everyone can make at least one of them. Please [click here]({{ page.info.officehourspoll }}) and select every block in which you can attend at least 30 minutes in your schedule. You may use a pseudonym or post anonymously if you wish.
-
-## Class Resources
-
-### Class Notebook
-
-We will use an electronic shared notebook throughout the class.  You'll be able to take notes there, see the whiteboard notes that I create, and respond to some reflective journal prompts throughout the course.  We'll use [{{page.info.class_notebook_name}}]({{ page.info.class_notebook }}), which you can access through this link.
-
-{% if page.info.vpn %}
-### VPN
-
-You can access the Ursinus network remotely by using a Virtual Private Network (VPN).  This is a protocol and software package that connect your computer to the Ursinus network using your login and password, allowing you to access computers and resources (like library resources) that would normally require you to be physically located on the campus network.  When submitting class exercises, you will connect to the VPN so that we can authenticate and determine which student is completing which exercise.
-
-**If you are planning to access course materials while off-campus, for example, if you are a commuting student, please install the VPN software per the instructiosn above on your computer.  I will request that you be given access to the VPN in the beginning of the semester, so you may not have access immediately on the first day.  If you find that you are unable to connect to the VPN the first time you need it for an assignment or exercise, contact me and I will reach out to Tech Support to get you access.**
-
-If you are not a commuter student, please skip this step!
-{% endif %}
-
-## Syllabus (5 Pts)
-
-Please take a moment to familiarize yourself with [the course syllabus]({{ site.baseurl }}). Then, **please include your answers to the following questions in your Canvas submission**
+Read [the course syllabus]({{ site.baseurl }}). Then **include your answers to these questions in your Canvas submission**.
 
 1.  True/False: If you choose to work with a buddy, you are allowed to look at your buddy's code and show them your code during labs
 2.  True/False: If you choose to work with a buddy, you are allowed to look at your buddy's code and show them your code for regular assignments.
@@ -154,9 +140,9 @@ Please take a moment to familiarize yourself with [the course syllabus]({{ site.
 <!--11.  What happens if you show up after the lecture has already started?-->
 <!--12.  Extra credit (+2) Send me a selfie of yourself inside of the help room.-->
 
-### Syllabus Quiz
+### Part 3: The Syllabus Quiz
 
-Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so read the parts about late work, when assignments close, the On-Time Submissions category, and final exams week first.  These are the questions it asks about those policies, and you will pick your answers in Canvas:
+Take the Syllabus Quiz in Canvas. It is built from the syllabus, so read the parts about late work, when assignments close, the On-Time Submissions category, and final exams week first. These are the questions it asks about those policies, and you pick your answers in Canvas:
 
 1.  How much is taken off a late deliverable for each day it is late?
     - a) 5% per day
@@ -182,10 +168,31 @@ Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so r
     - c) Yes, if I email the instructor first
     - d) Only during final exams week, not after it
 
+### Part 4: Office Hours Poll and Class Notebook
+
+You will not be graded on the poll. I want to set my office hours so that everyone can make at least one of them. Please [click here]({{ page.info.officehourspoll }}) and select every block in which you can attend at least 30 minutes. You may use a pseudonym or post anonymously if you wish.
+
+We will use an electronic shared notebook all term. You can take notes there, see the whiteboard notes I create, and answer reflective journal prompts. Open [{{page.info.class_notebook_name}}]({{ page.info.class_notebook }}) and look around.
+
 ## What to Turn In
 
-1. One Canvas submission that holds your survey answers (questions 1 to 13, including any pseudonym request) and your answers to the syllabus questions.
-2. Attach your headshot to that submission as an image file (jpg or png).
-3. Post your introduction and your reply on the Canvas Introductions discussion forum. These are posts, not files.
-4. Take the Syllabus Quiz in Canvas.
-5. Submit in Canvas only. There is no code and no documentation to write, and the office hours poll is not graded.
+Submit in Canvas only:
+
+- One Canvas submission that holds your survey answers (questions 1 to 13, including any pseudonym request) and your answers to the syllabus questions, with your headshot attached as an image file (jpg or png).
+- Your introduction and your reply, posted on the Canvas Introductions discussion forum. These are posts, not files.
+- The Syllabus Quiz, taken in Canvas.
+
+There is no code and no documentation to write, and the office hours poll is not graded.
+
+## How It Is Graded
+
+The rubric below has one row for each part above, plus rows for turning the work in on time, submitting it correctly, including everything, leaving out anything extra, organizing it and naming it. The Proficient column is a checklist: if your work matches every entry, you have full credit.
+
+## Self-Check
+
+Before you submit, check that:
+
+- All 13 survey answers are there, and your headshot is attached and opens.
+- You posted an introduction and a reply on the Introductions forum.
+- Syllabus answers 1 to 10 are numbered, and answers 6 to 10 are specific (the real location, times, link, percentage and number of days).
+- You took the Syllabus Quiz.
