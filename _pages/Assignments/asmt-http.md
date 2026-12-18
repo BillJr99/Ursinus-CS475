@@ -223,7 +223,7 @@ for line in f:
   print(line)
 ```
 
-A socket sends bytes, so read the file in binary mode and encode the headers before you send them (the earlier version of this page sent text, which fails in Python 3). To send an HTTP response header `HTTP/1.1 200 OK` followed by a `Content-Length` header with the number of bytes in the file, then the file data itself, over a TCP connection, you can do this:
+A socket sends bytes, so read the file in binary mode and encode the headers before you send them. To send an HTTP response header `HTTP/1.1 200 OK` followed by a `Content-Length` header with the number of bytes in the file, then the file data itself, over a TCP connection, you can do this:
 
 ```python
 response_data = open(filename, "rb").read()
