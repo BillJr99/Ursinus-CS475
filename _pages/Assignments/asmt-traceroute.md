@@ -7,6 +7,7 @@ title: "CS475: Computer Networks - Traceroute"
 info:
   coursenum: CS475
   points: 100
+  purpose: "Traceroute shows the path your packets take, using nothing but a ping message and a clever use of the time-to-live field. You build both from raw bytes, so you see how a protocol specification becomes a message and how routers answer."
   goals:
     - To implement a socket-based client
     - To construct a message given a protocol specification format
@@ -17,30 +18,14 @@ info:
         one: "No plan yet."
         two: "A plan with gaps: some steps, but not how you will test them."
         three: "A clear plan: the steps, the data you need, and how you will check it works."
-      - description: "Ping packet built and checksum computed"
-        one: "No packet code yet."
-        two: "A packet is packed with struct, but the checksum is missing or wrong."
-        three: "A ping packet is packed with a correct checksum."
-      - description: "Reply received and fields printed"
-        one: "No reply is received yet."
-        two: "A packet is sent, but the reply is not unpacked or printed."
-        three: "A reply is received, unpacked and its fields printed."
+      - description: "Ping packet, checksum and reply"
+        one: "No ping packet yet."
+        two: "A packet is built, but the checksum is missing or wrong, or no reply is read."
+        three: "A packet is built, its checksum is computed, and a reply is received and its fields printed."
       - description: "Questions for feedback"
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
-      - description: "Submitted on time"
-        one: "Submitted more than 5 days late or not before it closed."
-        two: "Submitted 2 to 5 days late (10% off per day)."
-        three: "Submitted on or before the due date and time."
-      - description: "Documentation"
-        one: "No notes on what runs or how to run it."
-        two: "Notes say what you did, but not how to run it."
-        three: "A short README or comments say what runs, how to run it, and what does not work yet."
-      - description: "Files, organization and naming"
-        one: "Files are missing, unnamed, or mixed with build output and old copies."
-        two: "The needed files are there, but with extra junk or unclear names."
-        three: "The needed files only, in a clear layout, with the names the assignment specifies, or else a reasonable, consistent convention of your choosing."
   rubric:
     - weight: 10
       description: "Build a ping (ICMP echo) packet with struct: type 8, code, checksum, id, sequence number"
@@ -85,53 +70,48 @@ info:
       progressing: "Timeouts are caught and reported, but the loop has no stop when TTL reaches the limit"
       proficient: "sock.settimeout is set, the socket.timeout exception is caught with a message, and the loop also stops when TTL reaches a limit such as 16"
     - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted more than 5 days after the due date, in final exams week (nothing is accepted then), or not before the deliverable closed 10 days after the due date"
-      beginning: "Submitted 2 to 5 days after the due date, so 20% to 50% was taken off under the late policy (10% per day)"
-      progressing: "Submitted within 1 day after the due date, so 10% was taken off under the late policy"
-      proficient: "Submitted on or before the due date and time, with no late penalty"
-    - weight: 3
-      description: "Submission logistics"
-      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source files attached)"
-      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
-      progressing: "Submitted in the right place and form with one small problem: a file is missing or the README link does not open"
-      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
+      description: "On time"
+      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
+      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
+      progressing: "Submitted up to one day late (10% off)."
+      proficient: "Submitted on Canvas by the due date and time."
     - weight: 5
-      description: "Documentation"
-      preemerging: "No README or comments, so a grader cannot tell how to build or run the program"
-      beginning: "A README or comments exist but leave out how to build and run it, or restate the code line by line (the README also gives your answers to the bolded questions on the page and a sample traceroute run)"
-      progressing: "A README with build and run steps and comments or docstrings on most functions, with one gap (the README also gives your answers to the bolded questions on the page and a sample traceroute run)"
-      proficient: "A README that says how to build and run the program and what to expect (the README also gives your answers to the bolded questions on the page and a sample traceroute run), plus comments or docstrings that explain the non-obvious parts of every function and class"
-    - weight: 3
+      description: "Documented"
+      preemerging: "The README is missing, and the code has no comments."
+      beginning: "A README exists but does not say how to run the program."
+      progressing: "The README says how to run the program, but it has no sample run, or nothing says what AI tools you used."
+      proficient: "The README says how to run the program (including that it needs administrator rights) and includes a sample traceroute run. Comments explain the packet fields, the checksum and the loop, and a last line says what AI tools you used and how, or that you used none."
+    - weight: 6
       description: "All required files included"
-      preemerging: "Most required items are missing (your Python source and a README with answers to the bolded questions)"
-      beginning: "Two or more required items are missing or will not open (the Python source, the README, the bolded-question answers)"
-      progressing: "Every required item is present, but one will not open, is empty, or is the wrong version"
-      proficient: "Every required item is present, opens, and is the final version: your Python source and a README with answers to the bolded questions"
+      preemerging: "Most of the required files are missing."
+      beginning: "The ping program or the traceroute program is missing."
+      progressing: "Both programs are there, but the README is missing, or one file will not open or is the wrong version."
+      proficient: "The zip holds the ping program from Part 1, the traceroute program from Part 2 (one script or two files), and the README. Each opens and is the final version."
     - weight: 3
       description: "Nothing extraneous"
-      preemerging: "The submission is buried in unrelated material: __pycache__, virtual environments and captured packet files (such as .pcap), IDE and operating system files, copies of old versions, or secrets such as passwords or keys"
-      beginning: "Several unneeded items are included (for example __pycache__, virtual environments and captured packet files (such as .pcap), IDE or operating system files, or duplicate and old copies)"
-      progressing: "One unneeded item is included (for example a stray backup, an IDE folder, or a hidden system file)"
-      proficient: "Only the required items are included: no __pycache__, virtual environments and captured packet files (such as .pcap), no IDE or operating system files, no duplicate or old copies, no large data files, and no passwords or keys"
+      preemerging: "The zip is buried in captured packets, virtual environments and old copies."
+      beginning: "Several unneeded items are included, such as .pcap files or a virtual environment."
+      progressing: "One unneeded item is included, such as a stray backup or a hidden system file."
+      proficient: "Only the source and the README are in the zip: no .pcap files, virtual environments, build output, IDE or system files, old copies or large data files."
     - weight: 3
-      description: "Organization"
-      preemerging: "Files are in one unsorted pile, code is not grouped in a way a reader can follow, and formatting is inconsistent"
-      beginning: "Some structure is visible, but the layout (folders for the ping code and the traceroute code, or one clearly organized script) is unclear or formatting changes from file to file"
-      progressing: "The layout is clear (folders for the ping code and the traceroute code, or one clearly organized script), with minor lapses in ordering, indentation or consistent formatting"
-      proficient: "The layout is clear and logical (folders for the ping code and the traceroute code, or one clearly organized script), code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
+      description: "Well organized"
+      preemerging: "The code has no clear structure."
+      beginning: "The code works but is one long block."
+      progressing: "The code is split into functions, with one doing too much, such as building the packet and the loop together."
+      proficient: "Building the packet, computing the checksum, sending and receiving, and the hop loop are separate functions that read in that order."
     - weight: 3
-      description: "Naming"
-      preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
-      beginning: "Many names do not follow the style guide or hide what a file, class or function does (for Python: snake_case functions and variables)"
-      progressing: "Names follow the style guide with a few exceptions (for Python: snake_case functions and variables)"
-      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the files use the names the assignment specifies, or else a reasonable, consistent convention of your choosing (for Python: snake_case functions and variables)"
+      description: "Properly named"
+      preemerging: "Names are random or misleading (temp1, a, test2)."
+      beginning: "Many names hide what a file, function or variable does."
+      progressing: "Names say what they do, with a few exceptions."
+      proficient: "Files, functions and variables say what they do and follow the style guide. File names follow the ones this page gives, or else one reasonable convention of your own, used for every file."
     - weight: 10
-      description: "Use of first-draft feedback"
+      description: "Revision from the first draft"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
       beginning: "The feedback is mentioned, but the revision changes little."
       progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
       proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
+
   readings:
     - rtitle: "The ICMP Protocol RFC 792"
       rlink: "https://tools.ietf.org/html/rfc792"
@@ -139,76 +119,89 @@ info:
       rlink: "https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol"
     - rtitle: "Ping"
       rlink: "https://en.wikipedia.org/wiki/Ping_(networking_utility)"
-      
+
 tags:
   - traceroute
 
 ---
 
-In this assignment, you will write an ICMP Ping program, and modify it to support the functionality of traceroute.
+## What to Do
 
-## Part 1: The Ping Protocol
+You will write a ping program, then turn it into traceroute. Run it as you go.
 
-Investigate the [ICMP RFC](https://tools.ietf.org/html/rfc792) to discover the message format for a ping echo and echo reply message.  ICMP messages use a checksum, so you will first construct the ping packet, compute its checksum, and then insert the checksum into the message data structure.  Construct a sample ping message, and send a raw socket IP packet to the server of your choice.  Await a reply, extract the message parameters from the packet into the same structure, and print them to the screen.
+### Part 1: The Ping Protocol
 
-## Part 2: Traceroute
+1. Read the [ICMP RFC](https://tools.ietf.org/html/rfc792) to find the format of an echo (ping) request and an echo reply. The RFC calls the request type `8` and the reply type `0`.
+2. Build a ping message with Python's `struct` package, which packs values into bytes. An ICMP message starts with these fields, and the multi-byte fields use network (big-endian) byte order:
 
-Encapsulate your ping functionality from part 1 into a function, and call that function in a loop.  Increment your sequence number and time-to-live (TTL) value on each packet sent.  When you receive a response, compute and verify its checksum, extract and verify its sequence number (which should match your most recently sent checksum), and print its contents to the screen.  Continue this loop while the ICMP code received is the `TTL Expired` message (ICMP code 11).  Print the time elapsed between the time you sent this packet and the time you received this response, and the source IP address that sent you the reply.  When you receive an `ICMP Echo Reply` message (ICMP code 0), do the same, but stop the loop.  If you do not receive a reply for a particular TTL hop after some timeout that you may choose, print asterisks to the screen to indicate that no reply was received, and continue.
+   - 1 byte for the ICMP message type
+   - 1 byte for the ICMP code
+   - 1 unsigned short (2 bytes) for the checksum
+   - 1 unsigned short (2 bytes) for the packet ID
+   - 1 signed short (2 bytes) for the sequence number
 
-### Socket Timeout
+   ```python
+   import struct
 
-You can set a socket timeout in case a node doesn't send you back an ICMP packet.  When you set up your socket variable, if you call:
+   format = '!BBHHh' # byte, byte, short (2 bytes), short, short, in ! network byte big-endian order
+   message = struct.pack(format, 0, 0, 0, 0, 0) # replace the 0's with each value specified in the format string
+   ```
 
-```python
-sock.settimeout(5)
-```
+   `struct.unpack` goes the other way. It takes the format and the bytes, and returns one variable for each field:
 
-This will set a timeout of 5 seconds.  When you call:
+   ```python
+   import struct
 
-```python
-try:
-    packet, src = sock.recfrom(1024)
-    # your code here to process the packet...
-except socket.timeout:
-    print("Timeout waiting for ICMP response")
-```
+   type, code, checksum, id, seq = struct.unpack(format, message) # see message and format above
+   ```
 
-You can catch an exception if the socket times out on receive, so that you don't end up stuck in an infinite loop.  You can modify your `while` loop so that you also quit the loop if the `ttl` reaches a certain value, like `16`, indicating that you are in such an infinite loop.
+3. Compute the checksum. First build the message with the checksum set to `0`. Add up the message as 16-bit numbers, fold any carry above 16 bits back into the low bits, and flip every bit. Pack the message again with that value in the checksum field.
+4. Send the message in a raw socket IP packet to a server of your choice, and wait for the reply. Raw sockets need administrator rights.
+5. Unpack the reply into the same fields and print them.
 
-### Message Packing and Unpacking Using Python
+### Part 2: Traceroute
 
-In Python, you can use the [`struct` package](https://docs.python.org/3/library/struct.html#format-characters) to bit-pack your messages for transmission according to a given protocol format.  For example, an ICMP packet consists of the following fields, where the multi-byte fields are in network (big-endian) byte order:
+Traceroute sends a ping with a time-to-live (TTL) of 1. The first router drops it and tells you so. Then it sends a ping with a TTL of 2, and so on, so each reply comes from one hop further along the path.
 
-- 1 byte for the ICMP message type
-- 1 byte for the ICMP code
-- 1 unsigned short (2 bytes) for the checksum
-- 1 unsigned short (2 bytes) for the packet ID
-- 1 signed short (2 bytes) for the sequence number
+1. Move your ping code into a function, and call it in a loop. On each pass, add `1` to the sequence number and to the TTL. Start each pass with `checksum` at `0` and the type at `8`, and set the TTL on the socket each time.
+2. When a reply arrives, compute and verify its checksum, check that its sequence number matches the one you just sent, and print what it holds.
+3. Print how long it took between sending and receiving, and the source IP address of the reply.
+4. If the ICMP code is `11` (`TTL Expired`), keep looping. If it is `0` (`Echo Reply`), print the same line and stop.
+5. Handle silence. You can set a socket timeout, so a router that never answers does not leave you stuck:
 
-We can represent this in Python easily using the `struct` package as follows:
+   ```python
+   sock.settimeout(5) # 5 seconds
+   ```
 
-```python
-import struct
+   ```python
+   try:
+       packet, src = sock.recvfrom(1024)
+       # your code here to process the packet...
+   except socket.timeout:
+       print("Timeout waiting for ICMP response")
+   ```
 
-format = '!BBHHh' # byte, byte, short (2 bytes), short, short, in ! network byte big-endian order
-message = struct.pack(format, 0, 0, 0, 0, 0) # replace the 0's with each value specified in the format string
-```
-
-Similarly, `struct.unpack` takes a format string and a byte array, and returns a collection of variables, one for each field:
-
-```python
-import struct
-
-type, code, checksum, id, seq = struct.unpack(format, message) # see message and format above
-```
-
-### Other Hints
-
-Don't forget to re-initialize your variables each time through the loop (for example, your `checksum` should start out as `0`, and your initial `icmptype` is `8`)!  You should set the TTL each time through the loop (incrementing by `1` each time).
+   When a hop times out, print asterisks for that hop and go on. Also stop the loop when the `ttl` reaches a limit, such as `16`, so a path that never ends does not run forever.
 
 ## What to Turn In
 
-1. Your Python source: the ping program from Part 1 and the traceroute program from Part 2 (one clearly organized script, or two files).
-2. A `README` that says how to run the program (it needs administrator rights to open a raw socket), gives your answers to the bolded questions on this page, and includes a sample traceroute run.
-3. Name your files clearly, and use the same naming convention throughout. This page does not prescribe names.
-4. Submit one zip file on the course submission page for this assignment in Canvas. Do not include captured packet files such as `.pcap`, or virtual environments. Leave out build output, compiled files, IDE and operating system files, old copies, and large data files. If you use a repository, add a `.gitignore` so these stay out.
+Submit one zip on the course submission page for this assignment in Canvas. It holds:
+
+- Your Python source: the ping program from Part 1 and the traceroute program from Part 2, as one clearly organized script or two files.
+- A `README` that says how to run the program (it needs administrator rights to open a raw socket) and includes a sample traceroute run.
+
+This page does not prescribe file names. Name your files clearly and use the same convention for all of them. Leave out captured packet files such as `.pcap`, virtual environments, build output, compiled files, IDE and operating system files, old copies and large data files. If you use a repository, add a `.gitignore`.
+
+## How It Is Graded
+
+The rubric below has one row for each requirement above, plus rows for turning the work in on time, documenting it, including every file, leaving out anything extra, organizing it, naming it, and using the feedback on your first draft. The Proficient column is a checklist: if your work matches every entry, you have full credit.
+
+## Self-Check
+
+You can check the checksum before you send anything. A request with type `8`, code `0`, packet ID `1`, sequence number `1` and no data packs to the eight bytes `0800 0000 0001 0001` (in hex). Its checksum should be `0xF7FD`. If you put that value in the checksum field and add up the message again, the 16-bit sum should be `0xFFFF`.
+
+Then check that:
+
+- Your ping prints the type, code, checksum, ID and sequence number of the reply.
+- Each traceroute line shows the elapsed time and the source address, and a silent hop shows asterisks.
+- The loop continues on code `11` and stops on code `0`, and it also stops at your TTL limit.
