@@ -65,7 +65,7 @@ info:
       beginning: "The written work is hard to follow: answers are not tied to the questions, or the message format is not stated."
       progressing: "The written work is clear with one gap, such as one unlabeled answer, or nothing says what AI tools you used."
       proficient: "Answers are labeled to match the questions, each in complete sentences, the message format you chose is written down so someone else could use it, and a last line says what AI tools you used and how, or that you used none."
-    - weight: 6
+    - weight: 3
       description: "All required files included"
       preemerging: "Most required items are missing."
       beginning: "Two or more of these are missing or will not open: the written answers, the flow chart and the message format description."
@@ -89,6 +89,12 @@ info:
       beginning: "The name does not say what the file is, or items inside are unlabeled."
       progressing: "The file name and headings are clear, with a small inconsistency."
       proficient: "File names follow the ones this page gives, or else one reasonable convention of your own, used for all your course files. Headings match the questions, and the diagram and message formats are labeled."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no document attached)"
+      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
+      progressing: "Submitted in the right place and form with one small problem: the flow chart is missing or does not open"
+      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas, as a written submission), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
 
 tags:
   - rfc

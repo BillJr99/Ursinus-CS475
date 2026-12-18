@@ -45,7 +45,7 @@ info:
       beginning: "Your name is there, but nothing says which assessment it is or what AI tools you used, if any."
       progressing: "Your name and the assessment are there, but the note on AI use is missing."
       proficient: "Your name and the assessment (pre or self) are at the top, and a last line says what AI tools you used and how, or that you used none."
-    - weight: 6
+    - weight: 3
       description: "All required files included"
       preemerging: "Nothing is submitted, or the submission is not the assessment."
       beginning: "The submission is there, but it is empty or will not open."
@@ -69,6 +69,12 @@ info:
       beginning: "The file name gives your name or the assessment, but not both."
       progressing: "The file name gives your name and the assessment, but it does not match how you name your other course files."
       proficient: "The file name says whose assessment it is and which one (for example, Lastname-PreAssessment.pdf), and it follows the same convention as your other files for this course. This does not apply to a Canvas written submission."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no document attached)"
+      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
+      progressing: "Submitted in the right place and form with one small problem: the document does not open"
+      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas, as a written submission), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
 
 tags:
   - participation

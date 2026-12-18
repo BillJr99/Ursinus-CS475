@@ -86,7 +86,7 @@ info:
       beginning: "A README exists but does not say how to start the server or the client."
       progressing: "The README says how to start both, but it leaves out the port option or how you tested, or nothing says what AI tools you used."
       proficient: "The README says how to start the server and the client, how to choose a port other than 69, and how you tested them with other TFTP programs. Comments explain each message type and state, and a last line says what AI tools you used and how, or that you used none."
-    - weight: 6
+    - weight: 3
       description: "All required files included"
       preemerging: "Most of the required files are missing."
       beginning: "The server or the client is missing."
@@ -116,6 +116,12 @@ info:
       beginning: "The feedback is mentioned, but the revision changes little."
       progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
       proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source files attached)"
+      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
+      progressing: "Submitted in the right place and form with one small problem: a file is missing or the README link does not open"
+      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
 
 tags:
   - tftp

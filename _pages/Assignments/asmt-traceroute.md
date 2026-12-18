@@ -81,7 +81,7 @@ info:
       beginning: "A README exists but does not say how to run the program."
       progressing: "The README says how to run the program, but it has no sample run, or nothing says what AI tools you used."
       proficient: "The README says how to run the program (including that it needs administrator rights) and includes a sample traceroute run. Comments explain the packet fields, the checksum and the loop, and a last line says what AI tools you used and how, or that you used none."
-    - weight: 6
+    - weight: 3
       description: "All required files included"
       preemerging: "Most of the required files are missing."
       beginning: "The ping program or the traceroute program is missing."
@@ -111,6 +111,12 @@ info:
       beginning: "The feedback is mentioned, but the revision changes little."
       progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
       proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source files attached)"
+      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
+      progressing: "Submitted in the right place and form with one small problem: a file is missing or the README link does not open"
+      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
 
   readings:
     - rtitle: "The ICMP Protocol RFC 792"
@@ -132,7 +138,7 @@ You will write a ping program, then turn it into traceroute. Run it as you go.
 ### Part 1: The Ping Protocol
 
 1. Read the [ICMP RFC](https://tools.ietf.org/html/rfc792) to find the format of an echo (ping) request and an echo reply. The RFC calls the request type `8` and the reply type `0`.
-2. Build a ping message with Python's `struct` package, which packs values into bytes. An ICMP message starts with these fields, and the multi-byte fields use network (big-endian) byte order:
+2. Build a ping message with Python's [`struct` package](https://docs.python.org/3/library/struct.html#format-characters), which packs values into bytes. An ICMP message starts with these fields, and the multi-byte fields use network (big-endian) byte order:
 
    - 1 byte for the ICMP message type
    - 1 byte for the ICMP code
@@ -170,7 +176,7 @@ Traceroute sends a ping with a time-to-live (TTL) of 1. The first router drops i
 5. Handle silence. You can set a socket timeout, so a router that never answers does not leave you stuck:
 
    ```python
-   sock.settimeout(5) # 5 seconds
+   sock.settimeout(5)
    ```
 
    ```python

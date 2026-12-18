@@ -82,7 +82,7 @@ info:
       beginning: "A README exists but does not say how to build and run the chat."
       progressing: "The README says how to build and run the chat, but it leaves out the end-of-message method or where rsamath.jar is, or nothing says what AI tools you used."
       proficient: "The README says how to build and run the chat, where rsamath.jar is, which end-of-message method you chose, and what you noticed about the encrypt and decrypt functions. Comments explain the threads and the key exchange, and a last line says what AI tools you used and how, or that you used none."
-    - weight: 6
+    - weight: 3
       description: "All required files included"
       preemerging: "Most of the required files are missing."
       beginning: "The chat source is there, but the key generation, encrypt and decrypt code or the README is missing."
@@ -112,6 +112,12 @@ info:
       beginning: "The feedback is mentioned, but the revision changes little."
       progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
       proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source files attached)"
+      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
+      progressing: "Submitted in the right place and form with one small problem: a file is missing or the README link does not open"
+      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas, one submission, or one per program if you split it as the Summary allows), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
 
 tags:
   - socket
@@ -218,6 +224,9 @@ Write a function that takes a value and a private key (`D` and `C`) and returns 
 
    ```java
    long decrypted = RSAMath.endecrypt(encrypted, D, C);
+   ```
+
+   ```java
    char decryptedChar = (char) decrypted;
    ```
 
@@ -279,3 +288,15 @@ It also works the other way around. You can encrypt with the private key and dec
 </details>
 
 Real systems also add padding and salting, because an attacker can guess at small messages the way a newspaper cipher is broken. For a hands-on version of public key encryption without a computer, see the CS Unplugged module in footnote 4.
+
+### Further Reading
+
+These links come from the longer version of this section. None of them is required.
+
+- [Caesar Cipher](https://en.wikipedia.org/wiki/Caesar_cipher), [One-Time Pad](https://en.wikipedia.org/wiki/One-time_pad), [Linear Feedback Shift Register](https://en.wikipedia.org/wiki/Linear-feedback_shift_register) and [The Enigma Machine](https://en.wikipedia.org/wiki/Enigma_machine): encodings two people can agree on in advance.
+- [Key Exchange](https://en.wikipedia.org/wiki/Key_exchange) and [Diffie-Hellman Key Exchange](https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange): how two people agree on a secret in public.
+- [RSA Cryptosystem](https://en.wikipedia.org/wiki/RSA_(cryptosystem)), [Modular Inverse](https://en.wikipedia.org/wiki/Modular_multiplicative_inverse), [Fermat's Little Theorem](https://en.wikipedia.org/wiki/Fermat%27s_little_theorem), [Euler's Totient Function](https://en.wikipedia.org/wiki/Euler%27s_totient_function) and the [Extended Euclidean Algorithm](https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm): the math behind the keys. [Totient table](https://web.archive.org/web/20230128101308/http://primefan.tripod.com/TotientAnswers1000.html) and [totient calculator](https://web.archive.org/web/20110615120521/http://www25.brinkster.com/denshade/totient.html) (archived).
+- [Finding large prime numbers](https://en.wikipedia.org/wiki/Largest_known_prime_number) and [Jevons's Number: 8,616,460,799](https://en.wikipedia.org/wiki/William_Stanley_Jevons#Jevons's_number): why factoring is hard.
+- [Vertex Cover](https://en.wikipedia.org/wiki/Vertex_cover), the [CS Unplugged example](https://classic.csunplugged.org/wp-content/uploads/2014/12/unplugged-18-public_key_encryption_0.pdf) and a [similar exercise](https://nrich.maths.org/2199): the hard problem behind the unplugged map activity.
+- [Knapsack Problem](https://en.wikipedia.org/wiki/Knapsack_problem) and the [Merkle-Hellman Knapsack Cryptosystem](https://en.wikipedia.org/wiki/Merkle%E2%80%93Hellman_knapsack_cryptosystem) ([example](https://en.wikipedia.org/wiki/Merkle%E2%80%93Hellman_knapsack_cryptosystem#Example)): an earlier public key system that was later broken.
+- [ASCII table](https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/ASCII-Table-wide.svg), for looking up character values.

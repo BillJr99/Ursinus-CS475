@@ -80,7 +80,7 @@ info:
       beginning: "A README exists but does not say how to run the client or what arguments it takes."
       progressing: "The README says how to run the client, but the code has no comments, or nothing says what AI tools you used."
       proficient: "The README says how to run the client with its arguments and shows a sample run. Comments explain the request, the response loop and the header parsing, and a last line says what AI tools you used and how, or that you used none."
-    - weight: 6
+    - weight: 3
       description: "All required files included"
       preemerging: "The client source file is missing."
       beginning: "The client is there, but a helper file it imports or the README is missing."
@@ -110,6 +110,12 @@ info:
       beginning: "The feedback is mentioned, but the revision changes little."
       progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
       proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source files attached)"
+      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
+      progressing: "Submitted in the right place and form with one small problem: a file is missing or the README link does not open"
+      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
 
 tags:
   - http
@@ -135,7 +141,7 @@ You will write a client that asks a web server for a page and prints what comes 
    import socket
 
    def connect(host, port, url):
-       conn = socket.socket(socket.AF_INET, socket.SOCK_STREAM) # SOCK_STREAM is TCP, over AF_INET (IP)
+       conn = socket.socket(socket.AF_INET, socket.SOCK_STREAM) # SOCK_STREAM is a TCP connection over AF_INET, which is IP: TCP/IP
        conn.connect((host, port))
        connstr = "GET " + url + " HTTP/1.1\r\n"
        conn.send(connstr.encode())
@@ -156,15 +162,27 @@ You will write a client that asks a web server for a page and prints what comes 
            if not chunk:
                break
            data += chunk.decode('utf-8', 'ignore')
-           if data.endswith("\r\n\r\n"): # the message ends with a blank line, per the HTTP standard
+           if data.endswith("\r\n\r\n"): # stop receiving when the message ends with 2 blank linkes per the HTTP protocol standard
                break
 
        return data
    ```
 
    Run it against a web server you know. It prints the headers but not the body, and it can hang. Here is why: `recv(1024)` waits until it has up to 1024 bytes or the server closes the connection, much like `input()` waits for you to type. The fix is the next step.
-4. Read less at a time. Read until a newline arrives, so you handle one line at a time. The first line is the status line, shaped like `HTTP/1.1 200 OK\r\n`. Split it on spaces to get the response code, and print the code.
-5. The lines after it are headers, shaped like `Key: Value\r\n`. Split each on the first `:` and print the key and the value separately. Stop at the first blank line (`len(line.strip()) == 0`).
+4. Read less at a time. Read until a newline arrives, so you handle one line at a time. The first line is the status line, which has this form. Split it on spaces to get the response code, and print the code.
+
+   ```text
+   HTTP/1.1 200 OK\r\n
+   ```
+5. The lines after it are headers, in this form. Split each on the first `:` and print the key and the value separately. Stop at the first blank line (`len(line.strip()) == 0`).
+
+   ```text
+   Key: Value\r\n
+   Key: Value\r\n
+   Key: Value\r\n
+   ...
+   \r\n\r\n
+   ```
 6. Print everything after that blank line. That is the body.
 7. Test it against a known web server and keep the output for your README.
 
@@ -195,7 +213,17 @@ def server(port):
         # Process the request here
 ```
 
-Split the first line of the request on spaces. The second piece is the URL, which here is a file path on your computer. Open that file, and send it back as an HTTP response: a status line, a `Content-Length` header with the number of bytes in the file, a blank line, and then the file.
+Split the first line of the request on spaces. The second piece is the URL, which here is a file path on your computer (see the request format above). Open that file, and send it back as a properly formatted HTTP response.
+
+To read a file in Python, you can do this:
+
+```python
+f = open(filename, "r")
+for line in f:
+  print(line)
+```
+
+A socket sends bytes, so read the file in binary mode and encode the headers before you send them (the earlier version of this page sent text, which fails in Python 3). To send an HTTP response header `HTTP/1.1 200 OK` followed by a `Content-Length` header with the number of bytes in the file, then the file data itself, over a TCP connection, you can do this:
 
 ```python
 response_data = open(filename, "rb").read()
