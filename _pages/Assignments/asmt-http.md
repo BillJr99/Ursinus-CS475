@@ -7,6 +7,7 @@ title: "CS475: Computer Networks - HTTP Client"
 info:
   coursenum: CS475
   points: 100
+  purpose: "A web browser is a socket program that sends a few lines of text and reads text back. Writing that client yourself shows you exactly what HTTP is, and that a protocol is just an agreement about what to send and in what order."
   goals:
     - To implement a socket-based client
   first_draft:
@@ -16,30 +17,14 @@ info:
         one: "No plan yet."
         two: "A plan with gaps: some steps, but not how you will test them."
         three: "A clear plan: the steps, the data you need, and how you will check it works."
-      - description: "Request sent and response received"
-        one: "No socket code yet."
-        two: "A socket connects, but the request is not sent in HTTP/1.1 form or no response is read."
-        three: "A well-formed GET request is sent and a response is received."
-      - description: "Status line and headers parsed"
-        one: "No parsing yet."
-        two: "The status line or the headers are printed, but not split."
-        three: "The status code is read and headers are printed as keys and values."
+      - description: "Request, response and parsing"
+        one: "No working request yet."
+        two: "A request is sent and a response is read, but the status line or headers are not parsed."
+        three: "A request is sent, the whole response is read, and the status line and headers are parsed."
       - description: "Questions for feedback"
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
-      - description: "Submitted on time"
-        one: "Submitted more than 5 days late or not before it closed."
-        two: "Submitted 2 to 5 days late (10% off per day)."
-        three: "Submitted on or before the due date and time."
-      - description: "Documentation"
-        one: "No notes on what runs or how to run it."
-        two: "Notes say what you did, but not how to run it."
-        three: "A short README or comments say what runs, how to run it, and what does not work yet."
-      - description: "Files, organization and naming"
-        one: "Files are missing, unnamed, or mixed with build output and old copies."
-        two: "The needed files are there, but with extra junk or unclear names."
-        three: "The needed files only, in a clear layout, with the names the assignment specifies, or else a reasonable, consistent convention of your choosing."
   rubric:
     - weight: 8
       description: "Accept the web server (and optional port) as command-line arguments"
@@ -84,126 +69,110 @@ info:
       progressing: "One server was tested with output shown"
       proficient: "More than one known server was tested, and output (or a screenshot) shows the response code, headers and body"
     - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted more than 5 days after the due date, in final exams week (nothing is accepted then), or not before the deliverable closed 10 days after the due date"
-      beginning: "Submitted 2 to 5 days after the due date, so 20% to 50% was taken off under the late policy (10% per day)"
-      progressing: "Submitted within 1 day after the due date, so 10% was taken off under the late policy"
-      proficient: "Submitted on or before the due date and time, with no late penalty"
-    - weight: 3
-      description: "Submission logistics"
-      preemerging: "Nothing reached the submission place, or it is the wrong item entirely (no source files attached)"
-      beginning: "Submitted, but two or more things are wrong: it is not in the place the directions name, it is the wrong file type, there is more than one conflicting submission, or links do not open"
-      progressing: "Submitted in the right place and form with one small problem: a file is missing or the README link does not open"
-      proficient: "Submitted once, in the right place and by the right method (the course submission page in Canvas), in the file types the assignment names, every link opens, and the submission is complete when the grader opens it"
+      description: "On time"
+      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
+      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
+      progressing: "Submitted up to one day late (10% off)."
+      proficient: "Submitted on Canvas by the due date and time."
     - weight: 5
-      description: "Documentation"
-      preemerging: "No README or comments, so a grader cannot tell how to build or run the program"
-      beginning: "A README or comments exist but leave out how to build and run it, or restate the code line by line (the README also gives your answers to the bolded questions and how to run the client with its arguments)"
-      progressing: "A README with build and run steps and comments or docstrings on most functions, with one gap (the README also gives your answers to the bolded questions and how to run the client with its arguments)"
-      proficient: "A README that says how to build and run the program and what to expect (the README also gives your answers to the bolded questions and how to run the client with its arguments), plus comments or docstrings that explain the non-obvious parts of every function and class"
-    - weight: 3
+      description: "Documented"
+      preemerging: "The README is missing, and the code has no comments."
+      beginning: "A README exists but does not say how to run the client or what arguments it takes."
+      progressing: "The README says how to run the client, but the code has no comments, or nothing says what AI tools you used."
+      proficient: "The README says how to run the client with its arguments and shows a sample run. Comments explain the request, the response loop and the header parsing, and a last line says what AI tools you used and how, or that you used none."
+    - weight: 6
       description: "All required files included"
-      preemerging: "Most required items are missing (your Python source and a README with answers to the bolded questions)"
-      beginning: "Two or more required items are missing or will not open (the Python source, the README, the bolded-question answers)"
-      progressing: "Every required item is present, but one will not open, is empty, or is the wrong version"
-      proficient: "Every required item is present, opens, and is the final version: your Python source and a README with answers to the bolded questions"
+      preemerging: "The client source file is missing."
+      beginning: "The client is there, but a helper file it imports or the README is missing."
+      progressing: "Every file is there, but one will not open, is empty, or is the wrong version."
+      proficient: "One zip holds the client source file, any helper file it imports, and the README. If you did the extra credit server, its source file is there too and the README says so."
     - weight: 3
       description: "Nothing extraneous"
-      preemerging: "The submission is buried in unrelated material: __pycache__, virtual environments and saved web pages or captures, IDE and operating system files, copies of old versions, or secrets such as passwords or keys"
-      beginning: "Several unneeded items are included (for example __pycache__, virtual environments and saved web pages or captures, IDE or operating system files, or duplicate and old copies)"
-      progressing: "One unneeded item is included (for example a stray backup, an IDE folder, or a hidden system file)"
-      proficient: "Only the required items are included: no __pycache__, virtual environments and saved web pages or captures, no IDE or operating system files, no duplicate or old copies, no large data files, and no passwords or keys"
+      preemerging: "The zip is buried in saved web pages, virtual environments, build output and old copies."
+      beginning: "Several unneeded items are included, such as saved web pages, a virtual environment or compiled files."
+      progressing: "One unneeded item is included, such as a stray backup or a hidden system file."
+      proficient: "Only the required files are in the zip: no saved web pages, virtual environments, build output, compiled files, IDE or system files, old copies or large data files."
     - weight: 3
-      description: "Organization"
-      preemerging: "Files are in one unsorted pile, code is not grouped in a way a reader can follow, and formatting is inconsistent"
-      beginning: "Some structure is visible, but the layout (a client script with its helper functions (connect, read_response) in one clear order) is unclear or formatting changes from file to file"
-      progressing: "The layout is clear (a client script with its helper functions (connect, read_response) in one clear order), with minor lapses in ordering, indentation or consistent formatting"
-      proficient: "The layout is clear and logical (a client script with its helper functions (connect, read_response) in one clear order), code is in a sensible order (setup, main logic, helpers), and indentation and formatting are consistent in every file"
+      description: "Well organized"
+      preemerging: "The code has no clear structure."
+      beginning: "The client works but is one long block with no separate steps."
+      progressing: "The code is split into steps (connect, send, read, parse), with one step doing too much."
+      proficient: "The code separates connecting, sending the request, reading the response, and parsing the status line and headers, in the order the client does them."
     - weight: 3
-      description: "Naming"
-      preemerging: "Names are random or misleading (for example temp1, a, test2) and the submission has no recognizable name"
-      beginning: "Many names do not follow the style guide or hide what a file, class or function does (for Python: snake_case functions and variables)"
-      progressing: "Names follow the style guide with a few exceptions (for Python: snake_case functions and variables)"
-      proficient: "Files, classes, functions and variables follow the style guide and say what they do, and the files use the names the assignment specifies, or else a reasonable, consistent convention of your choosing (for Python: snake_case functions and variables)"
+      description: "Properly named"
+      preemerging: "Names are random or misleading (temp1, a, test2)."
+      beginning: "Many names hide what a file, function or variable does."
+      progressing: "Names say what they do, with a few exceptions."
+      proficient: "Files, functions and variables say what they do and follow the style guide. File names follow the ones this page gives, or else one reasonable convention of your own, used for every file."
     - weight: 10
-      description: "Use of first-draft feedback"
+      description: "Revision from the first draft"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
       beginning: "The feedback is mentioned, but the revision changes little."
       progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
       proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
+
 tags:
   - http
 
 ---
 
-In this assignment, you will write an HTTP client.
+## What to Do
 
-## HTTP Client
-Using network sockets, write a program that accepts a command-line argument representing the web server to connect to. You can send an HTTP request to a given server over port 80 (you may use another command line argument for the port, if custom ports are desired).  You should send the following over your socket:
+You will write a client that asks a web server for a page and prints what comes back. The code below gets you started. Build the client in the order below, and run it after each step.
 
-```
-GET /index.html HTTP/1.1\r\n
-Host: www.google.com\r\n
-\r\n
-```
+1. Read the web server (and, if you like, the port) from the command line. The port defaults to 80.
+2. Send this request over a socket, with every line ending in `\r\n`:
 
-The following python program will get you started:
+   ```text
+   GET /index.html HTTP/1.1\r\n
+   Host: www.google.com\r\n
+   \r\n
+   ```
 
-```python
-import socket
+   The blank last line tells the server the request is over. This starter code sends it:
 
-def connect(host, port, url):
-    conn = socket.socket(socket.AF_INET, socket.SOCK_STREAM) # SOCK_STREAM is a TCP connection over AF_INET, which is IP: TCP/IP
-    conn.connect((host, port))
-    connstr = "GET " + url + " HTTP/1.1\r\n"
-    conn.send(connstr.encode())
-    hoststr = "Host: " + host + "\r\n"
-    conn.send(hoststr.encode())
-    conn.send("\r\n".encode()) # blank line
-    
-    return conn # so we can read the response later
-```
+   ```python
+   import socket
 
-Then, read the entire result and display it on the screen.  To do this, you can read the result from the `conn` object as follows:
+   def connect(host, port, url):
+       conn = socket.socket(socket.AF_INET, socket.SOCK_STREAM) # SOCK_STREAM is TCP, over AF_INET (IP)
+       conn.connect((host, port))
+       connstr = "GET " + url + " HTTP/1.1\r\n"
+       conn.send(connstr.encode())
+       hoststr = "Host: " + host + "\r\n"
+       conn.send(hoststr.encode())
+       conn.send("\r\n".encode()) # blank line
 
-```python
-def read_response(conn):
-    data = ""
-    while True:
-        chunk = conn.recv(1024)
-        if not chunk: 
-            break
-        data += chunk.decode('utf-8', 'ignore')
-        if data.endswith("\r\n\r\n"): # stop receiving when the message ends with 2 blank linkes per the HTTP protocol standard
-            break
-        
-    return data
-```
+       return conn # so we can read the response later
+   ```
 
-Test your client by connecting to a known webserver and verify that you receive a response.  Notice that you may encounter an infinite loop inside the `read_response` loop above!  That's because your socket is waiting to receive 1024 bytes of data.  If the response (or the remaining chunk to be read) is smaller than 1024 bytes, the socket will wait, just like a `stdin` reader would wait for you to type input at the keyboard.  Let's fix this!
+3. Read the response and print it. This loop works, and it stops when the headers end with a blank line:
 
-Read a smaller number of bytes in your loop, until a newline character is received.  You know that the first line of the HTTP response is the status line, which you can `split` by space to determine the response code.  An HTTP response takes the form: 
+   ```python
+   def read_response(conn):
+       data = ""
+       while True:
+           chunk = conn.recv(1024)
+           if not chunk:
+               break
+           data += chunk.decode('utf-8', 'ignore')
+           if data.endswith("\r\n\r\n"): # the message ends with a blank line, per the HTTP standard
+               break
 
-```
-HTTP/1.1 200 OK\r\n
-```
+       return data
+   ```
 
-Following this line, the HTTP headers take the form:
+   Run it against a web server you know. It prints the headers but not the body, and it can hang. Here is why: `recv(1024)` waits until it has up to 1024 bytes or the server closes the connection, much like `input()` waits for you to type. The fix is the next step.
+4. Read less at a time. Read until a newline arrives, so you handle one line at a time. The first line is the status line, shaped like `HTTP/1.1 200 OK\r\n`. Split it on spaces to get the response code, and print the code.
+5. The lines after it are headers, shaped like `Key: Value\r\n`. Split each on the first `:` and print the key and the value separately. Stop at the first blank line (`len(line.strip()) == 0`).
+6. Print everything after that blank line. That is the body.
+7. Test it against a known web server and keep the output for your README.
 
-```
-Key: Value\r\n
-Key: Value\r\n
-Key: Value\r\n
-...
-\r\n\r\n
-```
+### Extra Credit (50%): HTTP Server
 
-Print out each header and value via `data.split()`, which returns an array of lines of text in the response.  If `len(line.strip()) == 0`, you know you've reached a blank line.  Until then, you can split the line on the `:` character to separate the key from the value of each line of the header.  Print those separately, and then print the entire body when you have run out of header lines (in other words, after reaching the first blank line!).
+This part is optional. It earns extra credit if the client is finished first.
 
-## Extra Credit (50%): HTTP Server
-Similarly, write an HTTP server that listens on a port (non-administrators can't listen on ports below 1024, so you might try port 8080 or something similar).  
-
-To do this, you will first listen on a web port, as follows:
+Write a server that listens on a port above 1024, such as 8080 (only administrators can listen on lower ports). Start from this:
 
 ```python
 def server(port):
@@ -211,7 +180,7 @@ def server(port):
     sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     sock.bind((host, port))
     sock.listen()
-    
+
     while True: # accept one connection after another; do new requests have to wait while we process each one?
         conn, addr = sock.accept()
         data = ""
@@ -220,37 +189,46 @@ def server(port):
             if not chunk:
                 break
             data += chunk.decode('utf-8', 'ignore')
-            
+            if data.endswith("\r\n\r\n"): # a browser keeps the connection open, so stop at the blank line
+                break
+
         # Process the request here
 ```
 
-When you get a request, again read the headers.  You can split the first line of the request by space, and you know that the second token will be the URL (see our HTTP request format above!).  That's going to be a file path on your computer.  You can open that file, read it, and send back the response as a properly formatted HTTP response message.
-
-To read a file in python, you can do the following:
+Split the first line of the request on spaces. The second piece is the URL, which here is a file path on your computer. Open that file, and send it back as an HTTP response: a status line, a `Content-Length` header with the number of bytes in the file, a blank line, and then the file.
 
 ```python
-f = open(filename, "r")
-for line in f:
-  print(line)
-```  
-
-To send an HTTP response header `HTTP/1.1 200 OK` followed by a `Content-Length` header indicating the number of bytes in the file we read, followed by the file data itself, over a TCP connection, you can do this:
-
-```python
+response_data = open(filename, "rb").read()
 headers = "HTTP/1.1 200 OK\r\nContent-Length: " + str(len(response_data)) + "\r\n\r\n"
-conn.sendall(headers)
+conn.sendall(headers.encode())
 conn.sendall(response_data)
-conn.sendall("\r\n")
+conn.sendall("\r\n".encode())
 ```
 
-Test your server by running a web browser and accessing `http://localhost:<your port number>`.  In addition, test your client against your server (run the server first, then run the client!).
+Test the server with a web browser at `http://localhost:` and your port number. Then test your client against it: start the server first.
 
-Note: please terminate the server as soon as you are finished with it.  We did not take action to secure this server and so it should not run on a computer that is connected to the Internet without a firewall blocking incoming connections!  For example, it will happily read any file path on your computer given as the HTTP request URL.  What might we do to prevent this?
+Stop the server as soon as you finish. It is not secured, so it should not run on a computer that is open to the Internet. It will happily read any file path on your computer. What might we do to prevent this? Answer in your README.
 
 ## What to Turn In
 
-1. Your Python HTTP client source file, and any helper file it imports.
-2. A `README` that says how to run the client with its arguments and gives your answers to the bolded questions on this page.
-3. If you do the extra credit server, include its source file and say so in the README.
-4. Name your files clearly, and use the same naming convention throughout. This page does not prescribe names.
-5. Submit one zip file on the course submission page for this assignment in Canvas. Do not include saved web pages or virtual environments. Leave out build output, compiled files, IDE and operating system files, old copies, and large data files. If you use a repository, add a `.gitignore` so these stay out.
+Submit one zip on the course submission page for this assignment in Canvas. It holds:
+
+- Your Python HTTP client source file, and any helper file it imports.
+- A `README` that says how to run the client with its arguments, shows a sample run, and, if you did the server, answers the question about securing it.
+- The server source file, only if you did the extra credit. Say so in the README.
+
+This page does not prescribe file names. Name your files clearly and use the same convention for all of them. Leave out saved web pages, virtual environments, build output, compiled files, IDE and operating system files, old copies and large data files. If you use a repository, add a `.gitignore`.
+
+## How It Is Graded
+
+The rubric below has one row for each requirement in the steps above, plus rows for turning the work in on time, documenting it, including every file, leaving out anything extra, organizing it, naming it, and using the feedback on your first draft. The Proficient column is a checklist: if your work matches every entry, you have full credit. The extra credit server is graded separately and is not in the rubric.
+
+## Self-Check
+
+You can test the client on your own computer without the Internet. Make a folder with a file named `index.html`, run `python3 -m http.server 8080` in it, and run your client against `localhost` and port `8080`. Then check that:
+
+- It prints a status line with the code `200`.
+- It prints each header as a key and a value.
+- It prints the body, which should match the file's text.
+- It does not hang. If it does, the loop is waiting for bytes that will not come.
+- Asking for a file that does not exist prints the code `404` and still ends cleanly.
