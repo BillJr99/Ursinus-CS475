@@ -64,7 +64,7 @@ info:
       progressing: "The workflow is described, but errors or ending are missing"
       proficient: "The full workflow (setup, exchange, errors and ending) is described, with a diagram or ordered steps, at a level another person could implement"
     - weight: 8
-      description: "Live presentation: summary, demo, broader impacts, challenges and methods; every student speaks"
+      description: "Live presentation: summary, demo, broader impacts, challenges and methods; every student speaks. If you present virtually, your overall project grade cannot exceed a B. If you do not present, it cannot exceed a C."
       preemerging: "No presentation, or it was not about the project"
       beginning: "A summary only, or not every student spoke"
       progressing: "A summary, demo and broader impacts, with every student speaking"
