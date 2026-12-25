@@ -174,6 +174,7 @@ class ServerSocket {
 }
 ```
 
+{:start="9"}
 9. **Black-box test.** Swap programs with another team, and write the client that talks to their server. Record which team, what you ran, and what worked.
 
 ## What to Turn In
