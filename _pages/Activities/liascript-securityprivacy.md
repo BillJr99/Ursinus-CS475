@@ -31,7 +31,7 @@ Every protocol we have studied trusts the layers around it. Today we stop trusti
 
 ![Public Key Map from CSUnplugged, shared under a Creative Commons BY-NC-SA 4.0 License](https://raw.githubusercontent.com/BillJr99/Ursinus-CS475/gh-pages/images/activity-securityprivacy/csunplugged-public-map.png)
 
-The CS Unplugged materials are shared by [CSUnplugged](https://classic.csunplugged.org/public-key-encryption/) under a [Creative Commons BY-NC-SA 4.0 License](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+The CS Unplugged materials are shared by [CSUnplugged](https://raw.githubusercontent.com/uccser/cs-unplugged-classic/90578e4130f6ee9e53e20d551dec7512ad48296b/static/documents/activities/public-key-encryption/unplugged-18-public_key_encryption_0.pdf) under a [Creative Commons BY-NC-SA 4.0 License](http://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 **Do:** Work with a partner, one step at a time.
 
