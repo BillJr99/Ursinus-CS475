@@ -13,7 +13,7 @@ info:
   - section: "A"
   course_title: "Computer Networks"
   credit_hours: "4 Semester Hours"
-  course_homepage: "https://www.billmongan.com/Ursinus-CS475-Spring2023/"
+  course_homepage: "https://www.billmongan.com/Ursinus-CS475/"
   class_notebook: https://ursinuscollege365-my.sharepoint.com/personal/wmongan_ursinus_edu/Documents/Class%20Notebooks/CS475%20Spring%202023
   ical: files/CS475.ics
   course_prerequisites: "CS274"

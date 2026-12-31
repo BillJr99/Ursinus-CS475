@@ -5,6 +5,9 @@ title: "CS475: Computer Networks - Participation Self Assessment"
 
 
 info:
+  goals:
+    - Support your assessment with specific examples from class.
+    - Identify a change you could make in a future discussion.
   coursenum: CS475
   points: 10
   purpose: "Looking honestly at your own work is a skill you will use after college. You judge your participation against the plan you made in the pre-assessment, and explain your grade the way you would explain it to someone who watched you all term."

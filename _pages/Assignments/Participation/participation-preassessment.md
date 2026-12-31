@@ -5,6 +5,9 @@ title: "CS475: Computer Networks - Participation Pre Assessment"
 
 
 info:
+  goals:
+    - Identify a way you already contribute to discussions.
+    - Choose one participation skill to practice this semester.
   coursenum: CS475
   points: 10
   purpose: "I want to know how you like to contribute, so I can build on your strengths and give you chances to grow. Naming your plan now also gives you something to measure yourself against in the self-assessments later."
