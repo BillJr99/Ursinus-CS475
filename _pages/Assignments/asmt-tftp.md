@@ -25,8 +25,12 @@ info:
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted two or more days late, or not at all."
+        two: "Submitted up to one day late."
+        three: "Submitted on or before the due date and time."
   rubric:
-    - weight: 10
+    - weight: 9
       description: "State machine sketch: action, response and next expected message for each message type"
       preemerging: "No state machine sketch is provided"
       beginning: "A sketch exists, but it does not show the response or the next expected message"
@@ -74,12 +78,12 @@ info:
       beginning: "A port option exists, but it does not work"
       progressing: "The port can be changed, but only by editing the code"
       proficient: "A command-line option chooses a non-privileged port (above 1024) for the server and client"
-    - weight: 4
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
-      progressing: "Submitted up to one day late (10% off)."
-      proficient: "Submitted on Canvas by the due date and time."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Documented"
       preemerging: "The README is missing, and the code has no comments."

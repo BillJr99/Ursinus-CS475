@@ -11,7 +11,7 @@ info:
   goals:
     - To explain the basic components of an RFC
   rubric:
-    - weight: 14
+    - weight: 13
       description: "Explain, in your own words, what an RFC is and its major common components and structure"
       preemerging: "No explanation, or it is copied text"
       beginning: "It names what an RFC is but not its components or structure"
@@ -53,12 +53,12 @@ info:
       beginning: "Messages have no opcodes"
       progressing: "Opcodes exist, but they are not unique or the rest of the format is missing"
       proficient: "Every message has a unique opcode and a stated format for the rest of its content, and the format is written down"
-    - weight: 4
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
-      progressing: "Submitted up to one day late (10% off)."
-      proficient: "Submitted on Canvas by the due date and time."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Documented"
       preemerging: "The written work has no structure and cannot be followed."
