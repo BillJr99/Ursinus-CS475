@@ -275,14 +275,15 @@ schedule:
     dlink: "./Assignments/MiniCrypto"
     points: 100    
     rubricpath: "_pages/Assignments/asmt-minicrypto.md"  
+- week: "2"
+  date: "2" 
+  title: "Multithreaded Socket Programming"   
+  deliverables:
   - dtitle: "Programming Assignment: Mini Crypto First Draft Due"
     dlink: "./Assignments/MiniCrypto"
     points: 12
     rubricpath: "_pages/Assignments/asmt-minicrypto.md"
     rubricsection: first_draft
-- week: "2"
-  date: "2" 
-  title: "Multithreaded Socket Programming"   
 - week: "3"
   date: "0"
   title: "The Physical Layer: Considerations"
