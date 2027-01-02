@@ -42,7 +42,7 @@ info:
       progressing: "3 to 4 correct"
       proficient: "All 5 correct, each answered True or False"
     - weight: 16
-      description: "Syllabus questions 6 to 10 (help room, office hours, tutoring link, late reduction, slack days)"
+      description: "Syllabus questions 6 to 10 (help room, office hours, tutoring link, late reduction, when a late assignment closes)"
       preemerging: "None correct, or none attempted"
       beginning: "1 to 2 correct"
       progressing: "3 to 4 correct"
@@ -136,7 +136,7 @@ Read [the course syllabus]({{ site.baseurl }}). Then **include your answers to t
 7.  When and where are my office hours?
 8.  What is the link to sign up for one-on-one tutoring with the Institute for Student Success?
 9.  What is the grade reduction per day for late work?
-10.  How many slack days do you have to use throughout the semester for extensions?
+10.  When does a late assignment close, and does an accommodation move that closing date?
 <!--11.  What happens if you show up after the lecture has already started?-->
 <!--12.  Extra credit (+2) Send me a selfie of yourself inside of the help room.-->
 
