@@ -277,7 +277,7 @@ schedule:
     rubricpath: "_pages/Assignments/asmt-minicrypto.md"  
   - dtitle: "Programming Assignment: Mini Crypto First Draft Due"
     dlink: "./Assignments/MiniCrypto"
-    points: 9
+    points: 12
     rubricpath: "_pages/Assignments/asmt-minicrypto.md"
     rubricsection: first_draft
 - week: "2"
@@ -460,7 +460,7 @@ schedule:
     submission_types: "written"        
   - dtitle: "Programming Assignment: FSM First Draft Due"
     dlink: "Assignments/FSM"
-    points: 9
+    points: 12
     rubricpath: "_pages/Assignments/asmt-fsm.md"
     rubricsection: first_draft
   readings:
@@ -535,7 +535,7 @@ schedule:
     submission_types: "written"        
   - dtitle: "Programming Assignment: Traceroute First Draft Due"
     dlink: "./Assignments/Traceroute"
-    points: 9
+    points: 12
     rubricpath: "_pages/Assignments/asmt-traceroute.md"
     rubricsection: first_draft
 - week: "10"
@@ -616,7 +616,7 @@ schedule:
     submission_types: "written"       
   - dtitle: "Programming Assignment: HTTP Client First Draft Due"
     dlink: "Assignments/HTTPClient"
-    points: 9
+    points: 12
     rubricpath: "_pages/Assignments/asmt-http.md"
     rubricsection: first_draft
 - week: "12"
@@ -717,7 +717,7 @@ schedule:
     submission_types: "written"       
   - dtitle: "Programming Assignment: TFTP First Draft Due"
     dlink: "Assignments/TFTP"
-    points: 9
+    points: 12
     rubricpath: "_pages/Assignments/asmt-tftp.md"
     rubricsection: first_draft
   readings:
@@ -753,7 +753,7 @@ schedule:
       submission_types: "written"               
     - dtitle: "Final Project: Project and Presentation First Draft Due"
       dlink: "Projects/Final"
-      points: 9
+      points: 12
       rubricpath: "_pages/Projects/proj-final.md"
       rubricsection: first_draft
 - week: "14"
