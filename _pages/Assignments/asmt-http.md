@@ -25,6 +25,10 @@ info:
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted two or more days late, or not at all."
+        two: "Submitted up to one day late."
+        three: "Submitted on or before the due date and time."
   rubric:
     - weight: 8
       description: "Accept the web server (and optional port) as command-line arguments"
@@ -32,7 +36,7 @@ info:
       beginning: "An argument is read, but it fails when it is missing or has the wrong form"
       progressing: "The host is read, but the port cannot be changed, or a missing argument causes a crash"
       proficient: "The host is read from a command-line argument, an optional port argument is supported (default 80), and a missing argument prints a usage message"
-    - weight: 12
+    - weight: 11
       description: "Send a well-formed HTTP/1.1 request: GET line, Host header, blank line, each ending in \\r\\n"
       preemerging: "No request is sent over a socket"
       beginning: "A request is sent, but the server rejects it (for example the line endings or Host header are missing)"
@@ -68,12 +72,12 @@ info:
       beginning: "A test ran, but no output is shown"
       progressing: "One server was tested with output shown"
       proficient: "More than one known server was tested, and output (or a screenshot) shows the response code, headers and body"
-    - weight: 4
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
-      progressing: "Submitted up to one day late (10% off)."
-      proficient: "Submitted on Canvas by the due date and time."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Documented"
       preemerging: "The README is missing, and the code has no comments."

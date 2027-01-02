@@ -26,6 +26,10 @@ info:
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted two or more days late, or not at all."
+        two: "Submitted up to one day late."
+        three: "Submitted on or before the due date and time."
   rubric:
     - weight: 10
       description: "Build a ping (ICMP echo) packet with struct: type 8, code, checksum, id, sequence number"
@@ -45,7 +49,7 @@ info:
       beginning: "A packet is sent, but the reply is not read or not unpacked"
       progressing: "The reply is unpacked and printed, but with fields missing, or only for one server"
       proficient: "A raw socket sends the packet to a server of your choice, the reply is unpacked into the same structure, and its parameters (type, code, checksum, id, sequence number) are printed"
-    - weight: 12
+    - weight: 11
       description: "Encapsulate ping in a function and call it in a loop, incrementing sequence number and TTL on each packet"
       preemerging: "Ping is not in a function, and there is no loop"
       beginning: "A loop exists, but the TTL or the sequence number is not incremented, or variables such as checksum are not reset each time"
@@ -69,12 +73,12 @@ info:
       beginning: "A timeout is set, but the exception is not handled"
       progressing: "Timeouts are caught and reported, but the loop has no stop when TTL reaches the limit"
       proficient: "sock.settimeout is set, the socket.timeout exception is caught with a message, and the loop also stops when TTL reaches a limit such as 16"
-    - weight: 4
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
-      progressing: "Submitted up to one day late (10% off)."
-      proficient: "Submitted on Canvas by the due date and time."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Documented"
       preemerging: "The README is missing, and the code has no comments."

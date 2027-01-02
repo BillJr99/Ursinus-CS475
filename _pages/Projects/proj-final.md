@@ -26,6 +26,10 @@ info:
         one: "Nothing to show yet."
         two: "Some code or a protocol sketch, but it does not run or is not shared."
         three: "Working code or a protocol description that shows real progress, with each member's contributions visible."
+      - description: "Submitted on time"
+        one: "Submitted two or more days late, or not at all."
+        two: "Submitted up to one day late."
+        three: "Submitted on or before the due date and time."
   rubric:
     - weight: 4
       description: "Approved proposal: group names, project summary and each member's responsibilities, sent by each student"
@@ -33,7 +37,7 @@ info:
       beginning: "A proposal was sent, but without one of: names, summary or responsibilities"
       progressing: "A proposal with all three was sent, but not by every member or after approval was needed"
       proficient: "Every student sent the identical proposal (names, summary, responsibilities) within 3 days, and it was approved by the instructor before work began"
-    - weight: 12
+    - weight: 11
       description: "Protocol implemented with at least two peers that interact (for example client and server)"
       preemerging: "The program fails to compile or run, or there is only one peer"
       beginning: "Two peers exist, but they cannot complete an exchange"
@@ -75,12 +79,12 @@ info:
       beginning: "Contributions from only one student"
       progressing: "Several students contributed, but some commits are not meaningful"
       proficient: "Every student has meaningful commits (or initialed code sections if version control is not used)"
-    - weight: 4
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
-      progressing: "Submitted up to one day late (10% off)."
-      proficient: "Submitted on Canvas by the due date and time."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Documented"
       preemerging: "The README is missing, and the code has no comments."

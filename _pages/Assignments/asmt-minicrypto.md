@@ -27,8 +27,12 @@ info:
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted two or more days late, or not at all."
+        two: "Submitted up to one day late."
+        three: "Submitted on or before the due date and time."
   rubric:
-    - weight: 12
+    - weight: 11
       description: "Multi-threaded chat server: a thread is spawned for every accepted connection"
       preemerging: "The server does not run, or it handles no connection"
       beginning: "The server accepts one client but does not spawn a thread for each connection, so a second client blocks"
@@ -70,12 +74,12 @@ info:
       beginning: "Keys are exchanged, but messages may be sent before the partner's key is known, or the key values are mixed up"
       progressing: "Keys are exchanged first and encrypted longs are sent, but the end-of-message method (a 0 or a count) is not described"
       proficient: "Each side sends its E and C first, waits for its partner's before encrypting, sends longs instead of characters, and the way the receiver knows a message is finished is written down"
-    - weight: 4
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
-      progressing: "Submitted up to one day late (10% off)."
-      proficient: "Submitted on Canvas by the due date and time."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Documented"
       preemerging: "The README is missing, and the code has no comments."

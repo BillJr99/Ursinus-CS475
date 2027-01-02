@@ -17,7 +17,7 @@ info:
     - To introduce yourself to the class and get to know your classmates
     - To learn how the course works, from its policies and where to find help
   rubric:
-    - weight: 16
+    - weight: 15
       description: "Personal survey: questions 1 to 9 answered (name and pronouns, reason for the course, major, plans, experience, excitement, worries, fun fact, anything else) plus any pseudonym request (13)"
       preemerging: "Fewer than half of the questions are answered"
       beginning: "About half are answered, in a word or two"
@@ -53,12 +53,12 @@ info:
       beginning: "The quiz was taken, but 0 to 1 question is correct"
       progressing: "2 to 3 questions are correct"
       proficient: "All 4 questions are correct"
-    - weight: 4
-      description: "On time"
-      preemerging: "Not submitted before the assignment locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
-      progressing: "Submitted up to one day late (10% off)."
-      proficient: "Submitted on Canvas by the due date and time."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Documented"
       preemerging: "The answers are unnumbered and unlabeled, so the grader cannot tell which question each answers."

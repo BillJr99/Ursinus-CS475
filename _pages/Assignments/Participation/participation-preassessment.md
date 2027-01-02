@@ -12,7 +12,7 @@ info:
   points: 10
   purpose: "I want to know how you like to contribute, so I can build on your strengths and give you chances to grow. Naming your plan now also gives you something to measure yourself against in the self-assessments later."
   rubric:
-    - weight: 20
+    - weight: 19
       description: "Describe the ways you feel most comfortable contributing to the class"
       preemerging: "Not addressed"
       beginning: "Mentioned in general, with no examples"
@@ -36,12 +36,12 @@ info:
       beginning: "Mostly general statements"
       progressing: "Specific in places"
       proficient: "Specific enough that the activities can be planned to match your strengths and growth areas (no self-assigned grade is needed at this step)"
-    - weight: 4
-      description: "On time"
-      preemerging: "Not submitted before the assignment locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
-      progressing: "Submitted up to one day late (10% off)."
-      proficient: "Submitted on Canvas by the due date and time."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Documented"
       preemerging: "No name, and nothing shows which assessment this is."

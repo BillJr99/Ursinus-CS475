@@ -26,6 +26,10 @@ info:
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted two or more days late, or not at all."
+        two: "Submitted up to one day late."
+        three: "Submitted on or before the due date and time."
   rubric:
     - weight: 10
       description: "Loop that reads the letter A or B and stops on any other letter"
@@ -39,7 +43,7 @@ info:
       beginning: "A state variable exists, but a counter is also kept, or it takes values outside 0 to 3"
       progressing: "The program uses only state, but the meaning of a value does not match the page (0 = both even, 1 = A odd, 2 = B odd, 3 = both odd)"
       proficient: "The program uses only the variable state (0 to 3), with the meaning given on the page, starts it at 0, and keeps no character counts"
-    - weight: 14
+    - weight: 13
       description: "Conditional sets the correct next state for every state and input (all 8 cases)"
       preemerging: "Transitions are missing or the program does not run"
       beginning: "About half the transitions are right"
@@ -63,12 +67,12 @@ info:
       beginning: "The server accepts characters but replies with something other than the state"
       progressing: "The server replies with the state, but it is wrong for some inputs, or the client does not show it"
       proficient: "The server runs the same state machine and sends back the state number reached after every character, and the client prints it"
-    - weight: 4
-      description: "On time"
-      preemerging: "Not submitted before the deliverable locks (10 days after the due date)."
-      beginning: "Submitted two or more days late, before it locks (10% off for each day late)."
-      progressing: "Submitted up to one day late (10% off)."
-      proficient: "Submitted on Canvas by the due date and time."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Documented"
       preemerging: "The README is missing, and the code has no comments."
