@@ -176,7 +176,7 @@ Traceroute sends a ping with a time-to-live (TTL) of 1. The first router drops i
 1. Move your ping code into a function, and call it in a loop. On each pass, add `1` to the sequence number and to the TTL. Start each pass with `checksum` at `0` and the type at `8`, and set the TTL on the socket each time.
 2. When a reply arrives, compute and verify its checksum, check that its sequence number matches the one you just sent, and print what it holds.
 3. Print how long it took between sending and receiving, and the source IP address of the reply.
-4. If the ICMP code is `11` (`TTL Expired`), keep looping. If it is `0` (`Echo Reply`), print the same line and stop.
+4. If the ICMP type is `11` (`TTL Expired`), keep looping. If the type is `0` (`Echo Reply`), print the same line and stop.
 5. Handle silence. You can set a socket timeout, so a router that never answers does not leave you stuck:
 
    ```python
