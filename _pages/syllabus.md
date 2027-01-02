@@ -339,9 +339,6 @@ schedule:
   - dtitle: "Lab: HTTP with Wireshark Due"
     dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_HTTP_v8.0.pdf"   
     points: 10
-  - dtitle: "Lab: Ethernet with Wireshark Handed Out"
-    dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_Ethernet_ARP_v8.0.pdf"     
-    points: 10   
   - dtitle: "Programming Assignment: Mini Crypto Due"
     dlink: "./Assignments/MiniCrypto"
     points: 100   
@@ -351,6 +348,10 @@ schedule:
   title: "The Link Layer" 
   link: "Activities/liascript-link.md"
   liapage: true
+  deliverables:
+  - dtitle: "Lab: Ethernet with Wireshark Handed Out"
+    dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_Ethernet_ARP_v8.0.pdf"     
+    points: 10   
   readings:
   - rtitle: "Dordal Ch. 5"
     rlink: false  
@@ -748,10 +749,6 @@ schedule:
       dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_DNS_v8.0.pdf"  
       points: 10     
       submission_types: "written"            
-    - dtitle: "Lab: SSL with Wireshark Handed Out"
-      dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_SSL_v8.0.pdf"     
-      points: 10
-      submission_types: "written"               
     - dtitle: "Final Project: Project and Presentation First Draft Due"
       dlink: "Projects/Final"
       points: 12
@@ -761,18 +758,23 @@ schedule:
   date: "2"
   title: "Security and Privacy with Public Key Cryptosystems"
   deliverables:   
+    - dtitle: "Programming Assignment: TFTP Due"  
+      dlink: "Assignments/TFTP"
+      points: 100   
+      rubricpath: "_pages/Assignments/asmt-tftp.md"
+    - dtitle: "Lab: SSL with Wireshark Handed Out"
+      dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_SSL_v8.0.pdf"     
+      points: 10
+      submission_types: "written"
+- week: "15"
+  date: "0"
+  title: "Review"      
+  deliverables:
     - dtitle: "Participation: Second Self-Assessment Due"
       dlink: "./Assignments/Participation/SelfAssessment"
       points: 10   
       submission_types: "written"        
       rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
-    - dtitle: "Programming Assignment: TFTP Due"  
-      dlink: "Assignments/TFTP"
-      points: 100   
-      rubricpath: "_pages/Assignments/asmt-tftp.md"
-- week: "15"
-  date: "0"
-  title: "Review"      
 - week: "15"
   date: "1"
   title: "Review"
