@@ -75,7 +75,7 @@ sleep 2
 curl -sv http://127.0.0.1:8123/index.html
 ```
 
-`>` lines are what curl sends; `<` lines are what the server answers; `*` lines are curl's notes:
+`>` lines are what curl sends; `<` lines are what the server answers; `*` lines are curl's notes, and their wording depends on your version of curl. The last three lines are the page itself:
 
 ```text
 *   Trying 127.0.0.1:8123...
@@ -92,21 +92,23 @@ curl -sv http://127.0.0.1:8123/index.html
 < Content-Length: 49
 < Last-Modified: Sat, 02 Jan 2027 11:14:24 GMT
 <
-{ [49 bytes data]
+<!doctype html>
+<title>Hi</title>
+<h1>Hello</h1>
 ```
 
-- **Request line:** method, path, version. Only the server reads it.
+- **Request line:** method, path, version.
 - **`Host`:** required in HTTP/1.1; names one site on a shared IP.
 - **`User-Agent`, `Accept`:** who is asking, and what body types it can read.
-- **Blank `>` line:** headers end; the server now watches for a body.
-- **Status line:** version, code, reason. `200` means the file was found.
+- **Blank `>` line:** the headers end. A `GET` has no body, so the server can answer.
+- **Status line:** version, code, reason. `200` means the file was found. This small server answers in HTTP/1.0, although curl asked in HTTP/1.1.
 - **`Server`, `Date`:** who answered, and when.
 - **`Content-type`:** how to read the body; the browser chooses a renderer from it.
 - **`Content-Length`:** exact byte count, so a socket reader stops there instead of waiting for close.
 - **`Last-Modified`:** lets a cache revalidate later.
 - **Blank `<` line:** headers end; everything after it is the body.
 
-**Do:** Repeat with `/missing.html` and compare status lines. Then send `-H 'Accept: text/plain'` and watch your header appear among the `>` lines. Kill the server when done.
+**Do:** Repeat with `/missing.html` and compare status lines. Then send `-H 'Accept: text/plain'` and watch your header appear among the `>` lines. Stop the server with `kill %1` when you are done.
 
 ## SMTP
 
