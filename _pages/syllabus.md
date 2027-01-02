@@ -278,12 +278,6 @@ schedule:
 - week: "2"
   date: "2" 
   title: "Multithreaded Socket Programming"   
-  deliverables:
-  - dtitle: "Programming Assignment: Mini Crypto First Draft Due"
-    dlink: "./Assignments/MiniCrypto"
-    points: 12
-    rubricpath: "_pages/Assignments/asmt-minicrypto.md"
-    rubricsection: first_draft
 - week: "3"
   date: "0"
   title: "The Physical Layer: Considerations"
@@ -302,6 +296,11 @@ schedule:
     dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_HTTP_v8.0.pdf"     
     points: 10 
     submission_types: "written"        
+  - dtitle: "Programming Assignment: Mini Crypto First Draft Due"
+    dlink: "./Assignments/MiniCrypto"
+    points: 12
+    rubricpath: "_pages/Assignments/asmt-minicrypto.md"
+    rubricsection: first_draft
   readings:
   - rtitle: "Transoceanic Cable Video"
     rlink: "https://www.youtube.com/watch?v=T96P2d2UVsQ"  
@@ -323,10 +322,6 @@ schedule:
   - rtitle: "The RFC Video"
     rlink: "https://www.youtube.com/watch?v=8IXLpoN8Xj0"
   deliverables:
-  - dtitle: "Programming Assignment: Mini Crypto Due"
-    dlink: "./Assignments/MiniCrypto"
-    points: 100   
-    rubricpath: "_pages/Assignments/asmt-minicrypto.md"
   - dtitle: "Programming Assignment: RFC Handed Out"  
     dlink: "Assignments/RFC"
     points: 100 
@@ -347,6 +342,10 @@ schedule:
   - dtitle: "Lab: Ethernet with Wireshark Handed Out"
     dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_Ethernet_ARP_v8.0.pdf"     
     points: 10   
+  - dtitle: "Programming Assignment: Mini Crypto Due"
+    dlink: "./Assignments/MiniCrypto"
+    points: 100   
+    rubricpath: "_pages/Assignments/asmt-minicrypto.md"
 - week: "4"
   date: "2"
   title: "The Link Layer" 
@@ -534,16 +533,17 @@ schedule:
     dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_ICMP_v8.0.pdf"     
     points: 10
     submission_types: "written"        
-  - dtitle: "Programming Assignment: Traceroute First Draft Due"
-    dlink: "./Assignments/Traceroute"
-    points: 12
-    rubricpath: "_pages/Assignments/asmt-traceroute.md"
-    rubricsection: first_draft
 - week: "10"
   date: "0"
   title: "Routing" 
   link: "Activities/liascript-routing.md"
   liapage: true
+  deliverables:
+  - dtitle: "Programming Assignment: Traceroute First Draft Due"
+    dlink: "./Assignments/Traceroute"
+    points: 12
+    rubricpath: "_pages/Assignments/asmt-traceroute.md"
+    rubricsection: first_draft
   readings:
   - rtitle: "Dordal Ch. 13"
     rlink: false 
@@ -587,16 +587,15 @@ schedule:
     dlink: "./Assignments/Traceroute"   
     points: 100
     rubricpath: "_pages/Assignments/asmt-traceroute.md"
+  - dtitle: "Programming Assignment: HTTP Client Handed Out"
+    dlink: "Assignments/HTTPClient"
+    points: 100
+    rubricpath: "_pages/Assignments/asmt-http.md"
 - week: "11"
   date: "1"
   title: "The Transport Layer: Considerations"
   link: "Activities/liascript-transport.md"
   liapage: true
-  deliverables: 
-  - dtitle: "Programming Assignment: HTTP Client Handed Out"
-    dlink: "Assignments/HTTPClient"
-    points: 100
-    rubricpath: "_pages/Assignments/asmt-http.md"
   readings:
   - rtitle: "Dordal Ch. 16"
     rlink: false   
@@ -615,14 +614,15 @@ schedule:
     dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_UDP_v8.0.pdf" 
     points: 10  
     submission_types: "written"       
+- week: "12"
+  date: "0"
+  title: "Coordinating Transport Services with TCP" 
+  deliverables:
   - dtitle: "Programming Assignment: HTTP Client First Draft Due"
     dlink: "Assignments/HTTPClient"
     points: 12
     rubricpath: "_pages/Assignments/asmt-http.md"
     rubricsection: first_draft
-- week: "12"
-  date: "0"
-  title: "Coordinating Transport Services with TCP" 
   readings:
   - rtitle: "Dordal Ch. 17"
     rlink: false  
@@ -657,6 +657,10 @@ schedule:
     dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_TCP_v8.0.pdf"     
     points: 10
     submission_types: "written"    
+  - dtitle: "Programming Assignment: TFTP Handed Out"  
+    dlink: "Assignments/TFTP"
+    points: 100    
+    rubricpath: "_pages/Assignments/asmt-tftp.md"    
 - week: "13"
   date: "0"
   title: "Congestion Management with TCP"  
@@ -686,10 +690,10 @@ schedule:
   link: "Activities/liascript-application.md"
   liapage: true
   deliverables:
-  - dtitle: "Programming Assignment: TFTP Handed Out"  
-    dlink: "Assignments/TFTP"
-    points: 100    
-    rubricpath: "_pages/Assignments/asmt-tftp.md"    
+  - dtitle: "Final Project: Project and Presentation Handed Out"
+    dlink: "Projects/Final"  
+    points: 100  
+    rubricpath: "_pages/Projects/proj-final.md"
   readings:
   - rtitle: "Redbook Ch. 16"
     rlink: false
@@ -704,10 +708,6 @@ schedule:
   title: "HTTP and SMTP"  
   link: "https://www.billmongan.com/Ursinus-WebMobile-HTTP"
   deliverables:
-  - dtitle: "Final Project: Project and Presentation Handed Out"
-    dlink: "Projects/Final"  
-    points: 100  
-    rubricpath: "_pages/Projects/proj-final.md"
   - dtitle: "Lab: TCP with Wireshark Due"
     dlink: "http://www-net.cs.umass.edu/wireshark-labs/Wireshark_TCP_v8.0.pdf"
     points: 10
