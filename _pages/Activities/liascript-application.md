@@ -63,6 +63,51 @@ The last two questions are exactly the problem you will meet when you write the 
 
 </details>
 
+## One Real Request, Line by Line
+
+Run this in a shell:
+
+```bash
+mkdir -p /tmp/httpdemo && cd /tmp/httpdemo
+printf '<!doctype html>\n<title>Hi</title>\n<h1>Hello</h1>\n' > index.html
+python3 -m http.server 8123 &
+sleep 2
+curl -sv http://127.0.0.1:8123/index.html
+```
+
+`>` lines are what curl sends; `<` lines are what the server answers; `*` lines are curl's notes:
+
+```text
+*   Trying 127.0.0.1:8123...
+* Connected to 127.0.0.1 (127.0.0.1) port 8123
+> GET /index.html HTTP/1.1
+> Host: 127.0.0.1:8123
+> User-Agent: curl/8.5.0
+> Accept: */*
+>
+< HTTP/1.0 200 OK
+< Server: SimpleHTTP/0.6 Python/3.12.3
+< Date: Sat, 02 Jan 2027 11:14:26 GMT
+< Content-type: text/html
+< Content-Length: 49
+< Last-Modified: Sat, 02 Jan 2027 11:14:24 GMT
+<
+{ [49 bytes data]
+```
+
+- **Request line:** method, path, version. Only the server reads it.
+- **`Host`:** required in HTTP/1.1; names one site on a shared IP.
+- **`User-Agent`, `Accept`:** who is asking, and what body types it can read.
+- **Blank `>` line:** headers end; the server now watches for a body.
+- **Status line:** version, code, reason. `200` means the file was found.
+- **`Server`, `Date`:** who answered, and when.
+- **`Content-type`:** how to read the body; the browser chooses a renderer from it.
+- **`Content-Length`:** exact byte count, so a socket reader stops there instead of waiting for close.
+- **`Last-Modified`:** lets a cache revalidate later.
+- **Blank `<` line:** headers end; everything after it is the body.
+
+**Do:** Repeat with `/missing.html` and compare status lines. Then send `-H 'Accept: text/plain'` and watch your header appear among the `>` lines. Kill the server when done.
+
 ## SMTP
 
 ```text
